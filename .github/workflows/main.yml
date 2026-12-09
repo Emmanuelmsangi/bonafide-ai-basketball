@@ -39,14 +39,14 @@ jobs:
         run: pip install -r requirements.txt
       - name: Analyze today's basketball fixtures
         env:
-          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+          SPORTSTATS_API_KEY: ${{ secrets.SPORTSTATS_API_KEY }}
           TIMEZONE: America/Chicago
         run: python analyze.py
       - name: Save performance history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/performance.json docs/history.json
+          git add docs/performance.json
           if git diff --cached --quiet; then
             echo "No performance changes to save."
           else
