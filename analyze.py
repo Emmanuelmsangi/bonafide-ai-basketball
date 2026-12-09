@@ -9,7 +9,7 @@ KEY = os.getenv("SPORTSTATS_API_KEY", "").strip()
 TZ = ZoneInfo(os.getenv("TIMEZONE", "America/Chicago"))
 DATA_PATH = "docs/data.json"
 PERF_PATH = "docs/performance.json"
-MAX_REQUESTS = 25
+MAX_REQUESTS = 1
 requests_used = 0
 session = requests.Session()
 session.headers.update({"Authorization": f"Bearer {KEY}"})
@@ -52,8 +52,20 @@ def write_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
+NBA_LEAGUE_CODE = "l1jy"
+
 def team(match, side):
     return match.get(side + "_team") or {}
+
+def match_id(match):
+    return match.get("id") or match.get("match_id") or match.get("code")
+
+def league_key(match):
+    return str(match.get("league_code") or match.get("league_id") or "")
+
+def team_key(match, side):
+    t = team(match, side)
+    return str(t.get("id") or t.get("code") or t.get("name") or "")
 
 def score(match, side):
     value = team(match, side).get("score")
@@ -70,10 +82,23 @@ def is_final(match):
 def match_date(match):
     return str(match.get("start_at") or match.get("start_date") or "")
 
+def local_match_day(match):
+    raw = match_date(match)
+    if not raw:
+        return ""
+    try:
+        value = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if value.tzinfo is None:
+            value = value.replace(tzinfo=ZoneInfo("UTC"))
+        return value.astimezone(TZ).date().isoformat()
+    except ValueError:
+        return raw[:10]
+
 def fetch_range(start, end):
     # Free plan allows only five requests per minute. One broad request per run
     # avoids pagination bursts; results accumulate in docs/history.json over days.
     rows, _ = api_matches({
+        "league_id": NBA_LEAGUE_CODE,
         "date_from": start,
         "date_to": end,
         "limit": 100,
@@ -89,10 +114,14 @@ def main():
     today = now.date()
     today_s = today.isoformat()
     start_s = (today - timedelta(days=35)).isoformat()
+    end_s = (today + timedelta(days=1)).isoformat()
 
-    # One date-range query with pagination retrieves recent current-season results
-    # across competitions, rather than one request for every team.
-    recent = fetch_range(start_s, today_s)
+    # Start with NBA only. The provider identifies the NBA as league code l1jy.
+    # The extra UTC calendar day captures evening games in US local time.
+    recent = fetch_range(start_s, end_s)
+    recent = [m for m in recent
+              if league_key(m) == NBA_LEAGUE_CODE
+              or "nba" in str(m.get("league_name", "")).lower()]
     # Keep a rolling local history so each daily run needs only one API request.
     history_path = "docs/history.json"
     saved_history = read_json(history_path, [])
@@ -107,18 +136,18 @@ def main():
             saved_history = []
     if not isinstance(saved_history, list):
         saved_history = []
-    merged = {str(m.get("id") or m.get("match_id")): m for m in saved_history
-              if isinstance(m, dict) and (m.get("id") is not None or m.get("match_id") is not None)}
+    merged = {str(match_id(m)): m for m in saved_history
+              if isinstance(m, dict) and match_id(m) is not None
+              and (league_key(m) == NBA_LEAGUE_CODE or "nba" in str(m.get("league_name", "")).lower())}
     for m in recent:
-        mid = m.get("id") or m.get("match_id")
+        mid = match_id(m)
         if mid is not None:
             merged[str(mid)] = m
     recent = list(merged.values())
     recent.sort(key=lambda m: match_date(m), reverse=True)
     write_json(history_path, recent)
 
-    today_rows = [m for m in recent
-                  if (m.get("start_at") or m.get("start_date") or "")[:10] == today_s]
+    today_rows = [m for m in recent if local_match_day(m) == today_s]
 
     forms = {}
     for m in recent:
@@ -127,10 +156,10 @@ def main():
         hp, ap = score(m, "home"), score(m, "away")
         if hp is None or ap is None:
             continue
-        lid = str(m.get("league_id"))
+        lid = league_key(m)
         for side, scored, conceded in (("home", hp, ap), ("away", ap, hp)):
-            tid = str(team(m, side).get("id"))
-            if tid == "None":
+            tid = team_key(m, side)
+            if not tid:
                 continue
             forms.setdefault((lid, tid), []).append({
                 "date": match_date(m), "for": scored, "against": conceded
@@ -143,10 +172,10 @@ def main():
     for m in today_rows:
         if is_final(m) or str(m.get("status_code", "")).lower() not in {"scheduled", "not_started", "ns", "upcoming"}:
             continue
-        lid = str(m.get("league_id"))
+        lid = league_key(m)
         h, a = team(m, "home"), team(m, "away")
-        hf = forms.get((lid, str(h.get("id"))), [])[:5]
-        af = forms.get((lid, str(a.get("id"))), [])[:5]
+        hf = forms.get((lid, team_key(m, "home")), [])[:5]
+        af = forms.get((lid, team_key(m, "away")), [])[:5]
         if len(hf) < 3 or len(af) < 3:
             continue
         h_for = sum(x["for"] for x in hf) / len(hf)
@@ -159,7 +188,7 @@ def main():
         p_home = max(0.08, min(0.92, 1 / (1 + 10 ** (-diff / 12))))
         side = "home" if p_home >= 0.5 else "away"
         picks.append({
-            "game_id": m.get("id") or m.get("match_id"),
+            "game_id": match_id(m),
             "date": match_date(m),
             "league": m.get("league_name") or "Basketball",
             "home": h.get("display_name") or h.get("name") or "Home",
@@ -180,7 +209,7 @@ def main():
     picks = picks[:10]
 
     performance = read_json(PERF_PATH, {"summary": {}, "predictions": []})
-    final_by_id = {str(m.get("id") or m.get("match_id")): m for m in recent if is_final(m)}
+    final_by_id = {str(match_id(m)): m for m in recent if is_final(m)}
     for row in performance.get("predictions", []):
         if row.get("status") != "pending":
             continue
@@ -216,14 +245,14 @@ def main():
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
         "notes": [
-            "Uses current-season recent match results from SportStatsAPI.",
-            "Up to five recent completed games per team, same competition; at least three required.",
+            "NBA only (SportStatsAPI league code l1jy).",
+            "Up to five recent completed NBA games per team; at least three required.",
             "Up to ten strongest winner predictions. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
             "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
         ]
     })
-    print(f"SportStatsAPI OK; recent matches {len(recent)}; today's fixtures {len(today_rows)}; "
+    print(f"SportStatsAPI NBA OK; recent matches {len(recent)}; today's fixtures {len(today_rows)}; "
           f"qualified picks {len(picks)}; requests {requests_used}")
 
 if __name__ == "__main__":
