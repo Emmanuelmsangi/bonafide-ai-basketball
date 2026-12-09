@@ -35,7 +35,9 @@ def api_matches(params):
           "; meta_warnings=" + str(meta.get("warnings")) +
           "; meta_has_more=" + str(meta.get("has_more")) +
           "; sample_keys=" + str(sorted(sample.keys())) +
-          "; sample_identity=" + str({k: sample.get(k) for k in ("id","match_id","code","start_at","start_date","status","status_code","league_id","league_name")}))
+          "; sample_identity=" + str({k: sample.get(k) for k in ("id","match_id","code","start_at","start_date","status","status_code","league_id","league_code","league_name")}) +
+          "; home_team=" + str(sample.get("home_team")) +
+          "; away_team=" + str(sample.get("away_team")))
     return rows, meta
 
 def read_json(path, default):
