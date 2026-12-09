@@ -52,8 +52,6 @@ def write_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
-NBA_LEAGUE_CODE = "l1jy"
-
 def team(match, side):
     return match.get(side + "_team") or {}
 
@@ -97,8 +95,8 @@ def local_match_day(match):
 def fetch_range(start, end):
     # Free plan allows only five requests per minute. One broad request per run
     # avoids pagination bursts; results accumulate in docs/history.json over days.
+    # No league_id filter: collect basketball fixtures across all competitions.
     rows, _ = api_matches({
-        "league_id": NBA_LEAGUE_CODE,
         "date_from": start,
         "date_to": end,
         "limit": 100,
@@ -118,13 +116,11 @@ def main():
     # Include the next three local days so upcoming games are not excluded.
     end_s = (today + timedelta(days=3)).isoformat()
 
-    # Start with NBA only. The provider identifies the NBA as league code l1jy.
+    # Analyze all basketball competitions returned by the provider.
     # The extra UTC calendar day captures evening games in US local time.
     recent = fetch_range(start_s, end_s)
     print("Returned league codes: " + str(sorted({str(m.get("league_code")) for m in recent})))
-    recent = [m for m in recent
-              if league_key(m) == NBA_LEAGUE_CODE
-              or "nba" in str(m.get("league_name", "")).lower()]
+    print("Returned leagues: " + str(sorted({str(m.get("league_name")) for m in recent})))
     # Keep a rolling local history so each daily run needs only one API request.
     history_path = "docs/history.json"
     saved_history = read_json(history_path, [])
@@ -140,8 +136,7 @@ def main():
     if not isinstance(saved_history, list):
         saved_history = []
     merged = {str(match_id(m)): m for m in saved_history
-              if isinstance(m, dict) and match_id(m) is not None
-              and (league_key(m) == NBA_LEAGUE_CODE or "nba" in str(m.get("league_name", "")).lower())}
+              if isinstance(m, dict) and match_id(m) is not None}
     for m in recent:
         mid = match_id(m)
         if mid is not None:
@@ -252,14 +247,14 @@ def main():
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
         "notes": [
-            "NBA only (SportStatsAPI league code l1jy).",
-            "Up to five recent completed NBA games per team; at least three required.",
+            "All basketball leagues and competitions returned by SportStatsAPI.",
+            "Up to five recent completed games per team within the same league; at least three required.",
             "Up to ten strongest winner predictions. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
             "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
         ]
     })
-    print(f"SportStatsAPI NBA OK; recent matches {len(recent)}; upcoming fixtures {len(candidate_rows)}; "
+    print(f"SportStatsAPI all-leagues OK; recent matches {len(recent)}; upcoming fixtures {len(candidate_rows)}; "
           f"qualified picks {len(picks)}; requests {requests_used}")
 
 if __name__ == "__main__":
