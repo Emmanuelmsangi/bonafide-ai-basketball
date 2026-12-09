@@ -14,6 +14,9 @@ main{max-width:1100px;margin:24px auto;padding:0 16px}h1{margin:0;font-size:clam
 .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
 .pick h3{margin:0 0 8px}.tag{display:inline-block;background:#263652;border-radius:30px;padding:4px 10px;font-size:12px;color:#ffd28a}
 .teams{font-size:18px;font-weight:bold;margin:12px 0}.projection{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.intel{margin-top:14px;padding:12px;background:#10182a;border:1px solid var(--line);border-radius:10px}
+.intel h4{margin:0 0 8px;color:#ffd28a}.intel p{margin:6px 0}.quarter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
+.quarter{background:#202c45;border-radius:8px;padding:8px;text-align:center;font-size:12px}.quarter strong{display:block;font-size:15px}
 footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 </style></head>
 <body>
@@ -26,7 +29,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 <div class="stat"><strong id="settled">0</strong><span>Settled predictions</span></div>
 </div>
 <section><h2>Upcoming strongest basketball picks · All leagues · Next 3 days</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
-<section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to five). Projected scores and winner probabilities are estimates, not guarantees. A minimum of three recent games is required. The dashboard does not invent bookmaker odds or betting lines.</p></section>
+<section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to five). Match and quarter winner percentages are model estimates, not guarantees. Quarter picks require at least three games with period scores for each team. Projected game and team points are estimates only. For Over/Under, team totals, and spreads, compare these projections with the actual sportsbook line; the dashboard does not invent bookmaker odds or betting lines. If the data is weak, the system should show no strong pick.</p></section>
 <footer> BONAFIDE AI · Basketball edition · Data supplied by SportStatsAPI. <a href="https://sportstatsapi.com" target="_blank" rel="noopener">Data source</a>. For informational purposes only.</footer>
 </main>
 <script>
@@ -51,8 +54,29 @@ async function load(){
    const a=document.createElement('span');a.textContent='Projected score';
    const b=document.createElement('strong');b.textContent=x.projected_home_points+' – '+x.projected_away_points;
    proj.append(a,b);
-   const total=document.createElement('p');total.className='muted';total.textContent='Projected total points: '+x.projected_total_points;
-   el.append(title,tag,teams,gameDate,probs,proj,total);root.append(el);
+   const total=document.createElement('p');total.className='muted';total.textContent='Projected game total: '+x.projected_total_points+' points · Team estimates: '+x.home+' '+x.projected_home_points+' / '+x.away+' '+x.projected_away_points;
+   const intel=document.createElement('div');intel.className='intel';
+   const bestTitle=document.createElement('h4');bestTitle.textContent='BONAFIDE AI BETTING INTELLIGENCE';
+   const best=document.createElement('p');best.textContent='Best model angle: '+(x.best_market?.label||'MODEL LEAN')+' — '+(x.best_market?.pick||x.winner_pick)+' '+(x.best_market?.type||'Match winner')+' ('+(x.best_market?.confidence??x.confidence)+'%)';
+   const note=document.createElement('p');note.className='muted';note.textContent='Points markets: use the projected total and team points as estimates, then compare them with the actual line at your sportsbook. No bookmaker line or odds are provided.';
+   intel.append(bestTitle,best,note);
+   const quarters=x.quarter_outlook||{};
+   const qKeys=Object.keys(quarters);
+   if(qKeys.length){
+    const qTitle=document.createElement('h4');qTitle.textContent='Quarter winner outlook';
+    const qGrid=document.createElement('div');qGrid.className='quarter-grid';
+    for(const q of qKeys){
+     const v=quarters[q];const cell=document.createElement('div');cell.className='quarter';
+     const name=document.createElement('strong');name.textContent=q;
+     const pick=document.createElement('span');pick.textContent=v.pick+' win';
+     const conf=document.createElement('div');conf.textContent=v.confidence+'%';
+     cell.append(name,pick,conf);qGrid.append(cell);
+    }
+    intel.append(qTitle,qGrid);
+   }else{
+    const qNote=document.createElement('p');qNote.className='muted';qNote.textContent='Quarter picks unavailable: not enough recent quarter-score data yet.';intel.append(qNote);
+   }
+   el.append(title,tag,teams,gameDate,probs,proj,total,intel);root.append(el);
   }
  }catch(e){document.getElementById('generated').textContent='Could not load dashboard data. Run the GitHub Actions workflow.';}
 }
