@@ -150,7 +150,11 @@ def main():
     recent.sort(key=lambda m: match_date(m), reverse=True)
     write_json(history_path, recent)
 
-    today_rows = [m for m in recent if local_match_day(m) == today_s]
+    horizon_end = (today + timedelta(days=3)).isoformat()
+    # Build picks for the next three local calendar days, not only today.
+    # This avoids an empty dashboard on NBA off-days.
+    candidate_rows = [m for m in recent
+                      if today_s <= local_match_day(m) <= horizon_end]
 
     forms = {}
     for m in recent:
@@ -170,9 +174,9 @@ def main():
     for values in forms.values():
         values.sort(key=lambda x: x["date"], reverse=True)
 
-    print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}; today fixtures={len(today_rows)}")
+    print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}; upcoming fixtures={len(candidate_rows)}")
     picks = []
-    for m in today_rows:
+    for m in candidate_rows:
         if is_final(m) or str(m.get("status_code", "")).lower() not in {"scheduled", "not_started", "ns", "upcoming"}:
             continue
         lid = league_key(m)
@@ -243,8 +247,8 @@ def main():
     }
     write_json(PERF_PATH, performance)
     write_json(DATA_PATH, {
-        "generated_at": now.isoformat(), "date": today_s,
-        "fixtures_found": len(today_rows), "fixtures_analyzed": len(picks), "teams_with_form": len(forms),
+        "generated_at": now.isoformat(), "date": today_s, "forecast_window_days": 3,
+        "fixtures_found": len(candidate_rows), "fixtures_analyzed": len(picks), "teams_with_form": len(forms),
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
         "notes": [
@@ -255,7 +259,7 @@ def main():
             "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
         ]
     })
-    print(f"SportStatsAPI NBA OK; recent matches {len(recent)}; today's fixtures {len(today_rows)}; "
+    print(f"SportStatsAPI NBA OK; recent matches {len(recent)}; upcoming fixtures {len(candidate_rows)}; "
           f"qualified picks {len(picks)}; requests {requests_used}")
 
 if __name__ == "__main__":
