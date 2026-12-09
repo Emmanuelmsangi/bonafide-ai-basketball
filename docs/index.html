@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BONAFIDE AI Basketball</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d32;--muted:#9aa8c2;--line:#293550;--accent:#f5a623}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f4f6fb;font:16px/1.5 Arial,sans-serif}
+header{padding:34px 20px;background:linear-gradient(135deg,#172744,#10182a);border-bottom:1px solid var(--line)}
+main{max-width:1100px;margin:24px auto;padding:0 16px}h1{margin:0;font-size:clamp(28px,5vw,42px)}header p,.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.stat,.pick,.section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat strong{display:block;font-size:25px}.stat span{color:var(--muted);font-size:13px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.pick h3{margin:0 0 8px}.tag{display:inline-block;background:#263652;border-radius:30px;padding:4px 10px;font-size:12px;color:#ffd28a}
+.teams{font-size:18px;font-weight:bold;margin:12px 0}.projection{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
+</style></head>
+<body>
+<header><main><h1>🏀 BONAFIDE AI Basketball</h1><p>Daily basketball analysis · Recent form · Performance tracking</p></main></header>
+<main>
+<div class="stats">
+<div class="stat"><strong id="date">—</strong><span>Analysis date</span></div>
+<div class="stat"><strong id="count">0</strong><span>Predictions today</span></div>
+<div class="stat"><strong id="hit">—</strong><span>Settled hit rate</span></div>
+<div class="stat"><strong id="settled">0</strong><span>Settled predictions</span></div>
+</div>
+<section><h2>Today's strongest picks</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
+<section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games (up to five). Projected scores and winner probabilities are estimates, not guarantees. A minimum of three recent games is required. The dashboard does not invent bookmaker odds or betting lines.</p></section>
+<footer> BONAFIDE AI · Basketball edition · Data supplied by API-Sports. For informational purposes only.</footer>
+</main>
+<script>
+async function load(){
+ try{
+  const [d,p]=await Promise.all([fetch('./data.json?'+Date.now()).then(r=>r.json()),fetch('./performance.json?'+Date.now()).then(r=>r.json())]);
+  document.getElementById('date').textContent=d.date||'—';
+  document.getElementById('count').textContent=(d.picks||[]).length;
+  document.getElementById('hit').textContent=p.summary&&p.summary.hit_rate!=null?p.summary.hit_rate+'%':'—';
+  document.getElementById('settled').textContent=p.summary?.settled||0;
+  document.getElementById('generated').textContent=d.generated_at?'Updated '+new Date(d.generated_at).toLocaleString()+' · '+(d.fixtures_found||0)+' fixtures found':'No successful run yet.';
+  const root=document.getElementById('picks');root.innerHTML='';
+  if(!d.picks||!d.picks.length){root.innerHTML='<div class="section">No qualifying games found. Check back after the next successful run.</div>';return;}
+  for(const x of d.picks){
+   const el=document.createElement('article');el.className='pick';
+   const title=document.createElement('h3');title.textContent=x.league||'Basketball';
+   const tag=document.createElement('span');tag.className='tag';tag.textContent='Winner: '+x.winner+' · '+x.confidence+'% model confidence';
+   const teams=document.createElement('div');teams.className='teams';teams.textContent=x.home+' vs '+x.away;
+   const probs=document.createElement('div');probs.className='muted';probs.textContent='Home win '+x.home_win_probability+'% · Away win '+x.away_win_probability+'%';
+   const proj=document.createElement('div');proj.className='projection';
+   const a=document.createElement('span');a.textContent='Projected score';
+   const b=document.createElement('strong');b.textContent=x.projected_home_points+' – '+x.projected_away_points;
+   proj.append(a,b);
+   const total=document.createElement('p');total.className='muted';total.textContent='Projected total points: '+x.projected_total_points;
+   el.append(title,tag,teams,probs,proj,total);root.append(el);
+  }
+ }catch(e){document.getElementById('generated').textContent='Could not load dashboard data. Run the GitHub Actions workflow.';}
+}
+load();
+</script></body></html>
