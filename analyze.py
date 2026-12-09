@@ -114,7 +114,9 @@ def main():
     today = now.date()
     today_s = today.isoformat()
     start_s = (today - timedelta(days=35)).isoformat()
-    end_s = (today + timedelta(days=1)).isoformat()
+    # NBA evening tipoffs in the US are often on the next UTC calendar day.
+    # Include the next three local days so upcoming games are not excluded.
+    end_s = (today + timedelta(days=3)).isoformat()
 
     # Start with NBA only. The provider identifies the NBA as league code l1jy.
     # The extra UTC calendar day captures evening games in US local time.
