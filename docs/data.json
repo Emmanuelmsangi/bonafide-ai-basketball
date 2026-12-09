@@ -1,10 +1,17 @@
 {
-  "generated_at": null,
-  "date": null,
+  "generated_at": "2026-12-09T03:42:51.359898-06:00",
+  "date": "2026-12-09",
+  "fixtures_found": 0,
   "fixtures_analyzed": 0,
   "teams_with_form": 0,
+  "api_requests_used": 1,
+  "recent_matches_loaded": 0,
   "picks": [],
   "notes": [
-    "Waiting for the first successful analysis run."
+    "Uses current-season recent match results from SportStatsAPI.",
+    "Up to five recent completed games per team, same competition; at least three required.",
+    "Up to ten strongest winner predictions. Estimates are not guarantees.",
+    "Data: SportStatsAPI (https://sportstatsapi.com).",
+    "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
   ]
 }
