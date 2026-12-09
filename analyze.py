@@ -72,6 +72,26 @@ def score(match, side):
     except (TypeError, ValueError):
         return None
 
+def period_score(match, quarter, side):
+    # Provider supplies either quarter_scores.q1..q4 or a periods list.
+    qs = match.get("quarter_scores") or {}
+    item = qs.get("q" + str(quarter)) if isinstance(qs, dict) else None
+    if isinstance(item, dict):
+        value = item.get(side)
+        try:
+            return float(value)
+        except (TypeError, ValueError):
+            pass
+    periods = match.get("periods") or []
+    if isinstance(periods, list):
+        for period in periods:
+            if str(period.get("period") or "") == str(quarter):
+                try:
+                    return float(period.get(side))
+                except (TypeError, ValueError):
+                    return None
+    return None
+
 def is_final(match):
     code = str(match.get("status_code") or "").lower()
     status = str(match.get("status") or "").lower()
@@ -163,8 +183,16 @@ def main():
             tid = team_key(m, side)
             if not tid:
                 continue
+            q_for, q_against = {}, {}
+            for q in range(1, 5):
+                own_q = period_score(m, q, side)
+                opp_q = period_score(m, q, "away" if side == "home" else "home")
+                if own_q is not None and opp_q is not None:
+                    q_for[str(q)] = own_q
+                    q_against[str(q)] = opp_q
             forms.setdefault((lid, tid), []).append({
-                "date": match_date(m), "for": scored, "against": conceded
+                "date": match_date(m), "for": scored, "against": conceded,
+                "quarters_for": q_for, "quarters_against": q_against
             })
     for values in forms.values():
         values.sort(key=lambda x: x["date"], reverse=True)
@@ -189,6 +217,42 @@ def main():
         diff = hp - ap
         p_home = max(0.08, min(0.92, 1 / (1 + 10 ** (-diff / 12))))
         side = "home" if p_home >= 0.5 else "away"
+        quarter_outlook = {}
+        quarter_candidates = []
+        for q in range(1, 5):
+            hq = [x for x in hf if str(q) in x.get("quarters_for", {}) and str(q) in x.get("quarters_against", {})]
+            aq = [x for x in af if str(q) in x.get("quarters_for", {}) and str(q) in x.get("quarters_against", {})]
+            if len(hq) < 3 or len(aq) < 3:
+                continue
+            hq_for = sum(x["quarters_for"][str(q)] for x in hq) / len(hq)
+            hq_against = sum(x["quarters_against"][str(q)] for x in hq) / len(hq)
+            aq_for = sum(x["quarters_for"][str(q)] for x in aq) / len(aq)
+            aq_against = sum(x["quarters_against"][str(q)] for x in aq) / len(aq)
+            qhp = 0.55 * hq_for + 0.45 * aq_against
+            qap = 0.55 * aq_for + 0.45 * hq_against
+            qdiff = qhp - qap
+            qhome = max(0.08, min(0.92, 1 / (1 + 10 ** (-qdiff / 4.5))))
+            qpick = "Home" if qhome >= 0.5 else "Away"
+            qconfidence = round(max(qhome, 1-qhome) * 100, 1)
+            quarter_outlook["Q" + str(q)] = {
+                "pick": qpick, "home_probability": round(qhome*100,1),
+                "away_probability": round((1-qhome)*100,1),
+                "confidence": qconfidence,
+                "projected_home_points": round(qhp,1),
+                "projected_away_points": round(qap,1),
+                "home_sample": len(hq), "away_sample": len(aq)
+            }
+            quarter_candidates.append(("Q" + str(q), qpick, qconfidence))
+        best_quarter = max(quarter_candidates, key=lambda x: x[2]) if quarter_candidates else None
+        best_market = {"type": "Match winner", "pick": side.title(), "confidence": round(max(p_home,1-p_home)*100,1)}
+        if best_quarter and best_quarter[2] > best_market["confidence"]:
+            best_market = {"type": best_quarter[0] + " winner", "pick": best_quarter[1], "confidence": best_quarter[2]}
+        if best_market["confidence"] < 60:
+            best_market["label"] = "NO STRONG PICK"
+        elif best_market["confidence"] >= 75:
+            best_market["label"] = "STRONG MODEL LEAN"
+        else:
+            best_market["label"] = "MODEL LEAN"
         picks.append({
             "game_id": match_id(m),
             "date": match_date(m),
@@ -203,6 +267,9 @@ def main():
             "projected_home_points": round(hp, 1),
             "projected_away_points": round(ap, 1),
             "projected_total_points": round(hp+ap, 1),
+            "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+            "best_market": best_market,
+            "quarter_outlook": quarter_outlook,
             "home_last5": len(hf),
             "away_last5": len(af),
             "status": "pending"
@@ -251,7 +318,9 @@ def main():
             "Up to five recent completed games per team within the same league; at least three required.",
             "Up to ten strongest winner predictions. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
-            "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
+            "Projected team points and game total are model estimates, not sportsbook lines.",
+            "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
+            "No verified bookmaker lines are supplied, so Over/Under and handicap sides are not recommended."
         ]
     })
     print(f"SportStatsAPI all-leagues OK; recent matches {len(recent)}; upcoming fixtures {len(candidate_rows)}; "
