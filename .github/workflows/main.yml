@@ -20,7 +20,7 @@ permissions:
 
 concurrency:
   group: bonafide-basketball-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   analyze-and-publish:
@@ -51,6 +51,7 @@ jobs:
             echo "No performance changes to save."
           else
             git commit -m "Update BONAFIDE AI Basketball performance"
+            git pull --rebase origin main
             git push
           fi
       - name: Configure GitHub Pages
