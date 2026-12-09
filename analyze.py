@@ -57,21 +57,16 @@ def match_date(match):
     return str(match.get("start_at") or match.get("start_date") or "")
 
 def fetch_range(start, end):
-    all_rows = []
-    offset = 0
-    while requests_used < MAX_REQUESTS:
-        rows, meta = api_matches({
-            "date_from": start,
-            "date_to": end,
-            "limit": 100,
-            "offset": offset,
-            "order": "desc"
-        })
-        all_rows.extend(rows)
-        if not rows or len(rows) < 100:
-            break
-        offset += len(rows)
-    return all_rows
+    # Free plan allows only five requests per minute. One broad request per run
+    # avoids pagination bursts; results accumulate in docs/history.json over days.
+    rows, _ = api_matches({
+        "date_from": start,
+        "date_to": end,
+        "limit": 100,
+        "offset": 0,
+        "order": "desc"
+    })
+    return rows
 
 def main():
     if not KEY:
@@ -84,12 +79,21 @@ def main():
     # One date-range query with pagination retrieves recent current-season results
     # across competitions, rather than one request for every team.
     recent = fetch_range(start_s, today_s)
-    # Fetch today's slate explicitly: the history query can be full before today's fixtures.
-    today_rows, _ = api_matches({"date": today_s, "limit": 100})
-    if not today_rows:
-        tomorrow_s = (today + timedelta(days=1)).isoformat()
-        tomorrow_rows, _ = api_matches({"date": tomorrow_s, "limit": 100})
-        today_rows = [m for m in tomorrow_rows if (m.get("start_at") or m.get("start_date") or "")[:10] == today_s]
+    # Keep a rolling local history so each daily run needs only one API request.
+    history_path = "docs/history.json"
+    saved_history = read_json(history_path, [])
+    merged = {str(m.get("id") or m.get("match_id")): m for m in saved_history
+              if m.get("id") is not None or m.get("match_id") is not None}
+    for m in recent:
+        mid = m.get("id") or m.get("match_id")
+        if mid is not None:
+            merged[str(mid)] = m
+    recent = list(merged.values())
+    recent.sort(key=lambda m: match_date(m), reverse=True)
+    write_json(history_path, recent)
+
+    today_rows = [m for m in recent
+                  if (m.get("start_at") or m.get("start_date") or "")[:10] == today_s]
 
     forms = {}
     for m in recent:
@@ -109,7 +113,7 @@ def main():
     for values in forms.values():
         values.sort(key=lambda x: x["date"], reverse=True)
 
-    print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}")
+    print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}; today fixtures={len(today_rows)}")
     picks = []
     for m in today_rows:
         if is_final(m) or str(m.get("status_code", "")).lower() not in {"scheduled", "not_started", "ns", "upcoming"}:
