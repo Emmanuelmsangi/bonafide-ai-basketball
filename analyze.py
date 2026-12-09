@@ -82,8 +82,19 @@ def main():
     # Keep a rolling local history so each daily run needs only one API request.
     history_path = "docs/history.json"
     saved_history = read_json(history_path, [])
+    # Earlier versions stored history as {"days": {...}}; accept both layouts.
+    if isinstance(saved_history, dict):
+        day_map = saved_history.get("days", {})
+        if isinstance(day_map, dict):
+            saved_history = [m for day_rows in day_map.values()
+                             if isinstance(day_rows, list)
+                             for m in day_rows if isinstance(m, dict)]
+        else:
+            saved_history = []
+    if not isinstance(saved_history, list):
+        saved_history = []
     merged = {str(m.get("id") or m.get("match_id")): m for m in saved_history
-              if m.get("id") is not None or m.get("match_id") is not None}
+              if isinstance(m, dict) and (m.get("id") is not None or m.get("match_id") is not None)}
     for m in recent:
         mid = m.get("id") or m.get("match_id")
         if mid is not None:
