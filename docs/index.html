@@ -21,11 +21,11 @@ footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 <main>
 <div class="stats">
 <div class="stat"><strong id="date">—</strong><span>Analysis date</span></div>
-<div class="stat"><strong id="count">0</strong><span>Predictions today</span></div>
+<div class="stat"><strong id="count">0</strong><span>Upcoming predictions</span></div>
 <div class="stat"><strong id="hit">—</strong><span>Settled hit rate</span></div>
 <div class="stat"><strong id="settled">0</strong><span>Settled predictions</span></div>
 </div>
-<section><h2>Today's strongest picks</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
+<section><h2>Upcoming NBA strongest picks · Next 3 days</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
 <section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games (up to five). Projected scores and winner probabilities are estimates, not guarantees. A minimum of three recent games is required. The dashboard does not invent bookmaker odds or betting lines.</p></section>
 <footer> BONAFIDE AI · Basketball edition · Data supplied by SportStatsAPI. <a href="https://sportstatsapi.com" target="_blank" rel="noopener">Data source</a>. For informational purposes only.</footer>
 </main>
@@ -45,13 +45,14 @@ async function load(){
    const title=document.createElement('h3');title.textContent=x.league||'Basketball';
    const tag=document.createElement('span');tag.className='tag';tag.textContent='Winner: '+x.winner+' · '+x.confidence+'% model confidence';
    const teams=document.createElement('div');teams.className='teams';teams.textContent=x.home+' vs '+x.away;
+   const gameDate=document.createElement('p');gameDate.className='muted';gameDate.textContent='Game time: '+new Date(x.date).toLocaleString();
    const probs=document.createElement('div');probs.className='muted';probs.textContent='Home win '+x.home_win_probability+'% · Away win '+x.away_win_probability+'%';
    const proj=document.createElement('div');proj.className='projection';
    const a=document.createElement('span');a.textContent='Projected score';
    const b=document.createElement('strong');b.textContent=x.projected_home_points+' – '+x.projected_away_points;
    proj.append(a,b);
    const total=document.createElement('p');total.className='muted';total.textContent='Projected total points: '+x.projected_total_points;
-   el.append(title,tag,teams,probs,proj,total);root.append(el);
+   el.append(title,tag,teams,gameDate,probs,proj,total);root.append(el);
   }
  }catch(e){document.getElementById('generated').textContent='Could not load dashboard data. Run the GitHub Actions workflow.';}
 }
