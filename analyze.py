@@ -77,7 +77,7 @@ def score(match, side):
 def is_final(match):
     code = str(match.get("status_code") or "").lower()
     status = str(match.get("status") or "").lower()
-    return code in {"finished", "final", "completed", "ft", "aot"} or status in {"finished", "final", "completed", "ft"}
+    return code in {"finished", "final", "completed", "ft", "aot", "after overtime"} or status in {"finished", "final", "completed", "ft", "after overtime"}
 
 def match_date(match):
     return str(match.get("start_at") or match.get("start_date") or "")
@@ -119,6 +119,7 @@ def main():
     # Start with NBA only. The provider identifies the NBA as league code l1jy.
     # The extra UTC calendar day captures evening games in US local time.
     recent = fetch_range(start_s, end_s)
+    print("Returned league codes: " + str(sorted({str(m.get("league_code")) for m in recent})))
     recent = [m for m in recent
               if league_key(m) == NBA_LEAGUE_CODE
               or "nba" in str(m.get("league_name", "")).lower()]
