@@ -68,7 +68,7 @@ def fetch_range(start, end):
             "order": "desc"
         })
         all_rows.extend(rows)
-        if not meta.get("has_more") or not rows:
+        if not rows or len(rows) < 100:
             break
         offset += len(rows)
     return all_rows
@@ -84,9 +84,12 @@ def main():
     # One date-range query with pagination retrieves recent current-season results
     # across competitions, rather than one request for every team.
     recent = fetch_range(start_s, today_s)
-    today_rows = [m for m in recent if (m.get("start_at") or m.get("start_date") or "")[:10] == today_s]
+    # Fetch today's slate explicitly: the history query can be full before today's fixtures.
+    today_rows, _ = api_matches({"date": today_s, "limit": 100})
     if not today_rows:
-        today_rows, _ = api_matches({"date": today_s, "limit": 100})
+        tomorrow_s = (today + timedelta(days=1)).isoformat()
+        tomorrow_rows, _ = api_matches({"date": tomorrow_s, "limit": 100})
+        today_rows = [m for m in tomorrow_rows if (m.get("start_at") or m.get("start_date") or "")[:10] == today_s]
 
     forms = {}
     for m in recent:
@@ -106,6 +109,7 @@ def main():
     for values in forms.values():
         values.sort(key=lambda x: x["date"], reverse=True)
 
+    print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}")
     picks = []
     for m in today_rows:
         if is_final(m) or str(m.get("status_code", "")).lower() not in {"scheduled", "not_started", "ns", "upcoming"}:
@@ -179,7 +183,7 @@ def main():
     write_json(PERF_PATH, performance)
     write_json(DATA_PATH, {
         "generated_at": now.isoformat(), "date": today_s,
-        "fixtures_found": len(today_rows), "fixtures_analyzed": len(picks),
+        "fixtures_found": len(today_rows), "fixtures_analyzed": len(picks), "teams_with_form": len(forms),
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
         "notes": [
