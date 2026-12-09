@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T03:57:05.656915-06:00",
+  "generated_at": "2026-12-09T04:13:33.049236-06:00",
   "date": "2026-12-09",
   "forecast_window_days": 3,
-  "fixtures_found": 14,
+  "fixtures_found": 113,
   "fixtures_analyzed": 10,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 114,
+  "recent_matches_loaded": 213,
   "picks": [
     {
       "game_id": "m28fzl",
@@ -190,8 +190,8 @@
     }
   ],
   "notes": [
-    "NBA only (SportStatsAPI league code l1jy).",
-    "Up to five recent completed NBA games per team; at least three required.",
+    "All basketball leagues and competitions returned by SportStatsAPI.",
+    "Up to five recent completed games per team within the same league; at least three required.",
     "Up to ten strongest winner predictions. Estimates are not guarantees.",
     "Data: SportStatsAPI (https://sportstatsapi.com).",
     "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
