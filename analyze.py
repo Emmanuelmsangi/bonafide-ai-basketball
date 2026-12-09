@@ -24,7 +24,16 @@ def api_matches(params):
     body = response.json()
     if body.get("success") is False or body.get("error"):
         raise RuntimeError(str(body.get("error") or body))
-    return body.get("data") or [], body.get("meta") or {}
+    meta = body.get("meta") or {}
+    rows = body.get("data") or []
+    if not isinstance(rows, list):
+        raise RuntimeError("SportStatsAPI returned an unexpected data shape: " + type(rows).__name__)
+    print("API response diagnostics: success=" + str(body.get("success")) +
+          "; data_rows=" + str(len(rows)) +
+          "; meta_total=" + str(meta.get("total")) +
+          "; meta_warnings=" + str(meta.get("warnings")) +
+          "; meta_has_more=" + str(meta.get("has_more")))
+    return rows, meta
 
 def read_json(path, default):
     try:
