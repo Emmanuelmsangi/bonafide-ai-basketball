@@ -46,14 +46,26 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json docs/performance.json docs/history.json
-          if git diff --cached --quiet; then
-            echo "No performance changes to save."
-          else
+          # Generated JSON files can be updated by another scheduled/manual run.
+          # Rebase conflicts are avoided by rebuilding the generated-data commit
+          # on top of the latest main branch before each push attempt.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --mixed origin/main
+            git add docs/data.json docs/performance.json docs/history.json
+            if git diff --cached --quiet; then
+              echo "No performance changes to save."
+              exit 0
+            fi
             git commit -m "Update BONAFIDE AI Basketball performance"
-            git pull --rebase origin main
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "Performance data saved."
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; refreshing main and retrying."
+          done
+          echo "Could not save generated performance data after three attempts."
+          exit 1
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
       - name: Upload dashboard
