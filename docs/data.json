@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T03:48:52.874688-06:00",
+  "generated_at": "2026-12-09T03:51:27.185438-06:00",
   "date": "2026-12-09",
   "fixtures_found": 0,
   "fixtures_analyzed": 0,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 100,
+  "recent_matches_loaded": 114,
   "picks": [],
   "notes": [
     "NBA only (SportStatsAPI league code l1jy).",
