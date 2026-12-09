@@ -28,11 +28,14 @@ def api_matches(params):
     rows = body.get("data") or []
     if not isinstance(rows, list):
         raise RuntimeError("SportStatsAPI returned an unexpected data shape: " + type(rows).__name__)
+    sample = rows[0] if rows else {}
     print("API response diagnostics: success=" + str(body.get("success")) +
           "; data_rows=" + str(len(rows)) +
           "; meta_total=" + str(meta.get("total")) +
           "; meta_warnings=" + str(meta.get("warnings")) +
-          "; meta_has_more=" + str(meta.get("has_more")))
+          "; meta_has_more=" + str(meta.get("has_more")) +
+          "; sample_keys=" + str(sorted(sample.keys())) +
+          "; sample_identity=" + str({k: sample.get(k) for k in ("id","match_id","code","start_at","start_date","status","status_code","league_id","league_name")}))
     return rows, meta
 
 def read_json(path, default):
