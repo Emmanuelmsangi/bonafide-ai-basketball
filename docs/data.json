@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:16:49.835847-06:00",
+  "generated_at": "2026-12-09T04:22:29.348653-06:00",
   "date": "2026-12-09",
   "forecast_window_days": 3,
   "fixtures_found": 113,
@@ -22,6 +22,55 @@
       "projected_home_points": 113.0,
       "projected_away_points": 99.7,
       "projected_total_points": 212.8,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 92.0,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 83.8,
+          "away_probability": 16.2,
+          "confidence": 83.8,
+          "projected_home_points": 26.9,
+          "projected_away_points": 23.7,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 57.4,
+          "away_probability": 42.6,
+          "confidence": 57.4,
+          "projected_home_points": 27.4,
+          "projected_away_points": 26.8,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 82.8,
+          "away_probability": 17.2,
+          "confidence": 82.8,
+          "projected_home_points": 27.4,
+          "projected_away_points": 24.3,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 37.1,
+          "away_probability": 62.9,
+          "confidence": 62.9,
+          "projected_home_points": 27.6,
+          "projected_away_points": 28.6,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -40,6 +89,55 @@
       "projected_home_points": 117.3,
       "projected_away_points": 105.6,
       "projected_total_points": 222.9,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 90.4,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 66.8,
+          "away_probability": 33.2,
+          "confidence": 66.8,
+          "projected_home_points": 28.4,
+          "projected_away_points": 27.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 44.4,
+          "away_probability": 55.6,
+          "confidence": 55.6,
+          "projected_home_points": 27.7,
+          "projected_away_points": 28.1,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 81.7,
+          "away_probability": 18.3,
+          "confidence": 81.7,
+          "projected_home_points": 29.0,
+          "projected_away_points": 26.1,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 50.4,
+          "away_probability": 49.6,
+          "confidence": 50.4,
+          "projected_home_points": 28.3,
+          "projected_away_points": 28.3,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -58,6 +156,55 @@
       "projected_home_points": 120.2,
       "projected_away_points": 108.9,
       "projected_total_points": 229.1,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 89.7,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 65.8,
+          "away_probability": 34.2,
+          "confidence": 65.8,
+          "projected_home_points": 28.4,
+          "projected_away_points": 27.1,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 21.4,
+          "away_probability": 78.6,
+          "confidence": 78.6,
+          "projected_home_points": 27.8,
+          "projected_away_points": 30.4,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 74.6,
+          "away_probability": 25.4,
+          "confidence": 74.6,
+          "projected_home_points": 28.9,
+          "projected_away_points": 26.8,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 77.3,
+          "away_probability": 22.7,
+          "confidence": 77.3,
+          "projected_home_points": 31.0,
+          "projected_away_points": 28.6,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -76,6 +223,55 @@
       "projected_home_points": 115.5,
       "projected_away_points": 106.3,
       "projected_total_points": 221.8,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 85.3,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 53.7,
+          "away_probability": 46.3,
+          "confidence": 53.7,
+          "projected_home_points": 27.2,
+          "projected_away_points": 26.9,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 69.0,
+          "away_probability": 31.0,
+          "confidence": 69.0,
+          "projected_home_points": 28.2,
+          "projected_away_points": 26.6,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 57.6,
+          "away_probability": 42.4,
+          "confidence": 57.6,
+          "projected_home_points": 29.9,
+          "projected_away_points": 29.3,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 36.9,
+          "away_probability": 63.1,
+          "confidence": 63.1,
+          "projected_home_points": 26.4,
+          "projected_away_points": 27.4,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -94,6 +290,55 @@
       "projected_home_points": 116.4,
       "projected_away_points": 108.3,
       "projected_total_points": 224.6,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Q3 winner",
+        "pick": "Away",
+        "confidence": 85.5,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 79.7,
+          "away_probability": 20.3,
+          "confidence": 79.7,
+          "projected_home_points": 29.9,
+          "projected_away_points": 27.2,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 51.7,
+          "away_probability": 48.3,
+          "confidence": 51.7,
+          "projected_home_points": 28.3,
+          "projected_away_points": 28.2,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 14.5,
+          "away_probability": 85.5,
+          "confidence": 85.5,
+          "projected_home_points": 26.5,
+          "projected_away_points": 30.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 61.8,
+          "away_probability": 38.2,
+          "confidence": 61.8,
+          "projected_home_points": 27.7,
+          "projected_away_points": 26.8,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -112,6 +357,55 @@
       "projected_home_points": 112.8,
       "projected_away_points": 104.9,
       "projected_total_points": 217.8,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 82.0,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Away",
+          "home_probability": 33.7,
+          "away_probability": 66.3,
+          "confidence": 66.3,
+          "projected_home_points": 27.1,
+          "projected_away_points": 28.5,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 59.5,
+          "away_probability": 40.5,
+          "confidence": 59.5,
+          "projected_home_points": 26.4,
+          "projected_away_points": 25.7,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 32.7,
+          "away_probability": 67.3,
+          "confidence": 67.3,
+          "projected_home_points": 26.6,
+          "projected_away_points": 28.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 76.2,
+          "away_probability": 23.8,
+          "confidence": 76.2,
+          "projected_home_points": 28.8,
+          "projected_away_points": 26.6,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -130,6 +424,55 @@
       "projected_home_points": 113.8,
       "projected_away_points": 106.2,
       "projected_total_points": 220.0,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 81.0,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Away",
+          "home_probability": 45.7,
+          "away_probability": 54.3,
+          "confidence": 54.3,
+          "projected_home_points": 27.6,
+          "projected_away_points": 27.9,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 58.7,
+          "away_probability": 41.3,
+          "confidence": 58.7,
+          "projected_home_points": 28.7,
+          "projected_away_points": 28.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 58.7,
+          "away_probability": 41.3,
+          "confidence": 58.7,
+          "projected_home_points": 28.5,
+          "projected_away_points": 27.8,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 35.3,
+          "away_probability": 64.7,
+          "confidence": 64.7,
+          "projected_home_points": 25.2,
+          "projected_away_points": 26.4,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -148,6 +491,55 @@
       "projected_home_points": 115.0,
       "projected_away_points": 108.3,
       "projected_total_points": 223.2,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Q3 winner",
+        "pick": "Away",
+        "confidence": 89.1,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 85.3,
+          "away_probability": 14.7,
+          "confidence": 85.3,
+          "projected_home_points": 28.5,
+          "projected_away_points": 25.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 61.2,
+          "away_probability": 38.8,
+          "confidence": 61.2,
+          "projected_home_points": 28.3,
+          "projected_away_points": 27.4,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 10.9,
+          "away_probability": 89.1,
+          "confidence": 89.1,
+          "projected_home_points": 23.9,
+          "projected_away_points": 28.0,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 33.6,
+          "away_probability": 66.4,
+          "confidence": 66.4,
+          "projected_home_points": 30.4,
+          "projected_away_points": 31.7,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -166,6 +558,55 @@
       "projected_home_points": 105.8,
       "projected_away_points": 101.3,
       "projected_total_points": 207.1,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Q4 winner",
+        "pick": "Away",
+        "confidence": 89.4,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 83.0,
+          "away_probability": 17.0,
+          "confidence": 83.0,
+          "projected_home_points": 28.0,
+          "projected_away_points": 24.9,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 34.2,
+          "away_probability": 65.8,
+          "confidence": 65.8,
+          "projected_home_points": 24.4,
+          "projected_away_points": 25.7,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 45.8,
+          "away_probability": 54.2,
+          "confidence": 54.2,
+          "projected_home_points": 27.1,
+          "projected_away_points": 27.4,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 10.6,
+          "away_probability": 89.4,
+          "confidence": 89.4,
+          "projected_home_points": 22.8,
+          "projected_away_points": 27.0,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -184,6 +625,55 @@
       "projected_home_points": 112.1,
       "projected_away_points": 108.1,
       "projected_total_points": 220.2,
+      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+      "best_market": {
+        "type": "Q3 winner",
+        "pick": "Away",
+        "confidence": 74.2,
+        "label": "MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Away",
+          "home_probability": 27.9,
+          "away_probability": 72.1,
+          "confidence": 72.1,
+          "projected_home_points": 25.5,
+          "projected_away_points": 27.3,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 59.8,
+          "away_probability": 40.2,
+          "confidence": 59.8,
+          "projected_home_points": 29.3,
+          "projected_away_points": 28.5,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 25.8,
+          "away_probability": 74.2,
+          "confidence": 74.2,
+          "projected_home_points": 26.2,
+          "projected_away_points": 28.2,
+          "home_sample": 5,
+          "away_sample": 5
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 42.5,
+          "away_probability": 57.5,
+          "confidence": 57.5,
+          "projected_home_points": 27.4,
+          "projected_away_points": 28.0,
+          "home_sample": 5,
+          "away_sample": 5
+        }
+      },
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
@@ -194,6 +684,8 @@
     "Up to five recent completed games per team within the same league; at least three required.",
     "Up to ten strongest winner predictions. Estimates are not guarantees.",
     "Data: SportStatsAPI (https://sportstatsapi.com).",
-    "No verified bookmaker lines are supplied, so no spread or totals betting picks are shown."
+    "Projected team points and game total are model estimates, not sportsbook lines.",
+    "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
+    "No verified bookmaker lines are supplied, so Over/Under and handicap sides are not recommended."
   ]
 }
