@@ -1,542 +1,542 @@
 [
   {
-    "code": "m2jf8c",
-    "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "23:40",
-    "start_at": "2026-12-12T23:40:00Z",
-    "home_team": {
-      "code": "tnf9",
-      "name": "Skyliners 3x3",
-      "display_name": "Skyliners 3x3"
-    },
     "away_team": {
       "code": "tnkb",
       "name": "DeQing 3x3",
       "display_name": "DeQing 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mohzk",
+    },
+    "home_team": {
+      "code": "tnf9",
+      "name": "Skyliners 3x3",
+      "display_name": "Skyliners 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf8c",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
+    "start_at": "2026-12-12T23:40:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "23:40",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "23:30",
-    "start_at": "2026-12-12T23:30:00Z",
-    "home_team": {
-      "code": "t1b4j",
-      "name": "Arizona State W",
-      "display_name": "Arizona State W"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b9y",
       "name": "Washington State W",
       "display_name": "Washington State W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mof9f",
+    },
+    "home_team": {
+      "code": "t1b4j",
+      "name": "Arizona State W",
+      "display_name": "Arizona State W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "mohzk",
     "sport": "basketball",
-    "league_code": "l1k7",
-    "division_code": "d2cf",
-    "league_name": "Argentina: Liga A",
-    "file_group": "argentina",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T23:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:30",
-    "start_at": "2026-12-12T23:30:00Z",
-    "home_team": {
-      "code": "tmqx",
-      "name": "Lanus",
-      "display_name": "Lanus"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "tmeb",
       "name": "Platense",
       "display_name": "Platense"
     },
+    "file_group": "argentina",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T13:45:41Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jo",
+    },
+    "home_team": {
+      "code": "tmqx",
+      "name": "Lanus",
+      "display_name": "Lanus"
+    },
+    "league_code": "l1k7",
+    "division_code": "d2cf",
+    "league_name": "Argentina: Liga A",
+    "code": "mof9f",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "start_at": "2026-12-12T23:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:30",
-    "start_at": "2026-12-12T23:30:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c1k",
+      "name": "Mississippi State",
+      "display_name": "Mississippi State"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c8a",
       "name": "Marquette",
       "display_name": "Marquette"
     },
-    "away_team": {
-      "code": "t1c1k",
-      "name": "Mississippi St.",
-      "display_name": "Mississippi St."
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9jp",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "mk9jo",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:30",
-    "start_at": "2026-12-12T23:30:00Z",
-    "home_team": {
-      "code": "t1c8w",
-      "name": "St. Louis Billikens",
-      "display_name": "St. Louis Billikens"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c14",
       "name": "DePaul",
       "display_name": "DePaul"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lh",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c8w",
+      "name": "St. Louis Billikens",
+      "display_name": "St. Louis Billikens"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "mk9jp",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:30",
-    "start_at": "2026-12-12T23:30:00Z",
-    "home_team": {
-      "code": "tnpz",
-      "name": "New Mexico",
-      "display_name": "New Mexico"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c3v",
       "name": "St. Marys (CA)",
       "display_name": "St. Marys (CA)"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf8b",
+    },
+    "home_team": {
+      "code": "tnpz",
+      "name": "New Mexico",
+      "display_name": "New Mexico"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9lh",
     "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
+    "start_at": "2026-12-12T23:30:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "23:30",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "23:15",
-    "start_at": "2026-12-12T23:15:00Z",
-    "home_team": {
-      "code": "tn5w",
-      "name": "Antwerp TOPdesk 3x3",
-      "display_name": "Antwerp TOPdesk 3x3"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "tnkd",
       "name": "Cibona 3x3",
       "display_name": "Cibona 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf6q",
+    },
+    "home_team": {
+      "code": "tn5w",
+      "name": "Antwerp TOPdesk 3x3",
+      "display_name": "Antwerp TOPdesk 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf8b",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
+    "start_at": "2026-12-12T23:15:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "23:15",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-06T05:14:46Z",
-    "start_date": "2026-12-12",
-    "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1b51",
-      "name": "Villanova W",
-      "display_name": "Villanova W"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b3c",
       "name": "West Virginia W",
       "display_name": "West Virginia W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-06T05:14:46Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf80",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b51",
+      "name": "Villanova W",
+      "display_name": "Villanova W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf6q",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1b3m",
-      "name": "South Carolina Upstate W",
-      "display_name": "South Carolina Upstate W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-06T05:14:46Z"
+  },
+  {
     "away_team": {
       "code": "t1b5t",
       "name": "Western Carolina W",
       "display_name": "Western Carolina W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf6p",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b3m",
+      "name": "South Carolina Upstate W",
+      "display_name": "South Carolina Upstate W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-06T05:14:46Z",
+    "code": "m2jf80",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1b97",
-      "name": "Creighton Bluejays W",
-      "display_name": "Creighton Bluejays W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b46",
       "name": "Kansas State W",
       "display_name": "Kansas State W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-06T05:14:46Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf75",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b97",
+      "name": "Creighton Bluejays W",
+      "display_name": "Creighton Bluejays W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf6p",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1b93",
-      "name": "Colorado Buffaloes W",
-      "display_name": "Colorado Buffaloes W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-06T05:14:46Z"
+  },
+  {
     "away_team": {
       "code": "t1b9s",
       "name": "San Francisco W",
       "display_name": "San Francisco W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7g",
+    },
+    "home_team": {
+      "code": "t1b93",
+      "name": "Colorado Buffaloes W",
+      "display_name": "Colorado Buffaloes W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "m2jf75",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1c3z",
-      "name": "Idaho State",
-      "display_name": "Idaho State"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1hu7",
       "name": "Justice College",
       "display_name": "Justice College"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2dsde",
+    },
+    "home_team": {
+      "code": "t1c3z",
+      "name": "Idaho State",
+      "display_name": "Idaho State"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "m2jf7g",
     "sport": "basketball",
-    "league_code": "ljm5",
-    "division_code": "d78z",
-    "league_name": "El Salvador: Segunda Categoría - Clausura",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-01T06:37:06Z",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1ptn",
-      "name": "9DN",
-      "display_name": "9DN"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1ptm",
       "name": "Westside Hoopers",
       "display_name": "Westside Hoopers"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-01T06:37:06Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mrios",
+    },
+    "home_team": {
+      "code": "t1ptn",
+      "name": "9DN",
+      "display_name": "9DN"
+    },
+    "league_code": "ljm5",
+    "division_code": "d78z",
+    "league_name": "El Salvador: Segunda Categoría - Clausura",
+    "code": "m2dsde",
     "sport": "basketball",
-    "league_code": "l1qs",
-    "division_code": "d6c1",
-    "league_name": "Usa: Nba G League - Preliminary",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "tmy5",
-      "name": "Cleveland Charge",
-      "display_name": "Cleveland Charge"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-01T06:37:06Z"
+  },
+  {
     "away_team": {
       "code": "t1gr3",
       "name": "Windy City Bulls",
       "display_name": "Windy City Bulls"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-11-07T04:58:12Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mofex",
+    },
+    "home_team": {
+      "code": "tmy5",
+      "name": "Cleveland Charge",
+      "display_name": "Cleveland Charge"
+    },
+    "league_code": "l1qs",
+    "division_code": "d6c1",
+    "league_name": "Usa: Nba G League - Preliminary",
+    "code": "mrios",
     "sport": "basketball",
-    "league_code": "l1k8",
-    "division_code": "d2es",
-    "league_name": "Brazil: Nbb",
-    "file_group": "brazil",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "to0d",
-      "name": "Mogi",
-      "display_name": "Mogi"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
     "away_team": {
       "code": "tmd6",
       "name": "Botafogo",
       "display_name": "Botafogo"
     },
+    "file_group": "brazil",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T13:47:47Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jq",
+    },
+    "home_team": {
+      "code": "to0d",
+      "name": "Mogi",
+      "display_name": "Mogi"
+    },
+    "league_code": "l1k8",
+    "division_code": "d2es",
+    "league_name": "Brazil: Nbb",
+    "code": "mofex",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1c8q",
-      "name": "Xavier",
-      "display_name": "Xavier"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
     "away_team": {
       "code": "t1c9k",
       "name": "Florida International",
       "display_name": "Florida International"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jr",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c8q",
+      "name": "Xavier",
+      "display_name": "Xavier"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "mk9jq",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1c3r",
-      "name": "Richmond Spiders",
-      "display_name": "Richmond Spiders"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c9s",
       "name": "Elon",
       "display_name": "Elon"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9js",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c3r",
+      "name": "Richmond Spiders",
+      "display_name": "Richmond Spiders"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-23T13:13:07Z",
+    "code": "mk9jr",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "23:00",
-    "start_at": "2026-12-12T23:00:00Z",
-    "home_team": {
-      "code": "t1c3z",
-      "name": "Idaho State",
-      "display_name": "Idaho State"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1cdh",
       "name": "Justice",
       "display_name": "Justice"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-23T13:13:07Z",
       "state_changed_at": null,
       "stale": false
-    }
+    },
+    "home_team": {
+      "code": "t1c3z",
+      "name": "Idaho State",
+      "display_name": "Idaho State"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9js",
+    "sport": "basketball",
+    "start_at": "2026-12-12T23:00:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "23:00",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-23T13:13:07Z"
   },
   {
     "code": "mar9n",
@@ -568,2412 +568,2441 @@
     }
   },
   {
-    "code": "mbkaq",
-    "sport": "basketball",
-    "league_code": "l2js",
-    "division_code": "d2on",
-    "league_name": "Slovakia: 2. liga - Západ",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-11-29T15:33:00Z",
-    "start_date": "2026-12-12",
-    "start_time": "22:59",
-    "start_at": "2026-12-12T22:59:00Z",
-    "home_team": {
-      "code": "tsg8",
-      "name": "NBK Nedožery - Brezany",
-      "display_name": "NBK Nedožery - Brezany"
-    },
     "away_team": {
       "code": "tsg6",
       "name": "BK DSG Dunajská Streda",
       "display_name": "BK DSG Dunajská Streda"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-11-29T15:33:00Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jt",
+    },
+    "home_team": {
+      "code": "tsg8",
+      "name": "NBK Nedožery - Brezany",
+      "display_name": "NBK Nedožery - Brezany"
+    },
+    "league_code": "l2js",
+    "division_code": "d2on",
+    "league_name": "Slovakia: 2. liga - Západ",
+    "code": "mbkaq",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
+    "start_at": "2026-12-12T22:59:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "22:59",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
-    "start_date": "2026-12-12",
-    "start_time": "22:30",
-    "start_at": "2026-12-12T22:30:00Z",
-    "home_team": {
-      "code": "t1ca0",
-      "name": "Cal Poly",
-      "display_name": "Cal Poly"
-    },
+    "updated_at": "2026-11-29T15:33:00Z"
+  },
+  {
     "away_team": {
       "code": "t1cb8",
       "name": "Montana",
       "display_name": "Montana"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9ju",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1ca0",
+      "name": "Cal Poly",
+      "display_name": "Cal Poly"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9jt",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:30",
-    "start_at": "2026-12-12T22:30:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c2b",
+      "name": "Miami",
+      "display_name": "Miami"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c2f",
       "name": "Texas",
       "display_name": "Texas"
     },
-    "away_team": {
-      "code": "t1c2b",
-      "name": "Miami (FL)",
-      "display_name": "Miami (FL)"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9lq",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-07T12:08:11Z",
+    "code": "mk9ju",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:30",
-    "start_at": "2026-12-12T22:30:00Z",
-    "home_team": {
-      "code": "t1c7x",
-      "name": "South Dakota St.",
-      "display_name": "South Dakota St."
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c3s",
       "name": "Idaho",
       "display_name": "Idaho"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-07T12:08:11Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mfmwd",
+    },
+    "home_team": {
+      "code": "t1c7x",
+      "name": "South Dakota St.",
+      "display_name": "South Dakota St."
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9lq",
     "sport": "basketball",
-    "league_code": "l2ji",
-    "division_code": "d20u",
-    "league_name": "Argentina: Liga Argentina",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-03T17:35:00Z",
+    "start_at": "2026-12-12T22:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:30",
-    "start_at": "2026-12-12T22:30:00Z",
-    "home_team": {
-      "code": "ts40",
-      "name": "Union (SF)",
-      "display_name": "Union (SF)"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T12:08:11Z"
+  },
+  {
     "away_team": {
       "code": "ts4u",
       "name": "Independiente (SDE)",
       "display_name": "Independiente (SDE)"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-03T17:35:00Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "moalu",
+    },
+    "home_team": {
+      "code": "ts40",
+      "name": "Union (SF)",
+      "display_name": "Union (SF)"
+    },
+    "league_code": "l2ji",
+    "division_code": "d20u",
+    "league_name": "Argentina: Liga Argentina",
+    "code": "mfmwd",
     "sport": "basketball",
-    "league_code": "l1jy",
-    "division_code": "d1se",
-    "league_name": "Usa: Nba",
-    "file_group": "usa",
+    "start_at": "2026-12-12T22:30:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "22:30",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
-    "start_date": "2026-12-12",
-    "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "tm5m",
-      "name": "Memphis Grizzlies",
-      "display_name": "Memphis Grizzlies"
-    },
+    "updated_at": "2026-12-03T17:35:00Z"
+  },
+  {
     "away_team": {
       "code": "tm3d",
       "name": "Milwaukee Bucks",
       "display_name": "Milwaukee Bucks"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7z",
+    },
+    "home_team": {
+      "code": "tm5m",
+      "name": "Memphis Grizzlies",
+      "display_name": "Memphis Grizzlies"
+    },
+    "league_code": "l1jy",
+    "division_code": "d1se",
+    "league_name": "Usa: Nba",
+    "code": "moalu",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1b9q",
-      "name": "Washington W",
-      "display_name": "Washington W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
     "away_team": {
       "code": "t1ba9",
       "name": "Northern Colorado W",
       "display_name": "Northern Colorado W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7y",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b9q",
+      "name": "Washington W",
+      "display_name": "Washington W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7z",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1ba5",
-      "name": "UC Irvine Anteaters W",
-      "display_name": "UC Irvine Anteaters W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b8v",
       "name": "UTEP Miners W",
       "display_name": "UTEP Miners W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7u",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1ba5",
+      "name": "UC Irvine Anteaters W",
+      "display_name": "UC Irvine Anteaters W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7y",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1ba0",
-      "name": "Pepperdine W",
-      "display_name": "Pepperdine W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b9n",
       "name": "Utah Valley Wolverines W",
       "display_name": "Utah Valley Wolverines W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jv",
+    },
+    "home_team": {
+      "code": "t1ba0",
+      "name": "Pepperdine W",
+      "display_name": "Pepperdine W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "m2jf7u",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1c2j",
-      "name": "Syracuse",
-      "display_name": "Syracuse"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1en3",
       "name": "Mercyhurst Lakers",
       "display_name": "Mercyhurst Lakers"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lm",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c2j",
+      "name": "Syracuse",
+      "display_name": "Syracuse"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9jv",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c6s",
+      "name": "UNC Wilmington",
+      "display_name": "UNC Wilmington"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1bzs",
       "name": "Georgia Southern",
       "display_name": "Georgia Southern"
     },
-    "away_team": {
-      "code": "t1c6s",
-      "name": "NC Wilmington",
-      "display_name": "NC Wilmington"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9jy",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9lm",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1c72",
-      "name": "Portland State",
-      "display_name": "Portland State"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1cbr",
       "name": "George Fox",
       "display_name": "George Fox"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9li",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c72",
+      "name": "Portland State",
+      "display_name": "Portland State"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "mk9jy",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
-    "home_team": {
-      "code": "t1c73",
-      "name": "Pacific",
-      "display_name": "Pacific"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c5e",
       "name": "Utah Valley State",
       "display_name": "Utah Valley State"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lu",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c73",
+      "name": "Pacific",
+      "display_name": "Pacific"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9li",
+    "sport": "basketball",
+    "start_at": "2026-12-12T22:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "22:00",
-    "start_at": "2026-12-12T22:00:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c91",
+      "name": "East Tennessee State",
+      "display_name": "East Tennessee State"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1cal",
       "name": "Jacksonville State",
       "display_name": "Jacksonville State"
     },
-    "away_team": {
-      "code": "t1c91",
-      "name": "East Tennessee St",
-      "display_name": "East Tennessee St"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "m2jf8a",
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9lu",
     "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
+    "start_at": "2026-12-12T22:00:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "22:00",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "21:45",
-    "start_at": "2026-12-12T21:45:00Z",
-    "home_team": {
-      "code": "tnf6",
-      "name": "Bonn 3x3",
-      "display_name": "Bonn 3x3"
-    },
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "tmbd",
       "name": "Ulaanbaatar 3x3",
       "display_name": "Ulaanbaatar 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9k0",
+    },
+    "home_team": {
+      "code": "tnf6",
+      "name": "Bonn 3x3",
+      "display_name": "Bonn 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf8a",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
+    "start_at": "2026-12-12T21:45:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "21:45",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
-    "start_date": "2026-12-12",
-    "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
-    "home_team": {
-      "code": "t1c8c",
-      "name": "TCU",
-      "display_name": "TCU"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c1t",
       "name": "Clemson",
       "display_name": "Clemson"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9k1",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c8c",
+      "name": "TCU",
+      "display_name": "TCU"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k0",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
-    "home_team": {
-      "code": "tncn",
-      "name": "Rutgers",
-      "display_name": "Rutgers"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c3b",
       "name": "Seton Hall",
       "display_name": "Seton Hall"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9k2",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "tncn",
+      "name": "Rutgers",
+      "display_name": "Rutgers"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k1",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c20",
+      "name": "Kansas City",
+      "display_name": "Kansas City"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c4s",
       "name": "Southeast Missouri State",
       "display_name": "Southeast Missouri State"
     },
-    "away_team": {
-      "code": "t1c20",
-      "name": "UMKC",
-      "display_name": "UMKC"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9k3",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k2",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
-    "home_team": {
-      "code": "t1c5d",
-      "name": "Fresno State",
-      "display_name": "Fresno State"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c7t",
       "name": "San Francisco",
       "display_name": "San Francisco"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lx",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c5d",
+      "name": "Fresno State",
+      "display_name": "Fresno State"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k3",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c99",
+      "name": "Mississippi U for Women",
+      "display_name": "Mississippi U for Women"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c8s",
       "name": "Troy",
       "display_name": "Troy"
     },
-    "away_team": {
-      "code": "t1c99",
-      "name": "MUW Owls",
-      "display_name": "MUW Owls"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9k4",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "mk9lx",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
-    "home_team": {
-      "code": "t1c9z",
-      "name": "Brigham Young",
-      "display_name": "Brigham Young"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c6u",
       "name": "CS Fullerton",
       "display_name": "CS Fullerton"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9k5",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c9z",
+      "name": "Brigham Young",
+      "display_name": "Brigham Young"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k4",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:30",
-    "start_at": "2026-12-12T21:30:00Z",
-    "home_team": {
-      "code": "tnq0",
-      "name": "Michigan",
-      "display_name": "Michigan"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c1a",
       "name": "Northwestern",
       "display_name": "Northwestern"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf89",
+    },
+    "home_team": {
+      "code": "tnq0",
+      "name": "Michigan",
+      "display_name": "Michigan"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9k5",
     "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
+    "start_at": "2026-12-12T21:30:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "21:30",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "21:20",
-    "start_at": "2026-12-12T21:20:00Z",
-    "home_team": {
-      "code": "tmpo",
-      "name": "Ub 3x3",
-      "display_name": "Ub 3x3"
-    },
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "tnf9",
       "name": "Skyliners 3x3",
       "display_name": "Skyliners 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7x",
+    },
+    "home_team": {
+      "code": "tmpo",
+      "name": "Ub 3x3",
+      "display_name": "Ub 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf89",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
+    "start_at": "2026-12-12T21:20:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "21:20",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-06T05:14:46Z",
-    "start_date": "2026-12-12",
-    "start_time": "21:15",
-    "start_at": "2026-12-12T21:15:00Z",
-    "home_team": {
-      "code": "t1b4f",
-      "name": "Colorado State W",
-      "display_name": "Colorado State W"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b40",
       "name": "Troy W",
       "display_name": "Troy W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-06T05:14:46Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf76",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b4f",
+      "name": "Colorado State W",
+      "display_name": "Colorado State W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
+    "code": "m2jf7x",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:15:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "21:15",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1b9u",
-      "name": "Seattle U Redhawks W",
-      "display_name": "Seattle U Redhawks W"
-    },
+    "updated_at": "2026-12-06T05:14:46Z"
+  },
+  {
     "away_team": {
       "code": "t2fvx",
       "name": "Lewis & Clark River Otters W",
       "display_name": "Lewis & Clark River Otters W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7t",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b9u",
+      "name": "Seattle U Redhawks W",
+      "display_name": "Seattle U Redhawks W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf76",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1b7z",
-      "name": "North Florida W",
-      "display_name": "North Florida W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1hnu",
       "name": "Coastal Georgia W",
       "display_name": "Coastal Georgia W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "moi65",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b7z",
+      "name": "North Florida W",
+      "display_name": "North Florida W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7t",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1b44",
-      "name": "Utah Utes W",
-      "display_name": "Utah Utes W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b6p",
       "name": "Wisc. Green Bay W",
       "display_name": "Wisc. Green Bay W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
-    }
-  },
-  {
-    "code": "moi3k",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b44",
+      "name": "Utah Utes W",
+      "display_name": "Utah Utes W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "moi65",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1b4r",
-      "name": "Nevada W",
-      "display_name": "Nevada W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b9v",
       "name": "Saint Marys Gaels W",
       "display_name": "Saint Marys Gaels W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mnuhw",
+    },
+    "home_team": {
+      "code": "t1b4r",
+      "name": "Nevada W",
+      "display_name": "Nevada W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "moi3k",
     "sport": "basketball",
-    "league_code": "l1ly",
-    "division_code": "d35n",
-    "league_name": "Portugal: Lpb",
-    "file_group": "portugal",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "tmht",
-      "name": "Esgueira",
-      "display_name": "Esgueira"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "tn52",
       "name": "Braga",
       "display_name": "Braga"
     },
+    "file_group": "portugal",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T07:37:42Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lo",
+    },
+    "home_team": {
+      "code": "tmht",
+      "name": "Esgueira",
+      "display_name": "Esgueira"
+    },
+    "league_code": "l1ly",
+    "division_code": "d35n",
+    "league_name": "Portugal: Lpb",
+    "code": "mnuhw",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c6w",
+      "name": "North Carolina A&T",
+      "display_name": "North Carolina A&T"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c5z",
       "name": "Furman",
       "display_name": "Furman"
     },
-    "away_team": {
-      "code": "t1c6w",
-      "name": "N. Carolina A&T",
-      "display_name": "N. Carolina A&T"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9k6",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9lo",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1c4r",
-      "name": "South Carolina",
-      "display_name": "South Carolina"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c9o",
       "name": "Youngstown State",
       "display_name": "Youngstown State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9k7",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c4r",
+      "name": "South Carolina",
+      "display_name": "South Carolina"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k6",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c24",
+      "name": "South Carolina Upstate",
+      "display_name": "South Carolina Upstate"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c04",
       "name": "Davidson",
       "display_name": "Davidson"
     },
-    "away_team": {
-      "code": "t1c24",
-      "name": "USC Upstate",
-      "display_name": "USC Upstate"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mk9k9",
-    "sport": "basketball",
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k7",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1c1f",
-      "name": "Louisiana Tech",
-      "display_name": "Louisiana Tech"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c8n",
       "name": "Stephen F. Austin",
       "display_name": "Stephen F. Austin"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9ka",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c1f",
+      "name": "Louisiana Tech",
+      "display_name": "Louisiana Tech"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9k9",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1c9q",
-      "name": "Oregon",
-      "display_name": "Oregon"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c8t",
       "name": "Indiana State",
       "display_name": "Indiana State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kb",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c9q",
+      "name": "Oregon",
+      "display_name": "Oregon"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9ka",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1c9f",
-      "name": "Kentucky",
-      "display_name": "Kentucky"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c6x",
       "name": "Louisville",
       "display_name": "Louisville"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9l1",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c9f",
+      "name": "Kentucky",
+      "display_name": "Kentucky"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9kb",
+    "sport": "basketball",
+    "start_at": "2026-12-12T21:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "21:00",
-    "start_at": "2026-12-12T21:00:00Z",
-    "home_team": {
-      "code": "t1c0s",
-      "name": "Hampton",
-      "display_name": "Hampton"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c1w",
       "name": "Norfolk State",
       "display_name": "Norfolk State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf88",
+    },
+    "home_team": {
+      "code": "t1c0s",
+      "name": "Hampton",
+      "display_name": "Hampton"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9l1",
     "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
+    "start_at": "2026-12-12T21:00:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "21:00",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:55",
-    "start_at": "2026-12-12T20:55:00Z",
-    "home_team": {
-      "code": "tmbv",
-      "name": "Amsterdam 3x3",
-      "display_name": "Amsterdam 3x3"
-    },
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "tn5w",
       "name": "Antwerp TOPdesk 3x3",
       "display_name": "Antwerp TOPdesk 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kc",
+    },
+    "home_team": {
+      "code": "tmbv",
+      "name": "Amsterdam 3x3",
+      "display_name": "Amsterdam 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf88",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
+    "start_at": "2026-12-12T20:55:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:55",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:45",
-    "start_at": "2026-12-12T20:45:00Z",
-    "home_team": {
-      "code": "t1c6g",
-      "name": "UNLV",
-      "display_name": "UNLV"
-    },
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c07",
       "name": "Washington State",
       "display_name": "Washington State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf87",
+    },
+    "home_team": {
+      "code": "t1c6g",
+      "name": "UNLV",
+      "display_name": "UNLV"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9kc",
     "sport": "basketball",
-    "league_code": "lwk9",
-    "division_code": "d83n",
-    "league_name": "World: World Tour Final 3x3",
-    "file_group": "world",
+    "start_at": "2026-12-12T20:45:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:45",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:30",
-    "start_at": "2026-12-12T20:30:00Z",
-    "home_team": {
-      "code": "tmb7",
-      "name": "Liman 3x3",
-      "display_name": "Liman 3x3"
-    },
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "tn5v",
       "name": "Miami 3x3",
       "display_name": "Miami 3x3"
     },
+    "file_group": "world",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7a",
+    },
+    "home_team": {
+      "code": "tmb7",
+      "name": "Liman 3x3",
+      "display_name": "Liman 3x3"
+    },
+    "league_code": "lwk9",
+    "division_code": "d83n",
+    "league_name": "World: World Tour Final 3x3",
+    "code": "m2jf87",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T20:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:30",
-    "start_at": "2026-12-12T20:30:00Z",
-    "home_team": {
-      "code": "t1b2f",
-      "name": "Kent State W",
-      "display_name": "Kent State W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b32",
       "name": "Marshall Thundering W",
       "display_name": "Marshall Thundering W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kd",
+    },
+    "home_team": {
+      "code": "t1b2f",
+      "name": "Kent State W",
+      "display_name": "Kent State W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "m2jf7a",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "start_at": "2026-12-12T20:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:30",
-    "start_at": "2026-12-12T20:30:00Z",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
+    "away_team": {
+      "code": "t1c4z",
+      "name": "St. John's",
+      "display_name": "St. John's"
+    },
+    "file_group": "ncaa",
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
+      "state_changed_at": null,
+      "stale": false
+    },
     "home_team": {
       "code": "t1c1n",
       "name": "Alabama",
       "display_name": "Alabama"
     },
-    "away_team": {
-      "code": "t1c4z",
-      "name": "St. John's (N.Y.)",
-      "display_name": "St. John's (N.Y.)"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
-      "state_changed_at": null,
-      "stale": false
-    }
-  },
-  {
-    "code": "mhab3",
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9kd",
     "sport": "basketball",
-    "league_code": "lizm",
-    "division_code": "d5zq",
-    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone E",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:56:51Z",
+    "start_at": "2026-12-12T20:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:30",
-    "start_at": "2026-12-12T20:30:00Z",
-    "home_team": {
-      "code": "t15bm",
-      "name": "Montemurlo Basket",
-      "display_name": "Montemurlo Basket"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t15bk",
       "name": "Wolf Basket Pistoia",
       "display_name": "Wolf Basket Pistoia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:56:51Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb3qt",
+    },
+    "home_team": {
+      "code": "t15bm",
+      "name": "Montemurlo Basket",
+      "display_name": "Montemurlo Basket"
+    },
+    "league_code": "lizm",
+    "division_code": "d5zq",
+    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone E",
+    "code": "mhab3",
     "sport": "basketball",
-    "league_code": "l29j",
-    "division_code": "de4",
-    "league_name": "Italy: Serie B Interregionale - Girone C",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-08T04:33:21Z",
+    "start_at": "2026-12-12T20:30:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:30",
-    "start_at": "2026-12-12T20:30:00Z",
-    "home_team": {
-      "code": "to6f",
-      "name": "AO Aurora Basket Chiavari",
-      "display_name": "AO Aurora Basket Chiavari"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:56:51Z"
+  },
+  {
     "away_team": {
       "code": "to6g",
       "name": "Union Basket Prato",
       "display_name": "Union Basket Prato"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-08T04:33:21Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mh4o7",
+    },
+    "home_team": {
+      "code": "to6f",
+      "name": "AO Aurora Basket Chiavari",
+      "display_name": "AO Aurora Basket Chiavari"
+    },
+    "league_code": "l29j",
+    "division_code": "de4",
+    "league_name": "Italy: Serie B Interregionale - Girone C",
+    "code": "mb3qt",
     "sport": "basketball",
-    "league_code": "lj26",
-    "division_code": "d632",
-    "league_name": "Italy: Promozione Femminile Lombardia - Girone C",
+    "start_at": "2026-12-12T20:30:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:30",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:50:42Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:20",
-    "start_at": "2026-12-12T20:20:00Z",
-    "home_team": {
-      "code": "t14r9",
-      "name": "Virtus S.Agostino",
-      "display_name": "Virtus S.Agostino"
-    },
+    "updated_at": "2026-12-08T04:33:21Z"
+  },
+  {
     "away_team": {
       "code": "t14r5",
       "name": "Basket Femminile Milano Bianco",
       "display_name": "Basket Femminile Milano Bianco"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:50:42Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mh97h",
+    },
+    "home_team": {
+      "code": "t14r9",
+      "name": "Virtus S.Agostino",
+      "display_name": "Virtus S.Agostino"
+    },
+    "league_code": "lj26",
+    "division_code": "d632",
+    "league_name": "Italy: Promozione Femminile Lombardia - Girone C",
+    "code": "mh4o7",
     "sport": "basketball",
-    "league_code": "liyo",
-    "division_code": "d5yk",
-    "league_name": "Italy: Divisione Regionale 1 Toscana - Girone B",
+    "start_at": "2026-12-12T20:20:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:20",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:55:39Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "t158q",
-      "name": "BCL LAB Lucca",
-      "display_name": "BCL LAB Lucca"
-    },
+    "updated_at": "2026-10-22T08:50:42Z"
+  },
+  {
     "away_team": {
       "code": "t158s",
       "name": "Libertas Basket Lucca",
       "display_name": "Libertas Basket Lucca"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mh97g",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t158q",
+      "name": "BCL LAB Lucca",
+      "display_name": "BCL LAB Lucca"
+    },
     "league_code": "liyo",
     "division_code": "d5yk",
     "league_name": "Italy: Divisione Regionale 1 Toscana - Girone B",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:55:39Z",
+    "code": "mh97h",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "t158k",
-      "name": "Studio Arcadia Valdicornia",
-      "display_name": "Studio Arcadia Valdicornia"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:55:39Z"
+  },
+  {
     "away_team": {
       "code": "t158l",
       "name": "Centro Minibk Carrara",
       "display_name": "Centro Minibk Carrara"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mh51r",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t158k",
+      "name": "Studio Arcadia Valdicornia",
+      "display_name": "Studio Arcadia Valdicornia"
+    },
     "league_code": "liyo",
-    "division_code": "d5yb",
-    "league_name": "Italy: Divisione Regionale 1 Marche - Girone B",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:51:09Z",
+    "division_code": "d5yk",
+    "league_name": "Italy: Divisione Regionale 1 Toscana - Girone B",
+    "code": "mh97g",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "t14sn",
-      "name": "Marcozzi Fine Food Philosophy ",
-      "display_name": "Marcozzi Fine Food Philosophy "
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:55:39Z"
+  },
+  {
     "away_team": {
       "code": "t14sm",
       "name": "ASD Fochi Pollenza ",
       "display_name": "ASD Fochi Pollenza "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:51:09Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mgznn",
+    },
+    "home_team": {
+      "code": "t14sn",
+      "name": "Marcozzi Fine Food Philosophy ",
+      "display_name": "Marcozzi Fine Food Philosophy "
+    },
+    "league_code": "liyo",
+    "division_code": "d5yb",
+    "league_name": "Italy: Divisione Regionale 1 Marche - Girone B",
+    "code": "mh51r",
     "sport": "basketball",
-    "league_code": "lizm",
-    "division_code": "d5yu",
-    "league_name": "Italy: Divisione Regionale 3 Campania - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-23T09:13:12Z",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "t1b0v",
-      "name": "Pakito Party CSA 79",
-      "display_name": "Pakito Party CSA 79"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:51:09Z"
+  },
+  {
     "away_team": {
       "code": "t14bw",
       "name": "Suessa Lions",
       "display_name": "Suessa Lions"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-23T09:13:12Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb6mp",
+    },
+    "home_team": {
+      "code": "t1b0v",
+      "name": "Pakito Party CSA 79",
+      "display_name": "Pakito Party CSA 79"
+    },
+    "league_code": "lizm",
+    "division_code": "d5yu",
+    "league_name": "Italy: Divisione Regionale 3 Campania - Girone A",
+    "code": "mgznn",
     "sport": "basketball",
-    "league_code": "l2az",
-    "division_code": "d97",
-    "league_name": "Italy: Serie C Umbria - Conference G",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T05:01:12Z",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "tovj",
-      "name": "Basket Macerata S.S.D.A R.L.",
-      "display_name": "Basket Macerata S.S.D.A R.L."
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-23T09:13:12Z"
+  },
+  {
     "away_team": {
       "code": "tovh",
       "name": "Tecnoasdllazio - NPC RI-BASKET",
       "display_name": "Tecnoasdllazio - NPC RI-BASKET"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T05:01:12Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb67y",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "tovj",
+      "name": "Basket Macerata S.S.D.A R.L.",
+      "display_name": "Basket Macerata S.S.D.A R.L."
+    },
     "league_code": "l2az",
-    "division_code": "d96",
-    "league_name": "Italy: Serie C Toscana",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T09:59:12Z",
+    "division_code": "d97",
+    "league_name": "Italy: Serie C Umbria - Conference G",
+    "code": "mb6mp",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "tos4",
-      "name": "Boldrini Selleria Fucecchio",
-      "display_name": "Boldrini Selleria Fucecchio"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T05:01:12Z"
+  },
+  {
     "away_team": {
       "code": "tos8",
       "name": "Pall. Sansepolcro",
       "display_name": "Pall. Sansepolcro"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T09:59:12Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb5ar",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "tos4",
+      "name": "Boldrini Selleria Fucecchio",
+      "display_name": "Boldrini Selleria Fucecchio"
+    },
     "league_code": "l2az",
-    "division_code": "d92",
-    "league_name": "Italy: Serie C Piemonte - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T10:10:03Z",
+    "division_code": "d96",
+    "league_name": "Italy: Serie C Toscana",
+    "code": "mb67y",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "tokm",
-      "name": "CO.GA.L. Savigliano",
-      "display_name": "CO.GA.L. Savigliano"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T09:59:12Z"
+  },
+  {
     "away_team": {
       "code": "toko",
       "name": "Seagulls Genova",
       "display_name": "Seagulls Genova"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T10:10:03Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb5aq",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "tokm",
+      "name": "CO.GA.L. Savigliano",
+      "display_name": "CO.GA.L. Savigliano"
+    },
     "league_code": "l2az",
     "division_code": "d92",
     "league_name": "Italy: Serie C Piemonte - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T10:10:03Z",
+    "code": "mb5ar",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "tokl",
-      "name": "A.S.D. 5 Pari",
-      "display_name": "A.S.D. 5 Pari"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T10:10:03Z"
+  },
+  {
     "away_team": {
       "code": "tokn",
       "name": "Basket College Novara",
       "display_name": "Basket College Novara"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T10:10:03Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb4mt",
+    },
+    "home_team": {
+      "code": "tokl",
+      "name": "A.S.D. 5 Pari",
+      "display_name": "A.S.D. 5 Pari"
+    },
+    "league_code": "l2az",
+    "division_code": "d92",
+    "league_name": "Italy: Serie C Piemonte - Girone A",
+    "code": "mb5aq",
     "sport": "basketball",
-    "league_code": "l29e",
-    "division_code": "dip",
-    "league_name": "Italy: Serie C Femminile Lombardia - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T10:10:12Z",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "to9h",
-      "name": "Basket Piu' Rezzato",
-      "display_name": "Basket Piu' Rezzato"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T10:10:03Z"
+  },
+  {
     "away_team": {
       "code": "to9n",
       "name": "Usmate",
       "display_name": "Usmate"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T10:10:12Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb4ms",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "to9h",
+      "name": "Basket Piu' Rezzato",
+      "display_name": "Basket Piu' Rezzato"
+    },
     "league_code": "l29e",
     "division_code": "dip",
     "league_name": "Italy: Serie C Femminile Lombardia - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-19T10:10:12Z",
+    "code": "mb4mt",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "to9d",
-      "name": "Basket Robbiano",
-      "display_name": "Basket Robbiano"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T10:10:12Z"
+  },
+  {
     "away_team": {
       "code": "to9l",
       "name": "Vidardo Basket",
       "display_name": "Vidardo Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-19T10:10:12Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mb37o",
+    },
+    "home_team": {
+      "code": "to9d",
+      "name": "Basket Robbiano",
+      "display_name": "Basket Robbiano"
+    },
+    "league_code": "l29e",
+    "division_code": "dip",
+    "league_name": "Italy: Serie C Femminile Lombardia - Girone A",
+    "code": "mb4ms",
     "sport": "basketball",
-    "league_code": "l26y",
-    "division_code": "dp2",
-    "league_name": "Italy: Serie B Femminile Emilia Romagna - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-11-23T22:19:39Z",
+    "start_at": "2026-12-12T20:15:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:15",
-    "start_at": "2026-12-12T20:15:00Z",
-    "home_team": {
-      "code": "to4h",
-      "name": "Basket Cavezzo",
-      "display_name": "Basket Cavezzo"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T10:10:12Z"
+  },
+  {
     "away_team": {
       "code": "to4f",
       "name": "Azzali Magik Rosa Parma",
       "display_name": "Azzali Magik Rosa Parma"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-11-23T22:19:39Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7e",
+    },
+    "home_team": {
+      "code": "to4h",
+      "name": "Basket Cavezzo",
+      "display_name": "Basket Cavezzo"
+    },
+    "league_code": "l26y",
+    "division_code": "dp2",
+    "league_name": "Italy: Serie B Femminile Emilia Romagna - Girone A",
+    "code": "mb37o",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
+    "start_at": "2026-12-12T20:15:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:15",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
-    "start_date": "2026-12-12",
-    "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1b4q",
-      "name": "Wyoming W",
-      "display_name": "Wyoming W"
-    },
+    "updated_at": "2026-11-23T22:19:39Z"
+  },
+  {
     "away_team": {
       "code": "t1bab",
       "name": "Idaho Vandals W",
       "display_name": "Idaho Vandals W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7w",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b4q",
+      "name": "Wyoming W",
+      "display_name": "Wyoming W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7e",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1bbe",
-      "name": "UT Arlington W",
-      "display_name": "UT Arlington W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b7x",
       "name": "Stetson W",
       "display_name": "Stetson W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7r",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1bbe",
+      "name": "UT Arlington W",
+      "display_name": "UT Arlington W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7w",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1bag",
-      "name": "Utah Tech W",
-      "display_name": "Utah Tech W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b8r",
       "name": "Houston Christian W",
       "display_name": "Houston Christian W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7q",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1bag",
+      "name": "Utah Tech W",
+      "display_name": "Utah Tech W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7r",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1b4m",
-      "name": "San Jose State W",
-      "display_name": "San Jose State W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b9o",
       "name": "Southern Utah W",
       "display_name": "Southern Utah W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf82",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b4m",
+      "name": "San Jose State W",
+      "display_name": "San Jose State W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7q",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1bar",
-      "name": "Northern Iowa Panthers W",
-      "display_name": "Northern Iowa Panthers W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b37",
       "name": "Toledo W",
       "display_name": "Toledo W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7p",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1bar",
+      "name": "Northern Iowa Panthers W",
+      "display_name": "Northern Iowa Panthers W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf82",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1b9a",
-      "name": "Minnesota W",
-      "display_name": "Minnesota W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1b9d",
       "name": "UMKC W",
       "display_name": "UMKC W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "m2jf7o",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1b9a",
+      "name": "Minnesota W",
+      "display_name": "Minnesota W"
+    },
     "league_code": "l20k",
     "division_code": "d5yt",
     "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "m2jf7p",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1ba2",
-      "name": "Cal Poly W",
-      "display_name": "Cal Poly W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1bad",
       "name": "East. Washington W",
       "display_name": "East. Washington W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-12-05T06:08:13Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mrf5q",
+    },
+    "home_team": {
+      "code": "t1ba2",
+      "name": "Cal Poly W",
+      "display_name": "Cal Poly W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "m2jf7o",
     "sport": "basketball",
-    "league_code": "lizm",
-    "division_code": "d6hb",
-    "league_name": "Italy: Divisione Regionale 3 Lazio - Girone C",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-11-04T06:11:21Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1h5t",
-      "name": "Stella Azzurra Basketball Acad",
-      "display_name": "Stella Azzurra Basketball Acad"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1h5n",
       "name": "Atletico Diritti",
       "display_name": "Atletico Diritti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-11-04T06:11:21Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "moie1",
+    },
+    "home_team": {
+      "code": "t1h5t",
+      "name": "Stella Azzurra Basketball Acad",
+      "display_name": "Stella Azzurra Basketball Acad"
+    },
+    "league_code": "lizm",
+    "division_code": "d6hb",
+    "league_name": "Italy: Divisione Regionale 3 Lazio - Girone C",
+    "code": "mrf5q",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c4v",
-      "name": "Wisc. Milwaukee",
-      "display_name": "Wisc. Milwaukee"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-04T06:11:21Z"
+  },
+  {
     "away_team": {
       "code": "t1c25",
       "name": "Illinois (Chi.)",
       "display_name": "Illinois (Chi.)"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-10-28T20:00:33Z",
       "stale": false
-    }
-  },
-  {
-    "code": "moids",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c4v",
+      "name": "Wisc. Milwaukee",
+      "display_name": "Wisc. Milwaukee"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "code": "moie1",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1en4",
-      "name": "St. Thomas (Minn.)",
-      "display_name": "St. Thomas (Minn.)"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c8p",
       "name": "Arkansas State",
       "display_name": "Arkansas State"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": "2026-10-28T20:00:33Z",
       "stale": false
-    }
-  },
-  {
-    "code": "moi2c",
+    },
+    "home_team": {
+      "code": "t1en4",
+      "name": "St. Thomas (Minn.)",
+      "display_name": "St. Thomas (Minn.)"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "moids",
     "sport": "basketball",
-    "league_code": "l20k",
-    "division_code": "d5yt",
-    "league_name": "Usa: Ncaa Women",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-07T15:26:50Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1b23",
-      "name": "Wichita State W",
-      "display_name": "Wichita State W"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1n84",
       "name": "Nebraska O. W",
       "display_name": "Nebraska O. W"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-07T15:26:50Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mnuy7",
+    },
+    "home_team": {
+      "code": "t1b23",
+      "name": "Wichita State W",
+      "display_name": "Wichita State W"
+    },
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "code": "moi2c",
     "sport": "basketball",
-    "league_code": "l1n6",
-    "division_code": "d3wr",
-    "league_name": "Ireland: Superleague",
-    "file_group": "ireland",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "tn9u",
-      "name": "St. Vincent's",
-      "display_name": "St. Vincent's"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T15:26:50Z"
+  },
+  {
     "away_team": {
       "code": "tmck",
       "name": "UCD Marian",
       "display_name": "UCD Marian"
     },
+    "file_group": "ireland",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T07:38:03Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mnozg",
+    },
+    "home_team": {
+      "code": "tn9u",
+      "name": "St. Vincent's",
+      "display_name": "St. Vincent's"
+    },
+    "league_code": "l1n6",
+    "division_code": "d3wr",
+    "league_name": "Ireland: Superleague",
+    "code": "mnuy7",
     "sport": "basketball",
-    "league_code": "l1jq",
-    "division_code": "d29j",
-    "league_name": "Spain: Acb",
-    "file_group": "spain",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:12Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "tmw1",
-      "name": "Breogan",
-      "display_name": "Breogan"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
     "away_team": {
       "code": "tly3",
       "name": "Real Madrid",
       "display_name": "Real Madrid"
     },
+    "file_group": "spain",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:12Z",
       "state_changed_at": "2026-10-28T06:39:54Z",
       "stale": false
-    }
-  },
-  {
-    "code": "mk9jd",
+    },
+    "home_team": {
+      "code": "tmw1",
+      "name": "Breogan",
+      "display_name": "Breogan"
+    },
+    "league_code": "l1jq",
+    "division_code": "d29j",
+    "league_name": "Spain: Acb",
+    "code": "mnozg",
     "sport": "basketball",
-    "league_code": "l1p3",
-    "division_code": "d5wl",
-    "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-05T06:08:13Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c5l",
-      "name": "Oral Roberts",
-      "display_name": "Oral Roberts"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:12Z"
+  },
+  {
     "away_team": {
       "code": "t1c1i",
       "name": "Louisiana Lafayette",
       "display_name": "Louisiana Lafayette"
     },
+    "file_group": "usa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-12-05T06:08:13Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9ke",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c5l",
+      "name": "Oral Roberts",
+      "display_name": "Oral Roberts"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9jd",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c18",
-      "name": "Texas A&M",
-      "display_name": "Texas A&M"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T06:08:13Z"
+  },
+  {
     "away_team": {
       "code": "t1c0e",
       "name": "Florida State",
       "display_name": "Florida State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kf",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c18",
+      "name": "Texas A&M",
+      "display_name": "Texas A&M"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9ke",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c3i",
-      "name": "California",
-      "display_name": "California"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c5o",
       "name": "UC Riverside",
       "display_name": "UC Riverside"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kg",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c3i",
+      "name": "California",
+      "display_name": "California"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9kf",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c9h",
-      "name": "Valparaiso",
-      "display_name": "Valparaiso"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c34",
       "name": "Chicago State",
       "display_name": "Chicago State"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9ki",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c9h",
+      "name": "Valparaiso",
+      "display_name": "Valparaiso"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9kg",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c1z",
-      "name": "Jacksonville Dolphins",
-      "display_name": "Jacksonville Dolphins"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c2v",
-      "name": "Baptist Bafl",
-      "display_name": "Baptist Bafl"
+      "name": "Baptist (Fl)",
+      "display_name": "Baptist (Fl)"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9kj",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c1z",
+      "name": "Jacksonville",
+      "display_name": "Jacksonville"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9ki",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c3f",
-      "name": "Eastern Illinois",
-      "display_name": "Eastern Illinois"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c9j",
       "name": "Arkansas-Pine Bluff",
       "display_name": "Arkansas-Pine Bluff"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lw",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c3f",
+      "name": "Eastern Illinois",
+      "display_name": "Eastern Illinois"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9kj",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t1c7n",
-      "name": "Georgia State",
-      "display_name": "Georgia State"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c0u",
       "name": "Texas Southern",
       "display_name": "Texas Southern"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mk9lt",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t1c7n",
+      "name": "Georgia State",
+      "display_name": "Georgia State"
+    },
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "usa",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-09T06:08:20Z",
+    "code": "mk9lw",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "tnd1",
-      "name": "Tulsa",
-      "display_name": "Tulsa"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t1c33",
       "name": "Florida A&M",
       "display_name": "Florida A&M"
     },
+    "file_group": "ncaa",
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
-      "updated_at": "2026-12-09T06:08:20Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-12-10T00:08:41Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mhbrk",
+    },
+    "home_team": {
+      "code": "tnd1",
+      "name": "Tulsa",
+      "display_name": "Tulsa"
+    },
+    "league_code": "l1p3",
+    "division_code": "d5wl",
+    "league_name": "Usa: Ncaa",
+    "code": "mk9lt",
     "sport": "basketball",
-    "league_code": "liyo",
-    "division_code": "d5yo",
-    "league_name": "Italy: Divisione Regionale 1 Umbria - Qualificazione - Girone A",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T09:00:15Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t15fa",
-      "name": "Casa del Lampadario Ellera",
-      "display_name": "Casa del Lampadario Ellera"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T00:08:41Z"
+  },
+  {
     "away_team": {
       "code": "t15fl",
       "name": "Vittoria Assicurazioni BK PASS",
       "display_name": "Vittoria Assicurazioni BK PASS"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T09:00:15Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mhbm3",
+    },
+    "home_team": {
+      "code": "t15fa",
+      "name": "Casa del Lampadario Ellera",
+      "display_name": "Casa del Lampadario Ellera"
+    },
+    "league_code": "liyo",
+    "division_code": "d5yo",
+    "league_name": "Italy: Divisione Regionale 1 Umbria - Qualificazione - Girone A",
+    "code": "mhbrk",
     "sport": "basketball",
-    "league_code": "lizm",
-    "division_code": "d5zt",
-    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone H",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:59:39Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t15es",
-      "name": "Polisportiva Asinalonga",
-      "display_name": "Polisportiva Asinalonga"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T09:00:15Z"
+  },
+  {
     "away_team": {
       "code": "t15ew",
       "name": "Synergy Basket Valdarno",
       "display_name": "Synergy Basket Valdarno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:59:39Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mhad0",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t15es",
+      "name": "Polisportiva Asinalonga",
+      "display_name": "Polisportiva Asinalonga"
+    },
     "league_code": "lizm",
-    "division_code": "d5zr",
-    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone F",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:57:00Z",
+    "division_code": "d5zt",
+    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone H",
+    "code": "mhbm3",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t15bt",
-      "name": "Union Basket Campi",
-      "display_name": "Union Basket Campi"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:59:39Z"
+  },
+  {
     "away_team": {
       "code": "t15by",
       "name": "Freccia Azzurra FI Basket A",
       "display_name": "Freccia Azzurra FI Basket A"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:57:00Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mhab5",
-    "sport": "basketball",
+    },
+    "home_team": {
+      "code": "t15bt",
+      "name": "Union Basket Campi",
+      "display_name": "Union Basket Campi"
+    },
     "league_code": "lizm",
-    "division_code": "d5zq",
-    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone E",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:56:51Z",
+    "division_code": "d5zr",
+    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone F",
+    "code": "mhad0",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t15br",
-      "name": "Bottegone Basket Junior",
-      "display_name": "Bottegone Basket Junior"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:57:00Z"
+  },
+  {
     "away_team": {
       "code": "t15bn",
       "name": "Audax Basket Pistoia",
       "display_name": "Audax Basket Pistoia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:56:51Z",
       "state_changed_at": null,
       "stale": false
-    }
-  },
-  {
-    "code": "mh9sm",
+    },
+    "home_team": {
+      "code": "t15br",
+      "name": "Bottegone Basket Junior",
+      "display_name": "Bottegone Basket Junior"
+    },
+    "league_code": "lizm",
+    "division_code": "d5zq",
+    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone E",
+    "code": "mhab5",
     "sport": "basketball",
-    "league_code": "lj1n",
-    "division_code": "d5xr",
-    "league_name": "Italy: Divisione Regionale 2 Toscana - Girone D",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-10-22T08:56:15Z",
+    "start_at": "2026-12-12T20:00:00Z",
     "start_date": "2026-12-12",
     "start_time": "20:00",
-    "start_at": "2026-12-12T20:00:00Z",
-    "home_team": {
-      "code": "t15a5",
-      "name": "Banini Ivano SRL Follonica",
-      "display_name": "Banini Ivano SRL Follonica"
-    },
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:56:51Z"
+  },
+  {
     "away_team": {
       "code": "t15ab",
       "name": "G.S. Bellaria Cappuccini",
       "display_name": "G.S. Bellaria Cappuccini"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-09T10:13:23Z",
+      "last_fetch_at": "2026-12-10T03:36:10Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
-    }
+    },
+    "home_team": {
+      "code": "t15a5",
+      "name": "Banini Ivano SRL Follonica",
+      "display_name": "Banini Ivano SRL Follonica"
+    },
+    "league_code": "lj1n",
+    "division_code": "d5xr",
+    "league_name": "Italy: Divisione Regionale 2 Toscana - Girone D",
+    "code": "mh9sm",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:00",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:56:15Z"
+  },
+  {
+    "away_team": {
+      "code": "t15a7",
+      "name": "Pall. Valdera",
+      "display_name": "Pall. Valdera"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-10T03:36:10Z",
+      "updated_at": "2026-10-22T08:56:15Z",
+      "state_changed_at": null,
+      "stale": false
+    },
+    "home_team": {
+      "code": "t15a1",
+      "name": "Pallacanestro San Miniato",
+      "display_name": "Pallacanestro San Miniato"
+    },
+    "league_code": "lj1n",
+    "division_code": "d5xr",
+    "league_name": "Italy: Divisione Regionale 2 Toscana - Girone D",
+    "code": "mh9sk",
+    "sport": "basketball",
+    "start_at": "2026-12-12T20:00:00Z",
+    "start_date": "2026-12-12",
+    "start_time": "20:00",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:56:15Z"
   },
   {
     "away_team": {

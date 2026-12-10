@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T04:25:00.998140-06:00",
+  "generated_at": "2026-12-09T22:00:44.069996-06:00",
   "date": "2026-12-09",
   "forecast_window_days": 3,
-  "fixtures_found": 113,
+  "fixtures_found": 114,
   "fixtures_analyzed": 10,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 213,
+  "recent_matches_loaded": 214,
   "picks": [
     {
       "game_id": "m28fzl",
