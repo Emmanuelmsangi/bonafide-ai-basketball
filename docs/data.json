@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-09T22:00:44.069996-06:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T04:36:27.948053-06:00",
+  "date": "2026-12-10",
   "forecast_window_days": 3,
-  "fixtures_found": 114,
-  "fixtures_analyzed": 10,
+  "fixtures_found": 214,
+  "fixtures_analyzed": 5,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 214,
+  "recent_matches_loaded": 314,
   "picks": [
     {
       "game_id": "m28fzl",
       "date": "2026-12-11T00:00:00Z",
+      "local_date": "2026-12-10",
       "league": "Usa: Nba",
       "home": "Orlando Magic",
       "away": "Chicago Bulls",
@@ -78,6 +79,7 @@
     {
       "game_id": "m28fzk",
       "date": "2026-12-11T00:00:00Z",
+      "local_date": "2026-12-10",
       "league": "Usa: Nba",
       "home": "Charlotte Hornets",
       "away": "New York Knicks",
@@ -145,6 +147,7 @@
     {
       "game_id": "m28fzo",
       "date": "2026-12-11T00:30:00Z",
+      "local_date": "2026-12-10",
       "league": "Usa: Nba",
       "home": "Miami Heat",
       "away": "Cleveland Cavaliers",
@@ -212,6 +215,7 @@
     {
       "game_id": "m28fzr",
       "date": "2026-12-11T03:00:00Z",
+      "local_date": "2026-12-10",
       "league": "Usa: Nba",
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
@@ -279,6 +283,7 @@
     {
       "game_id": "m28fzn",
       "date": "2026-12-11T00:30:00Z",
+      "local_date": "2026-12-10",
       "league": "Usa: Nba",
       "home": "Brooklyn Nets",
       "away": "New Orleans Pelicans",
@@ -342,347 +347,12 @@
       "home_last5": 5,
       "away_last5": 5,
       "status": "pending"
-    },
-    {
-      "game_id": "moalu",
-      "date": "2026-12-12T22:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Memphis Grizzlies",
-      "away": "Milwaukee Bucks",
-      "winner_pick": "Home",
-      "winner": "Memphis Grizzlies",
-      "home_win_probability": 82.0,
-      "away_win_probability": 18.0,
-      "confidence": 82.0,
-      "projected_home_points": 112.8,
-      "projected_away_points": 104.9,
-      "projected_total_points": 217.8,
-      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
-      "best_market": {
-        "type": "Match winner",
-        "pick": "Home",
-        "confidence": 82.0,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Away",
-          "home_probability": 33.7,
-          "away_probability": 66.3,
-          "confidence": 66.3,
-          "projected_home_points": 27.1,
-          "projected_away_points": 28.5,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 59.5,
-          "away_probability": 40.5,
-          "confidence": 59.5,
-          "projected_home_points": 26.4,
-          "projected_away_points": 25.7,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 32.7,
-          "away_probability": 67.3,
-          "confidence": 67.3,
-          "projected_home_points": 26.6,
-          "projected_away_points": 28.0,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Home",
-          "home_probability": 76.2,
-          "away_probability": 23.8,
-          "confidence": 76.2,
-          "projected_home_points": 28.8,
-          "projected_away_points": 26.6,
-          "home_sample": 5,
-          "away_sample": 5
-        }
-      },
-      "home_last5": 5,
-      "away_last5": 5,
-      "status": "pending"
-    },
-    {
-      "game_id": "m28fzq",
-      "date": "2026-12-11T02:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Phoenix Suns",
-      "away": "Oklahoma City Thunder",
-      "winner_pick": "Home",
-      "winner": "Phoenix Suns",
-      "home_win_probability": 81.0,
-      "away_win_probability": 19.0,
-      "confidence": 81.0,
-      "projected_home_points": 113.8,
-      "projected_away_points": 106.2,
-      "projected_total_points": 220.0,
-      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
-      "best_market": {
-        "type": "Match winner",
-        "pick": "Home",
-        "confidence": 81.0,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Away",
-          "home_probability": 45.7,
-          "away_probability": 54.3,
-          "confidence": 54.3,
-          "projected_home_points": 27.6,
-          "projected_away_points": 27.9,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 58.7,
-          "away_probability": 41.3,
-          "confidence": 58.7,
-          "projected_home_points": 28.7,
-          "projected_away_points": 28.0,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 58.7,
-          "away_probability": 41.3,
-          "confidence": 58.7,
-          "projected_home_points": 28.5,
-          "projected_away_points": 27.8,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 35.3,
-          "away_probability": 64.7,
-          "confidence": 64.7,
-          "projected_home_points": 25.2,
-          "projected_away_points": 26.4,
-          "home_sample": 5,
-          "away_sample": 5
-        }
-      },
-      "home_last5": 5,
-      "away_last5": 5,
-      "status": "pending"
-    },
-    {
-      "game_id": "m28fzs",
-      "date": "2026-12-11T03:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Los Angeles Lakers",
-      "away": "Utah Jazz",
-      "winner_pick": "Home",
-      "winner": "Los Angeles Lakers",
-      "home_win_probability": 78.4,
-      "away_win_probability": 21.6,
-      "confidence": 78.4,
-      "projected_home_points": 115.0,
-      "projected_away_points": 108.3,
-      "projected_total_points": 223.2,
-      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
-      "best_market": {
-        "type": "Q3 winner",
-        "pick": "Away",
-        "confidence": 89.1,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 85.3,
-          "away_probability": 14.7,
-          "confidence": 85.3,
-          "projected_home_points": 28.5,
-          "projected_away_points": 25.0,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 61.2,
-          "away_probability": 38.8,
-          "confidence": 61.2,
-          "projected_home_points": 28.3,
-          "projected_away_points": 27.4,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 10.9,
-          "away_probability": 89.1,
-          "confidence": 89.1,
-          "projected_home_points": 23.9,
-          "projected_away_points": 28.0,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 33.6,
-          "away_probability": 66.4,
-          "confidence": 66.4,
-          "projected_home_points": 30.4,
-          "projected_away_points": 31.7,
-          "home_sample": 5,
-          "away_sample": 5
-        }
-      },
-      "home_last5": 5,
-      "away_last5": 5,
-      "status": "pending"
-    },
-    {
-      "game_id": "m2lfht",
-      "date": "2026-12-11T00:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Philadelphia 76ers",
-      "away": "Detroit Pistons",
-      "winner_pick": "Home",
-      "winner": "Philadelphia 76ers",
-      "home_win_probability": 70.6,
-      "away_win_probability": 29.4,
-      "confidence": 70.6,
-      "projected_home_points": 105.8,
-      "projected_away_points": 101.3,
-      "projected_total_points": 207.1,
-      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
-      "best_market": {
-        "type": "Q4 winner",
-        "pick": "Away",
-        "confidence": 89.4,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 83.0,
-          "away_probability": 17.0,
-          "confidence": 83.0,
-          "projected_home_points": 28.0,
-          "projected_away_points": 24.9,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Away",
-          "home_probability": 34.2,
-          "away_probability": 65.8,
-          "confidence": 65.8,
-          "projected_home_points": 24.4,
-          "projected_away_points": 25.7,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 45.8,
-          "away_probability": 54.2,
-          "confidence": 54.2,
-          "projected_home_points": 27.1,
-          "projected_away_points": 27.4,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 10.6,
-          "away_probability": 89.4,
-          "confidence": 89.4,
-          "projected_home_points": 22.8,
-          "projected_away_points": 27.0,
-          "home_sample": 5,
-          "away_sample": 5
-        }
-      },
-      "home_last5": 5,
-      "away_last5": 5,
-      "status": "pending"
-    },
-    {
-      "game_id": "m2lfhu",
-      "date": "2026-12-11T01:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Dallas Mavericks",
-      "away": "Portland Trail Blazers",
-      "winner_pick": "Home",
-      "winner": "Dallas Mavericks",
-      "home_win_probability": 68.2,
-      "away_win_probability": 31.8,
-      "confidence": 68.2,
-      "projected_home_points": 112.1,
-      "projected_away_points": 108.1,
-      "projected_total_points": 220.2,
-      "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
-      "best_market": {
-        "type": "Q3 winner",
-        "pick": "Away",
-        "confidence": 74.2,
-        "label": "MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Away",
-          "home_probability": 27.9,
-          "away_probability": 72.1,
-          "confidence": 72.1,
-          "projected_home_points": 25.5,
-          "projected_away_points": 27.3,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 59.8,
-          "away_probability": 40.2,
-          "confidence": 59.8,
-          "projected_home_points": 29.3,
-          "projected_away_points": 28.5,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 25.8,
-          "away_probability": 74.2,
-          "confidence": 74.2,
-          "projected_home_points": 26.2,
-          "projected_away_points": 28.2,
-          "home_sample": 5,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 42.5,
-          "away_probability": 57.5,
-          "confidence": 57.5,
-          "projected_home_points": 27.4,
-          "projected_away_points": 28.0,
-          "home_sample": 5,
-          "away_sample": 5
-        }
-      },
-      "home_last5": 5,
-      "away_last5": 5,
-      "status": "pending"
     }
   ],
   "notes": [
     "All basketball leagues and competitions returned by SportStatsAPI.",
     "Up to five recent completed games per team within the same league; at least three required.",
-    "Up to ten strongest winner predictions. Estimates are not guarantees.",
+    "Top five eligible winner predictions, prioritizing today's local games and then confidence. Estimates are not guarantees.",
     "Data: SportStatsAPI (https://sportstatsapi.com).",
     "Projected team points and game total are model estimates, not sportsbook lines.",
     "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
