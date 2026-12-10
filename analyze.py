@@ -256,6 +256,7 @@ def main():
         picks.append({
             "game_id": match_id(m),
             "date": match_date(m),
+            "local_date": local_match_day(m),
             "league": m.get("league_name") or "Basketball",
             "home": h.get("display_name") or h.get("name") or "Home",
             "away": a.get("display_name") or a.get("name") or "Away",
@@ -274,8 +275,10 @@ def main():
             "away_last5": len(af),
             "status": "pending"
         })
-    picks.sort(key=lambda x: x["confidence"], reverse=True)
-    picks = picks[:10]
+    # Prioritize games scheduled for the user's local today, then rank by confidence.
+    # Keep the dashboard focused on the five strongest eligible games.
+    picks.sort(key=lambda x: (x.get("local_date") != today_s, -x["confidence"]))
+    picks = picks[:5]
 
     performance = read_json(PERF_PATH, {"summary": {}, "predictions": []})
     final_by_id = {str(match_id(m)): m for m in recent if is_final(m)}
@@ -316,7 +319,7 @@ def main():
         "notes": [
             "All basketball leagues and competitions returned by SportStatsAPI.",
             "Up to five recent completed games per team within the same league; at least three required.",
-            "Up to ten strongest winner predictions. Estimates are not guarantees.",
+            "Top five eligible winner predictions, prioritizing today's local games and then confidence. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
             "Projected team points and game total are model estimates, not sportsbook lines.",
             "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
