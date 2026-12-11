@@ -1,5 +1,2920 @@
 [
   {
+    "code": "m2lft9",
+    "sport": "basketball",
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "23:31",
+    "start_at": "2026-12-14T23:31:00Z",
+    "home_team": {
+      "code": "t1baq",
+      "name": "Stony Brook W",
+      "display_name": "Stony Brook W"
+    },
+    "away_team": {
+      "code": "t1gl0",
+      "name": "Georgian Court University W",
+      "display_name": "Georgian Court University W"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lftc",
+    "sport": "basketball",
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "23:30",
+    "start_at": "2026-12-14T23:30:00Z",
+    "home_team": {
+      "code": "t1b6o",
+      "name": "Florida A&M W",
+      "display_name": "Florida A&M W"
+    },
+    "away_team": {
+      "code": "t2fxy",
+      "name": "Mobile W",
+      "display_name": "Mobile W"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lft8",
+    "sport": "basketball",
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "23:00",
+    "start_at": "2026-12-14T23:00:00Z",
+    "home_team": {
+      "code": "t1b3x",
+      "name": "Akron W",
+      "display_name": "Akron W"
+    },
+    "away_team": {
+      "code": "t1b3s",
+      "name": "Cleveland State W",
+      "display_name": "Cleveland State W"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "moi0l",
+    "sport": "basketball",
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "23:00",
+    "start_at": "2026-12-14T23:00:00Z",
+    "home_team": {
+      "code": "t1b86",
+      "name": "Florida Gators W",
+      "display_name": "Florida Gators W"
+    },
+    "away_team": {
+      "code": "t1b72",
+      "name": "Bethune-Cookman W",
+      "display_name": "Bethune-Cookman W"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-10-28T19:48:27Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "moff0",
+    "sport": "basketball",
+    "league_code": "l1k8",
+    "division_code": "d2es",
+    "league_name": "Brazil: Nbb",
+    "file_group": "brazil",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "22:30",
+    "start_at": "2026-12-14T22:30:00Z",
+    "home_team": {
+      "code": "tm09",
+      "name": "Caxias do Sul",
+      "display_name": "Caxias do Sul"
+    },
+    "away_team": {
+      "code": "tmwx",
+      "name": "Uniao Corinthians",
+      "display_name": "Uniao Corinthians"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-10-28T13:47:47Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lph4",
+    "sport": "basketball",
+    "league_code": "l1t0",
+    "division_code": "d3a7",
+    "league_name": "Uruguay: Liga Uruguaya",
+    "file_group": "uruguay",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-09T12:08:21Z",
+    "start_date": "2026-12-14",
+    "start_time": "22:15",
+    "start_at": "2026-12-14T22:15:00Z",
+    "home_team": {
+      "code": "tmyp",
+      "name": "Atenas",
+      "display_name": "Atenas"
+    },
+    "away_team": {
+      "code": "tmq8",
+      "name": "Malvin",
+      "display_name": "Malvin"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-09T12:08:21Z",
+      "state_changed_at": "2026-12-09T12:08:21Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mpx62",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z2",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone F",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-11T15:41:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t1g7o",
+      "name": "Progresso Happy Basket '07 ROS",
+      "display_name": "Progresso Happy Basket '07 ROS"
+    },
+    "away_team": {
+      "code": "t1g7p",
+      "name": "PGS-IMA Bologna",
+      "display_name": "PGS-IMA Bologna"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-11T15:41:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpx5t",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z2",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone F",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-05T11:40:18Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t1g7r",
+      "name": "Scuola Basket Samoggia 1999",
+      "display_name": "Scuola Basket Samoggia 1999"
+    },
+    "away_team": {
+      "code": "t1g7w",
+      "name": "Progresso Happy Basket '07 CAS",
+      "display_name": "Progresso Happy Basket '07 CAS"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-05T11:40:18Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpx3a",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z1",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone E",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-31T08:24:00Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t1g7g",
+      "name": "Unione Scuole Pall. Savignano ",
+      "display_name": "Unione Scuole Pall. Savignano "
+    },
+    "away_team": {
+      "code": "t1g7e",
+      "name": "Monteveglio Fagians",
+      "display_name": "Monteveglio Fagians"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-31T08:24:00Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh641",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zf",
+    "league_name": "Italy: Divisione Regionale 3 Marche - Gir.A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:52:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t14x7",
+      "name": "Booom Baskin Pesaro",
+      "display_name": "Booom Baskin Pesaro"
+    },
+    "away_team": {
+      "code": "t14x2",
+      "name": "Basket Giovane Pesaro ",
+      "display_name": "Basket Giovane Pesaro "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:52:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh640",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zf",
+    "league_name": "Italy: Divisione Regionale 3 Marche - Gir.A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:52:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t14x4",
+      "name": "CMB Lupo-Pantano",
+      "display_name": "CMB Lupo-Pantano"
+    },
+    "away_team": {
+      "code": "t14x3",
+      "name": "Rattors Bees Bkball",
+      "display_name": "Rattors Bees Bkball"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:52:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh0r3",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5ww",
+    "league_name": "Italy: Divisione Regionale 2 Emilia Romagna - Girone E",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T07:09:48Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:45",
+    "start_at": "2026-12-14T20:45:00Z",
+    "home_team": {
+      "code": "t14f2",
+      "name": "Pallacanestro Budrio Developme",
+      "display_name": "Pallacanestro Budrio Developme"
+    },
+    "away_team": {
+      "code": "t14f3",
+      "name": "Playground Volta Dozza",
+      "display_name": "Playground Volta Dozza"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-10T07:09:48Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpwvx",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5yy",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-29T07:11:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t1g6p",
+      "name": "POL. Aironi Gualtieri",
+      "display_name": "POL. Aironi Gualtieri"
+    },
+    "away_team": {
+      "code": "t1g6m",
+      "name": "Fenice Basket",
+      "display_name": "Fenice Basket"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-29T07:11:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mnlkz",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5x3",
+    "league_name": "Italy: Divisione Regionale 2 Lazio - Girone C",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-28T05:41:30Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t1fp4",
+      "name": "Fortitudo Iuris Roma",
+      "display_name": "Fortitudo Iuris Roma"
+    },
+    "away_team": {
+      "code": "t1fpa",
+      "name": "Unione Cest.BK Lanuvio",
+      "display_name": "Unione Cest.BK Lanuvio"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-28T05:41:30Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh8oa",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zv",
+    "league_name": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:55:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t1570",
+      "name": "JBR Rovereto",
+      "display_name": "JBR Rovereto"
+    },
+    "away_team": {
+      "code": "t156z",
+      "name": "NOT IN MY House Trento",
+      "display_name": "NOT IN MY House Trento"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:55:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh5y0",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xc",
+    "league_name": "Italy: Divisione Regionale 2 Marche - Gir.D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:51:54Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t14wi",
+      "name": " Union Fortitudo Basket",
+      "display_name": " Union Fortitudo Basket"
+    },
+    "away_team": {
+      "code": "t14wq",
+      "name": "Pall. Monte Urano",
+      "display_name": "Pall. Monte Urano"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:51:54Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh5qf",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xa",
+    "league_name": "Italy: Divisione Regionale 2 Marche - Gir.B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:51:36Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t14vf",
+      "name": "Falconara Basket",
+      "display_name": "Falconara Basket"
+    },
+    "away_team": {
+      "code": "t14vi",
+      "name": "VIS Basket Castelfidardo",
+      "display_name": "VIS Basket Castelfidardo"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:51:36Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh4qb",
+    "sport": "basketball",
+    "league_code": "lj26",
+    "division_code": "d633",
+    "league_name": "Italy: Promozione Femminile Lombardia - Girone D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-25T10:29:27Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t1cvp",
+      "name": "Avis O.S.L. Garbagnate",
+      "display_name": "Avis O.S.L. Garbagnate"
+    },
+    "away_team": {
+      "code": "t14rh",
+      "name": "Basket Como",
+      "display_name": "Basket Como"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-25T10:29:27Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh3wu",
+    "sport": "basketball",
+    "league_code": "lizq",
+    "division_code": "d62k",
+    "league_name": "Italy: Divisione Regionale 4 Lombardia - Girone L",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:49:39Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t14p1",
+      "name": "Martesana Basket",
+      "display_name": "Martesana Basket"
+    },
+    "away_team": {
+      "code": "t14p5",
+      "name": "Polisportiva CGB Brugherio",
+      "display_name": "Polisportiva CGB Brugherio"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:49:39Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh0k0",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5wu",
+    "league_name": "Italy: Divisione Regionale 2 Emilia Romagna - Girone C",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:43:36Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:30",
+    "start_at": "2026-12-14T20:30:00Z",
+    "home_team": {
+      "code": "t14ej",
+      "name": "Magreta Formigine",
+      "display_name": "Magreta Formigine"
+    },
+    "away_team": {
+      "code": "t14ed",
+      "name": "Antal Pallavicini BO",
+      "display_name": "Antal Pallavicini BO"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:43:36Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpxhv",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z7",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-02T09:52:15Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:20",
+    "start_at": "2026-12-14T20:20:00Z",
+    "home_team": {
+      "code": "t1g91",
+      "name": "Sunrise Basket Rimini",
+      "display_name": "Sunrise Basket Rimini"
+    },
+    "away_team": {
+      "code": "t1g92",
+      "name": "Cattolica Next GEN",
+      "display_name": "Cattolica Next GEN"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-02T09:52:15Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpxht",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z7",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-29T07:12:33Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:20",
+    "start_at": "2026-12-14T20:20:00Z",
+    "home_team": {
+      "code": "t1g97",
+      "name": "Arcobaleno I Colori del Movime",
+      "display_name": "Arcobaleno I Colori del Movime"
+    },
+    "away_team": {
+      "code": "t1g99",
+      "name": "Around Sport Savignano SUL RUB",
+      "display_name": "Around Sport Savignano SUL RUB"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-29T07:12:33Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpwyb",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5yz",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone C",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-02T09:40:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:20",
+    "start_at": "2026-12-14T20:20:00Z",
+    "home_team": {
+      "code": "t1g71",
+      "name": "POL. l'Arena B Montecchio E.",
+      "display_name": "POL. l'Arena B Montecchio E."
+    },
+    "away_team": {
+      "code": "t1g6v",
+      "name": "La Torre RE",
+      "display_name": "La Torre RE"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-02T09:40:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh63z",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zf",
+    "league_name": "Italy: Divisione Regionale 3 Marche - Gir.A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:52:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:20",
+    "start_at": "2026-12-14T20:20:00Z",
+    "home_team": {
+      "code": "t14x8",
+      "name": "Basket Fanum",
+      "display_name": "Basket Fanum"
+    },
+    "away_team": {
+      "code": "t14xa",
+      "name": "Pall. Acqualagna ",
+      "display_name": "Pall. Acqualagna "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:52:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mhboa",
+    "sport": "basketball",
+    "league_code": "lj26",
+    "division_code": "d634",
+    "league_name": "Italy: Promozione Femminile Toscana",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:59:48Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t15f2",
+      "name": "Dabe Service Basket Reggello",
+      "display_name": "Dabe Service Basket Reggello"
+    },
+    "away_team": {
+      "code": "t15f6",
+      "name": "Pistoia Basket Junior",
+      "display_name": "Pistoia Basket Junior"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:59:48Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mhbk7",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zs",
+    "league_name": "Italy: Divisione Regionale 3 Toscana - Girone G",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T13:59:18Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t15en",
+      "name": "Ficeclum Fucecchio",
+      "display_name": "Ficeclum Fucecchio"
+    },
+    "away_team": {
+      "code": "t15eo",
+      "name": "Pizzeria Sottocasa S. Casciano",
+      "display_name": "Pizzeria Sottocasa S. Casciano"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-05T13:59:18Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh9cn",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xo",
+    "league_name": "Italy: Divisione Regionale 2 Toscana - Girone A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:55:48Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t158x",
+      "name": "Costone Siena Fides 1904",
+      "display_name": "Costone Siena Fides 1904"
+    },
+    "away_team": {
+      "code": "t158z",
+      "name": "Basket Certaldo",
+      "display_name": "Basket Certaldo"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:55:48Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh7id",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zh",
+    "league_name": "Italy: Divisione Regionale 3 Piemonte - Girone A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:53:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t1532",
+      "name": "TAM TAM Bianco",
+      "display_name": "TAM TAM Bianco"
+    },
+    "away_team": {
+      "code": "t152y",
+      "name": "Basket Club G Borsi",
+      "display_name": "Basket Club G Borsi"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:53:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh7co",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xg",
+    "league_name": "Italy: Divisione Regionale 2 Piemonte - Girone D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-13T20:21:21Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t1524",
+      "name": "Gators",
+      "display_name": "Gators"
+    },
+    "away_team": {
+      "code": "t1htk",
+      "name": "Ecopallets Carignano ",
+      "display_name": "Ecopallets Carignano "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-13T20:21:21Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh0n2",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5wv",
+    "league_name": "Italy: Divisione Regionale 2 Emilia Romagna - Girone D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-05T13:41:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t14et",
+      "name": "Navile Basket BO",
+      "display_name": "Navile Basket BO"
+    },
+    "away_team": {
+      "code": "t14ey",
+      "name": "Arzenta Basketball",
+      "display_name": "Arzenta Basketball"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-05T13:41:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh0jv",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5wu",
+    "league_name": "Italy: Divisione Regionale 2 Emilia Romagna - Girone C",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T01:59:39Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t14em",
+      "name": "P.G.S. Smile Formigine",
+      "display_name": "P.G.S. Smile Formigine"
+    },
+    "away_team": {
+      "code": "t14ek",
+      "name": "Sasso Basket Castelfranco E. ",
+      "display_name": "Sasso Basket Castelfranco E. "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T01:59:39Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mgzhj",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5wq",
+    "league_name": "Italy: Divisione Regionale 2 Campania - Girone B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-11T13:49:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:15",
+    "start_at": "2026-12-14T20:15:00Z",
+    "home_team": {
+      "code": "t1hq1",
+      "name": "Reginauto Pozzuoli",
+      "display_name": "Reginauto Pozzuoli"
+    },
+    "away_team": {
+      "code": "t14ba",
+      "name": "POL. Vico Equense",
+      "display_name": "POL. Vico Equense"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-11T13:49:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mqugh",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zl",
+    "league_name": "Italy: Divisione Regionale 3 Sicilia - Girone B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-31T08:01:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t1gv8",
+      "name": "Special-Golfo Basket A",
+      "display_name": "Special-Golfo Basket A"
+    },
+    "away_team": {
+      "code": "t1gvc",
+      "name": "PolisportivaPolis Cinisi",
+      "display_name": "PolisportivaPolis Cinisi"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-31T08:01:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpxaw",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z4",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone H",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-03T10:20:42Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t1g8g",
+      "name": "Basket Comacchio",
+      "display_name": "Basket Comacchio"
+    },
+    "away_team": {
+      "code": "t1g88",
+      "name": "Benedetto XIV Gruppo Raviole C",
+      "display_name": "Benedetto XIV Gruppo Raviole C"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-03T10:20:42Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "moi69",
+    "sport": "basketball",
+    "league_code": "l20k",
+    "division_code": "d5yt",
+    "league_name": "Usa: Ncaa Women",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-09T18:08:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "tncl",
+      "name": "Arkansas State W",
+      "display_name": "Arkansas State W"
+    },
+    "away_team": {
+      "code": "t1b77",
+      "name": "Miss. Valley St. W",
+      "display_name": "Miss. Valley St. W"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-09T18:08:20Z",
+      "state_changed_at": "2026-10-28T19:48:27Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mh8oc",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5zv",
+    "league_name": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:55:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t1574",
+      "name": "Pall. Villazzano",
+      "display_name": "Pall. Villazzano"
+    },
+    "away_team": {
+      "code": "t1573",
+      "name": "Virtus Altogarda",
+      "display_name": "Virtus Altogarda"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:55:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh3sv",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5ze",
+    "league_name": "Italy: Divisione Regionale 3 Lombardia - Girone I",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:49:30Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t14om",
+      "name": "Gobbi Macchine Agricole SANSEB",
+      "display_name": "Gobbi Macchine Agricole SANSEB"
+    },
+    "away_team": {
+      "code": "t14ot",
+      "name": "Centro Schuster Milano",
+      "display_name": "Centro Schuster Milano"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:49:30Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh1j9",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5za",
+    "league_name": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:45:15Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t14hy",
+      "name": "Pozzuolo Basket",
+      "display_name": "Pozzuolo Basket"
+    },
+    "away_team": {
+      "code": "t14hw",
+      "name": "POL. DIL. Tricesimo 'B'",
+      "display_name": "POL. DIL. Tricesimo 'B'"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:45:15Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mgzkk",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5wr",
+    "league_name": "Italy: Divisione Regionale 2 Campania - Girone C",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-13T07:01:36Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "t1htj",
+      "name": "Ademi Pelle Solofra",
+      "display_name": "Ademi Pelle Solofra"
+    },
+    "away_team": {
+      "code": "t1ckm",
+      "name": "GG Montoro ",
+      "display_name": "GG Montoro "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-13T07:01:36Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbkql",
+    "sport": "basketball",
+    "league_code": "l2jy",
+    "division_code": "d2ab",
+    "league_name": "Slovenia: 4. SKL - Skupina 2",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T22:45:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "tsex",
+      "name": "Jelša Šmarje",
+      "display_name": "Jelša Šmarje"
+    },
+    "away_team": {
+      "code": "tsev",
+      "name": "Nona Murska Sobota",
+      "display_name": "Nona Murska Sobota"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-10T22:45:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb3fy",
+    "sport": "basketball",
+    "league_code": "l29e",
+    "division_code": "dil",
+    "league_name": "Italy: Serie C Femminile Emilia Romagna - Girone D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T02:59:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "to4k",
+      "name": "Capra Team Ravenna",
+      "display_name": "Capra Team Ravenna"
+    },
+    "away_team": {
+      "code": "to5f",
+      "name": "Pink Basket Imola",
+      "display_name": "Pink Basket Imola"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-19T02:59:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb3c0",
+    "sport": "basketball",
+    "league_code": "l29e",
+    "division_code": "dii",
+    "league_name": "Italy: Serie C Femminile Emilia Romagna - Girone A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-19T12:49:09Z",
+    "start_date": "2026-12-14",
+    "start_time": "20:00",
+    "start_at": "2026-12-14T20:00:00Z",
+    "home_team": {
+      "code": "to4p",
+      "name": "Valtarese 2000",
+      "display_name": "Valtarese 2000"
+    },
+    "away_team": {
+      "code": "to4v",
+      "name": "Basket Borgonovo 1972",
+      "display_name": "Basket Borgonovo 1972"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-19T12:49:09Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpxhw",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z7",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-29T07:12:33Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:45",
+    "start_at": "2026-12-14T19:45:00Z",
+    "home_team": {
+      "code": "t1g90",
+      "name": "Baskers Forlimpopoli",
+      "display_name": "Baskers Forlimpopoli"
+    },
+    "away_team": {
+      "code": "t1g98",
+      "name": "A.P.D. e Cruseri A.D. SA PIR",
+      "display_name": "A.P.D. e Cruseri A.D. SA PIR"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-29T07:12:33Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lft5",
+    "sport": "basketball",
+    "league_code": "lwvi",
+    "division_code": "d85d",
+    "league_name": "Iceland: Icelandic Cup",
+    "file_group": "iceland",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "to24",
+      "name": "Tindastoll",
+      "display_name": "Tindastoll"
+    },
+    "away_team": {
+      "code": "to23",
+      "name": "Stjarnan",
+      "display_name": "Stjarnan"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mh8ju",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xs",
+    "league_name": "Italy: Divisione Regionale 2 Trentino Alto Adige",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:54:45Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "t156p",
+      "name": "Pall. Bolzano",
+      "display_name": "Pall. Bolzano"
+    },
+    "away_team": {
+      "code": "t156k",
+      "name": "BC Gardolo",
+      "display_name": "BC Gardolo"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:54:45Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh1fn",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z9",
+    "league_name": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE PN",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:45:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "t14hg",
+      "name": "Scuola Pallacanestro Porcia 20",
+      "display_name": "Scuola Pallacanestro Porcia 20"
+    },
+    "away_team": {
+      "code": "t14ho",
+      "name": "Polisportiva Montereale",
+      "display_name": "Polisportiva Montereale"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:45:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mathz",
+    "sport": "basketball",
+    "league_code": "l2ez",
+    "division_code": "d1oh",
+    "league_name": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:16:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tr2d",
+      "name": "Troisdorfer LG 4",
+      "display_name": "Troisdorfer LG 4"
+    },
+    "away_team": {
+      "code": "tr2k",
+      "name": "Bonner SV Roleber 4",
+      "display_name": "Bonner SV Roleber 4"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:16:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mathy",
+    "sport": "basketball",
+    "league_code": "l2ez",
+    "division_code": "d1oh",
+    "league_name": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:16:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tr2a",
+      "name": "TuS Mondorf 2",
+      "display_name": "TuS Mondorf 2"
+    },
+    "away_team": {
+      "code": "tr2f",
+      "name": "S. V. Hellas Troisdorf e.V.",
+      "display_name": "S. V. Hellas Troisdorf e.V."
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:16:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "marft",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "dk2",
+    "league_name": "Germany: Kreisliga Paderborn - Nordrhein-Westfalen, Kreis Paderborn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:16:00Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tr1w",
+      "name": "TV Salzkotten 5",
+      "display_name": "TV Salzkotten 5"
+    },
+    "away_team": {
+      "code": "tr1u",
+      "name": "VfL Schlangen 2",
+      "display_name": "VfL Schlangen 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:16:00Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maqbx",
+    "sport": "basketball",
+    "league_code": "l2e7",
+    "division_code": "d12v",
+    "league_name": "Germany: 1. Kreisliga Ostwestfalen Ost - Nordrhein-Westfalen, Kreis Ostwestfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:15:48Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tr1a",
+      "name": "SV 1860 Minden 3",
+      "display_name": "SV 1860 Minden 3"
+    },
+    "away_team": {
+      "code": "tr1e",
+      "name": "Bünder TV Westfalia 2",
+      "display_name": "Bünder TV Westfalia 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:15:48Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maui7",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "dju",
+    "league_name": "Germany: Kreisliga Herren Gruppe A - Nordrhein-Westfalen, Kreis Emscher-Lippe",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-03T13:53:25Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tr0s",
+      "name": "BG Dorsten 4",
+      "display_name": "BG Dorsten 4"
+    },
+    "away_team": {
+      "code": "tr0y",
+      "name": "TV Datteln 09",
+      "display_name": "TV Datteln 09"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-03T13:53:25Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mars8",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "djl",
+    "league_name": "Germany: Kreisliga Hagen Gruppe A - Nordrhein-Westfalen, Kreis Hagen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:14:30Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqzx",
+      "name": "SC Concordia Hagen",
+      "display_name": "SC Concordia Hagen"
+    },
+    "away_team": {
+      "code": "tr02",
+      "name": "Boele-Kabel 7",
+      "display_name": "Boele-Kabel 7"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:14:30Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maz0j",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "djt",
+    "league_name": "Germany: Kreisliga Herren BBK Wuppertal - Nordrhein-Westfalen, Kreis Wuppertal",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:54Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqz0",
+      "name": "SV Bayer Wuppertal",
+      "display_name": "SV Bayer Wuppertal"
+    },
+    "away_team": {
+      "code": "tqyw",
+      "name": "BTV Ronsdorf Graben 3",
+      "display_name": "BTV Ronsdorf Graben 3"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:54Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maz0f",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "djt",
+    "league_name": "Germany: Kreisliga Herren BBK Wuppertal - Nordrhein-Westfalen, Kreis Wuppertal",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:54Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqyp",
+      "name": "HSV Solingen-Gräfrath 3",
+      "display_name": "HSV Solingen-Gräfrath 3"
+    },
+    "away_team": {
+      "code": "tqz1",
+      "name": "Südwest Baskets Wuppertal 6",
+      "display_name": "Südwest Baskets Wuppertal 6"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:54Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maumo",
+    "sport": "basketball",
+    "league_code": "l2e9",
+    "division_code": "d2eu",
+    "league_name": "Germany: RBK Kreisliga Herren - Nordrhein-Westfalen, Rhein. Berg. Kreis",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:18Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqwp",
+      "name": "TuS Waldbröl",
+      "display_name": "TuS Waldbröl"
+    },
+    "away_team": {
+      "code": "tqww",
+      "name": "SG Bergische Löwen 6",
+      "display_name": "SG Bergische Löwen 6"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:18Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maumn",
+    "sport": "basketball",
+    "league_code": "l2e9",
+    "division_code": "d2eu",
+    "league_name": "Germany: RBK Kreisliga Herren - Nordrhein-Westfalen, Rhein. Berg. Kreis",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:18Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqwn",
+      "name": "TSV Bayer 04 Leverkusen 5",
+      "display_name": "TSV Bayer 04 Leverkusen 5"
+    },
+    "away_team": {
+      "code": "tqwu",
+      "name": "TuS Opladen 2",
+      "display_name": "TuS Opladen 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:18Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mawk2",
+    "sport": "basketball",
+    "league_code": "l2e8",
+    "division_code": "d242",
+    "league_name": "Germany: 1.KLH Köln - Nordrhein-Westfalen, Kreis Köln",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:13Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqwi",
+      "name": "DJK Südwest Köln 7",
+      "display_name": "DJK Südwest Köln 7"
+    },
+    "away_team": {
+      "code": "tqwj",
+      "name": "Dünnwalder TV 2",
+      "display_name": "Dünnwalder TV 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:13Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mawk0",
+    "sport": "basketball",
+    "league_code": "l2e8",
+    "division_code": "d242",
+    "league_name": "Germany: 1.KLH Köln - Nordrhein-Westfalen, Kreis Köln",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:13Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqwk",
+      "name": "Dünnwalder TV",
+      "display_name": "Dünnwalder TV"
+    },
+    "away_team": {
+      "code": "tqwd",
+      "name": "GSV Porz",
+      "display_name": "GSV Porz"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:13Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "matb7",
+    "sport": "basketball",
+    "league_code": "l2e7",
+    "division_code": "d12q",
+    "league_name": "Germany: 1. Kreisliga Herren - Nordrhein-Westfalen, Kreis Bonn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:52Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqv1",
+      "name": "Post-SV Bonn 2",
+      "display_name": "Post-SV Bonn 2"
+    },
+    "away_team": {
+      "code": "tqv4",
+      "name": "Sieglarer TV 2",
+      "display_name": "Sieglarer TV 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:52Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "matb6",
+    "sport": "basketball",
+    "league_code": "l2e7",
+    "division_code": "d12q",
+    "league_name": "Germany: 1. Kreisliga Herren - Nordrhein-Westfalen, Kreis Bonn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:52Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tquz",
+      "name": "Hennefer TV 2",
+      "display_name": "Hennefer TV 2"
+    },
+    "away_team": {
+      "code": "tqv3",
+      "name": "TV Lohmar",
+      "display_name": "TV Lohmar"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:52Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "matb5",
+    "sport": "basketball",
+    "league_code": "l2e7",
+    "division_code": "d12q",
+    "league_name": "Germany: 1. Kreisliga Herren - Nordrhein-Westfalen, Kreis Bonn",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:52Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqux",
+      "name": "BG Bonn 3",
+      "display_name": "BG Bonn 3"
+    },
+    "away_team": {
+      "code": "tqv6",
+      "name": "Hennefer TV",
+      "display_name": "Hennefer TV"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:52Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mal9n",
+    "sport": "basketball",
+    "league_code": "l2d5",
+    "division_code": "d67",
+    "league_name": "Germany: Bezirksliga 04 Herren - Nordrhein-Westfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:04:23Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tqns",
+      "name": "SG Bergische Löwen 3",
+      "display_name": "SG Bergische Löwen 3"
+    },
+    "away_team": {
+      "code": "tqnm",
+      "name": "SC Fast-Break Leverkusen 2",
+      "display_name": "SC Fast-Break Leverkusen 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:04:23Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb9c6",
+    "sport": "basketball",
+    "league_code": "l27c",
+    "division_code": "d1li",
+    "league_name": "Czech Republic: 2.třída C (Praha)",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T14:44:40Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:30",
+    "start_at": "2026-12-14T19:30:00Z",
+    "home_team": {
+      "code": "tods",
+      "name": "Meteor TLC A",
+      "display_name": "Meteor TLC A"
+    },
+    "away_team": {
+      "code": "todq",
+      "name": "Sokol Radotín",
+      "display_name": "Sokol Radotín"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T14:44:40Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbh2o",
+    "sport": "basketball",
+    "league_code": "l2h1",
+    "division_code": "d1l9",
+    "league_name": "Hungary: Férfi NB II. - Közép B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-20T22:38:00Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:20",
+    "start_at": "2026-12-14T19:20:00Z",
+    "home_team": {
+      "code": "ts11",
+      "name": "Józsefvárosi KC",
+      "display_name": "Józsefvárosi KC"
+    },
+    "away_team": {
+      "code": "ts0u",
+      "name": "Monor SE",
+      "display_name": "Monor SE"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-20T22:38:00Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbh1b",
+    "sport": "basketball",
+    "league_code": "l2h1",
+    "division_code": "d1l8",
+    "league_name": "Hungary: Férfi NB II. - Közép A",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-09T07:58:06Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:20",
+    "start_at": "2026-12-14T19:20:00Z",
+    "home_team": {
+      "code": "ts0p",
+      "name": "Százhalombattai KSE II.",
+      "display_name": "Százhalombattai KSE II."
+    },
+    "away_team": {
+      "code": "ts0o",
+      "name": "Basket Beats",
+      "display_name": "Basket Beats"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-09T07:58:06Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mavlg",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "dk4",
+    "league_name": "Germany: Kreisliga Vorrunde D/NE - Nordrhein-Westfalen, Kreis Düsseldorf",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:13:25Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:20",
+    "start_at": "2026-12-14T19:20:00Z",
+    "home_team": {
+      "code": "tqwz",
+      "name": "TG Düsseldorf 8",
+      "display_name": "TG Düsseldorf 8"
+    },
+    "away_team": {
+      "code": "tqx9",
+      "name": "SV 1930 Rosellen e. V.",
+      "display_name": "SV 1930 Rosellen e. V."
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:13:25Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lft6",
+    "sport": "basketball",
+    "league_code": "lwvi",
+    "division_code": "d85d",
+    "league_name": "Iceland: Icelandic Cup",
+    "file_group": "iceland",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "tsht",
+      "name": "Valur",
+      "display_name": "Valur"
+    },
+    "away_team": {
+      "code": "tndn",
+      "name": "Sindri",
+      "display_name": "Sindri"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lft4",
+    "sport": "basketball",
+    "league_code": "lwvi",
+    "division_code": "d85d",
+    "league_name": "Iceland: Icelandic Cup",
+    "file_group": "iceland",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "t2fxw",
+      "name": "Snaefell",
+      "display_name": "Snaefell"
+    },
+    "away_team": {
+      "code": "t2fxx",
+      "name": "Leiknir Reykjavik",
+      "display_name": "Leiknir Reykjavik"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "m2lft3",
+    "sport": "basketball",
+    "league_code": "lwvi",
+    "division_code": "d85d",
+    "league_name": "Iceland: Icelandic Cup",
+    "file_group": "iceland",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "tm7o",
+      "name": "Njardvik",
+      "display_name": "Njardvik"
+    },
+    "away_team": {
+      "code": "tmhy",
+      "name": "Breidablik",
+      "display_name": "Breidablik"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-12-07T06:08:12Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mavn6",
+    "sport": "basketball",
+    "league_code": "l2ec",
+    "division_code": "dk4",
+    "league_name": "Germany: Kreisliga Vorrunde D/NE - Nordrhein-Westfalen, Kreis Düsseldorf",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-27T12:13:09Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "tqx0",
+      "name": "DJK TUSA Düsseldorf 4",
+      "display_name": "DJK TUSA Düsseldorf 4"
+    },
+    "away_team": {
+      "code": "tqx5",
+      "name": "SG ART Giants Düsseldorf 4",
+      "display_name": "SG ART Giants Düsseldorf 4"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-27T12:13:09Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mal0x",
+    "sport": "basketball",
+    "league_code": "l2cq",
+    "division_code": "db0",
+    "league_name": "Germany: Landesliga 06 Herren - Nordrhein-Westfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:59Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "tqvb",
+      "name": "Baskets Lüdenscheid 3",
+      "display_name": "Baskets Lüdenscheid 3"
+    },
+    "away_team": {
+      "code": "tqva",
+      "name": "TSV Hagen 2",
+      "display_name": "TSV Hagen 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:59Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb95g",
+    "sport": "basketball",
+    "league_code": "l268",
+    "division_code": "d2l6",
+    "league_name": "Czech Republic: 1.třída (Praha)",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T14:24:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:15",
+    "start_at": "2026-12-14T19:15:00Z",
+    "home_team": {
+      "code": "touh",
+      "name": "Sokol Horní Počernice A",
+      "display_name": "Sokol Horní Počernice A"
+    },
+    "away_team": {
+      "code": "toua",
+      "name": "BK Motol B",
+      "display_name": "BK Motol B"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T14:24:20Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mpx8e",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5z3",
+    "league_name": "Italy: Divisione Regionale 3 Emilia Romagna - Girone G",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-03T10:20:33Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:10",
+    "start_at": "2026-12-14T19:10:00Z",
+    "home_team": {
+      "code": "t1g83",
+      "name": "Stars Basket BO",
+      "display_name": "Stars Basket BO"
+    },
+    "away_team": {
+      "code": "t1g86",
+      "name": "R.D.G. Antal 59 BO",
+      "display_name": "R.D.G. Antal 59 BO"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-03T10:20:33Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb95k",
+    "sport": "basketball",
+    "league_code": "l268",
+    "division_code": "d2l6",
+    "league_name": "Czech Republic: 1.třída (Praha)",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T14:24:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:10",
+    "start_at": "2026-12-14T19:10:00Z",
+    "home_team": {
+      "code": "touc",
+      "name": "Technika Praha",
+      "display_name": "Technika Praha"
+    },
+    "away_team": {
+      "code": "touj",
+      "name": "Sokol Žižkov D",
+      "display_name": "Sokol Žižkov D"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T14:24:20Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb8ye",
+    "sport": "basketball",
+    "league_code": "l25x",
+    "division_code": "d1wh",
+    "league_name": "Czech Republic: Přebor A (Praha)",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T13:24:40Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:10",
+    "start_at": "2026-12-14T19:10:00Z",
+    "home_team": {
+      "code": "totw",
+      "name": "Sokol Pražský C",
+      "display_name": "Sokol Pražský C"
+    },
+    "away_team": {
+      "code": "totm",
+      "name": "Sokol Pražský B",
+      "display_name": "Sokol Pražský B"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T13:24:40Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbjau",
+    "sport": "basketball",
+    "league_code": "l2iy",
+    "division_code": "d1jh",
+    "league_name": "Israel: Liga Artzit Women - Center",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-24T19:55:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "ts8a",
+      "name": "הפועל תל אביב",
+      "display_name": "הפועל תל אביב"
+    },
+    "away_team": {
+      "code": "ts8e",
+      "name": "בני יהודה ת\"א/בית דנ",
+      "display_name": "בני יהודה ת\"א/בית דנ"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-24T19:55:20Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbjb5",
+    "sport": "basketball",
+    "league_code": "l2iy",
+    "division_code": "d1ji",
+    "league_name": "Israel: Liga Artzit Women - Haifa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-09T11:08:50Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "ts81",
+      "name": "הפועל קרית טבעון",
+      "display_name": "הפועל קרית טבעון"
+    },
+    "away_team": {
+      "code": "ts7z",
+      "name": "הפועל שפרעם",
+      "display_name": "הפועל שפרעם"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-09T11:08:50Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "manyr",
+    "sport": "basketball",
+    "league_code": "l2d5",
+    "division_code": "d71",
+    "league_name": "Germany: Bezirksliga Herren Süd - Sachsen-Anhalt",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:33:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "trcj",
+      "name": "BBC Halle III",
+      "display_name": "BBC Halle III"
+    },
+    "away_team": {
+      "code": "trci",
+      "name": "BBC Halle II",
+      "display_name": "BBC Halle II"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:33:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mahlg",
+    "sport": "basketball",
+    "league_code": "l2bg",
+    "division_code": "d1ca",
+    "league_name": "Germany: Regionsliga Herren OL/OF - Niedersachsen, Region Oldenburg",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T10:53:48Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "tqah",
+      "name": "SV Blau-Weiß Ramsloh",
+      "display_name": "SV Blau-Weiß Ramsloh"
+    },
+    "away_team": {
+      "code": "tqam",
+      "name": "Oldenburger TB IV",
+      "display_name": "Oldenburger TB IV"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T10:53:48Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "markj",
+    "sport": "basketball",
+    "league_code": "l26h",
+    "division_code": "d1lq",
+    "league_name": "Germany: Bezirksoberliga Herren - Bayern, Oberbayern",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T21:43:45Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "tq1v",
+      "name": "SV Weißblau-Allianz München e.V.",
+      "display_name": "SV Weißblau-Allianz München e.V."
+    },
+    "away_team": {
+      "code": "tq1u",
+      "name": "München Basket 2",
+      "display_name": "München Basket 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T21:43:45Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb3dj",
+    "sport": "basketball",
+    "league_code": "l29e",
+    "division_code": "dij",
+    "league_name": "Italy: Serie C Femminile Emilia Romagna - Girone B",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-20T09:21:03Z",
+    "start_date": "2026-12-14",
+    "start_time": "19:00",
+    "start_at": "2026-12-14T19:00:00Z",
+    "home_team": {
+      "code": "to4m",
+      "name": "Basketball Sisters Castelfranc",
+      "display_name": "Basketball Sisters Castelfranc"
+    },
+    "away_team": {
+      "code": "to51",
+      "name": "Nuova Cupola RE",
+      "display_name": "Nuova Cupola RE"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-20T09:21:03Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mh7cr",
+    "sport": "basketball",
+    "league_code": "lj1n",
+    "division_code": "d5xg",
+    "league_name": "Italy: Divisione Regionale 2 Piemonte - Girone D",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:52:57Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:45",
+    "start_at": "2026-12-14T18:45:00Z",
+    "home_team": {
+      "code": "t1521",
+      "name": "UBC Basket Chieri",
+      "display_name": "UBC Basket Chieri"
+    },
+    "away_team": {
+      "code": "t1523",
+      "name": "Fulmini Nichelino ",
+      "display_name": "Fulmini Nichelino "
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:52:57Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "makh1",
+    "sport": "basketball",
+    "league_code": "l2cq",
+    "division_code": "dax",
+    "league_name": "Germany: Landesliga 03 Herren - Nordrhein-Westfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-22T10:44:00Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:45",
+    "start_at": "2026-12-14T18:45:00Z",
+    "home_team": {
+      "code": "tqvl",
+      "name": "DJK Südwest Köln 4",
+      "display_name": "DJK Südwest Köln 4"
+    },
+    "away_team": {
+      "code": "tqvp",
+      "name": "DTV Basketball Köln 3",
+      "display_name": "DTV Basketball Köln 3"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-22T10:44:00Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb9ib",
+    "sport": "basketball",
+    "league_code": "l2be",
+    "division_code": "d2l8",
+    "league_name": "Czech Republic: Přebor (Praha) žen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T13:45:02Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:45",
+    "start_at": "2026-12-14T18:45:00Z",
+    "home_team": {
+      "code": "tpaq",
+      "name": "Aritma Praha B",
+      "display_name": "Aritma Praha B"
+    },
+    "away_team": {
+      "code": "tpan",
+      "name": "BK Prosek A",
+      "display_name": "BK Prosek A"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T13:45:02Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb9vd",
+    "sport": "basketball",
+    "league_code": "l2ab",
+    "division_code": "d2e1",
+    "league_name": "Czech Republic: 1. Brněnská liga",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T13:34:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:45",
+    "start_at": "2026-12-14T18:45:00Z",
+    "home_team": {
+      "code": "tp0t",
+      "name": "Slovan Černá Pole B",
+      "display_name": "Slovan Černá Pole B"
+    },
+    "away_team": {
+      "code": "tp12",
+      "name": "Sokol Židlochovice",
+      "display_name": "Sokol Židlochovice"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T13:34:20Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mb8yi",
+    "sport": "basketball",
+    "league_code": "l25x",
+    "division_code": "d1wh",
+    "league_name": "Czech Republic: Přebor A (Praha)",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-29T13:24:40Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:45",
+    "start_at": "2026-12-14T18:45:00Z",
+    "home_team": {
+      "code": "totn",
+      "name": "Jižní Supi B",
+      "display_name": "Jižní Supi B"
+    },
+    "away_team": {
+      "code": "totq",
+      "name": "TJ Košíře A",
+      "display_name": "TJ Košíře A"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-29T13:24:40Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mohd3",
+    "sport": "basketball",
+    "league_code": "l1yu",
+    "division_code": "d3g8",
+    "league_name": "Lebanon: Division 1",
+    "file_group": "lebanon",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "tmcg",
+      "name": "Homenetmen Beirut",
+      "display_name": "Homenetmen Beirut"
+    },
+    "away_team": {
+      "code": "tn87",
+      "name": "Hoops",
+      "display_name": "Hoops"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-10-28T19:26:59Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mh1j8",
+    "sport": "basketball",
+    "league_code": "lizm",
+    "division_code": "d5za",
+    "league_name": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-22T08:45:15Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "t14hx",
+      "name": "POL. DIL. Tricesimo 'C'",
+      "display_name": "POL. DIL. Tricesimo 'C'"
+    },
+    "away_team": {
+      "code": "t14i0",
+      "name": "Majanese 'B'",
+      "display_name": "Majanese 'B'"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-22T08:45:15Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbj62",
+    "sport": "basketball",
+    "league_code": "l2iy",
+    "division_code": "d1jj",
+    "league_name": "Israel: Liga Artzit Women - North",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-09T11:14:50Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "ts8m",
+      "name": "הפועל יפיע",
+      "display_name": "הפועל יפיע"
+    },
+    "away_team": {
+      "code": "ts8j",
+      "name": "הפועל נצרת אורטודוקס",
+      "display_name": "הפועל נצרת אורטודוקס"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-09T11:14:50Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbjbl",
+    "sport": "basketball",
+    "league_code": "l2is",
+    "division_code": "d1mp",
+    "league_name": "Israel: Liga Alef Women - North",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-09T10:44:50Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "ts6a",
+      "name": "הפועל תרשיחא",
+      "display_name": "הפועל תרשיחא"
+    },
+    "away_team": {
+      "code": "ts69",
+      "name": "הפועל סחנין",
+      "display_name": "הפועל סחנין"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-09T10:44:50Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mav7w",
+    "sport": "basketball",
+    "league_code": "l28p",
+    "division_code": "do1",
+    "league_name": "Germany: Bezirksliga Leipzig Damen - Sachsen, Leipzig",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-28T12:03:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "traj",
+      "name": "Leipzig Lakers 5",
+      "display_name": "Leipzig Lakers 5"
+    },
+    "away_team": {
+      "code": "trae",
+      "name": "Roter Stern Leipzig",
+      "display_name": "Roter Stern Leipzig"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-28T12:03:12Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "maqdn",
+    "sport": "basketball",
+    "league_code": "l2e7",
+    "division_code": "d12w",
+    "league_name": "Germany: 1. Kreisliga Ostwestfalen West - Nordrhein-Westfalen, Kreis Ostwestfalen",
+    "status": "Cancl.",
+    "status_code": "cancelled",
+    "updated_at": "2026-10-23T09:43:30Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "tr1h",
+      "name": "SW Marienfeld",
+      "display_name": "SW Marienfeld"
+    },
+    "away_team": {
+      "code": "tr1o",
+      "name": "DJK Grün-Weiss Rheda 2",
+      "display_name": "DJK Grün-Weiss Rheda 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-23T09:43:30Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mal0t",
+    "sport": "basketball",
+    "league_code": "l2cq",
+    "division_code": "db0",
+    "league_name": "Germany: Landesliga 06 Herren - Nordrhein-Westfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:59Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "tqv9",
+      "name": "SG Voerde Schwelm 2",
+      "display_name": "SG Voerde Schwelm 2"
+    },
+    "away_team": {
+      "code": "tqve",
+      "name": "TuS Iserlohn Kangaroos 2",
+      "display_name": "TuS Iserlohn Kangaroos 2"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:59Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mak9v",
+    "sport": "basketball",
+    "league_code": "l28p",
+    "division_code": "dnu",
+    "league_name": "Germany: Bezirksliga 7 Damen - Nordrhein-Westfalen",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-10-08T22:06:22Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:30",
+    "start_at": "2026-12-14T18:30:00Z",
+    "home_team": {
+      "code": "tqtv",
+      "name": "GSV Fröndenberg",
+      "display_name": "GSV Fröndenberg"
+    },
+    "away_team": {
+      "code": "tqty",
+      "name": "TSV Hagen 3",
+      "display_name": "TSV Hagen 3"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-10-08T22:06:22Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mobv1",
+    "sport": "basketball",
+    "league_code": "l1jv",
+    "division_code": "d2jx",
+    "league_name": "Israel: Super League",
+    "file_group": "israel",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:15",
+    "start_at": "2026-12-14T18:15:00Z",
+    "home_team": {
+      "code": "tskr",
+      "name": "Ironi Kiryat Ata",
+      "display_name": "Ironi Kiryat Ata"
+    },
+    "away_team": {
+      "code": "tm1w",
+      "name": "Hapoel Holon",
+      "display_name": "Hapoel Holon"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-10-28T12:04:00Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mobv2",
+    "sport": "basketball",
+    "league_code": "l1jv",
+    "division_code": "d2jx",
+    "league_name": "Israel: Super League",
+    "file_group": "israel",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T06:08:12Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:05",
+    "start_at": "2026-12-14T18:05:00Z",
+    "home_team": {
+      "code": "tme4",
+      "name": "Maccabi Ashdod",
+      "display_name": "Maccabi Ashdod"
+    },
+    "away_team": {
+      "code": "tnd0",
+      "name": "Ironi Eilat",
+      "display_name": "Ironi Eilat"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T06:08:12Z",
+      "state_changed_at": "2026-10-28T12:04:00Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mn7oz",
+    "sport": "basketball",
+    "league_code": "l1oz",
+    "division_code": "d36u",
+    "league_name": "Bosnia And Herzegovina: Prvenstvo Bih",
+    "file_group": "bosnia_and_herzegovina",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-10T12:08:17Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:00",
+    "start_at": "2026-12-14T18:00:00Z",
+    "home_team": {
+      "code": "tnni",
+      "name": "Drina",
+      "display_name": "Drina"
+    },
+    "away_team": {
+      "code": "tmnf",
+      "name": "Donji Vakuf - Promo",
+      "display_name": "Donji Vakuf - Promo"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-10T12:08:17Z",
+      "state_changed_at": "2026-10-28T04:01:48Z",
+      "stale": false
+    }
+  },
+  {
+    "code": "mbl2d",
+    "sport": "basketball",
+    "league_code": "l2jo",
+    "division_code": "d3qz",
+    "league_name": "Latvia: LSBL-2 Women",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-07T19:00:07Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:00",
+    "start_at": "2026-12-14T18:00:00Z",
+    "home_team": {
+      "code": "tsgx",
+      "name": "Pazudušās Pērles",
+      "display_name": "Pazudušās Pērles"
+    },
+    "away_team": {
+      "code": "tsgw",
+      "name": "Cēsu PSS",
+      "display_name": "Cēsu PSS"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-12-07T19:00:07Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbjiy",
+    "sport": "basketball",
+    "league_code": "l2is",
+    "division_code": "d1mo",
+    "league_name": "Israel: Liga Alef Women - Center",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-16T10:04:50Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:00",
+    "start_at": "2026-12-14T18:00:00Z",
+    "home_team": {
+      "code": "ts5w",
+      "name": "אליצור תל אביב",
+      "display_name": "אליצור תל אביב"
+    },
+    "away_team": {
+      "code": "ts5t",
+      "name": "בני יהודה תל אביב",
+      "display_name": "בני יהודה תל אביב"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-16T10:04:50Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
+    "code": "mbjj9",
+    "sport": "basketball",
+    "league_code": "l2is",
+    "division_code": "d1mo",
+    "league_name": "Israel: Liga Alef Women - Center",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-11-22T17:35:20Z",
+    "start_date": "2026-12-14",
+    "start_time": "18:00",
+    "start_at": "2026-12-14T18:00:00Z",
+    "home_team": {
+      "code": "ts5y",
+      "name": "הפועל יפו",
+      "display_name": "הפועל יפו"
+    },
+    "away_team": {
+      "code": "ts61",
+      "name": "עוצמה מודיעין פרחים",
+      "display_name": "עוצמה מודיעין פרחים"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-11T06:30:30Z",
+      "updated_at": "2026-11-22T17:35:20Z",
+      "state_changed_at": null,
+      "stale": false
+    }
+  },
+  {
     "code": "m2l906",
     "sport": "basketball",
     "league_code": "l20k",
