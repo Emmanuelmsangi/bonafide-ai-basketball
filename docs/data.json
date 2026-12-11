@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:30:37.323184-06:00",
+  "generated_at": "2026-12-11T13:10:56.135812-06:00",
   "date": "2026-12-11",
   "forecast_window_days": 3,
-  "fixtures_found": 301,
+  "fixtures_found": 302,
   "fixtures_analyzed": 5,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 414,
+  "recent_matches_loaded": 415,
   "picks": [
     {
       "game_id": "moalu",
