@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T00:27:54.776472-06:00",
+  "generated_at": "2026-12-12T04:20:15.129339-06:00",
   "date": "2026-12-12",
   "forecast_window_days": 3,
-  "fixtures_found": 402,
+  "fixtures_found": 403,
   "fixtures_analyzed": 5,
   "teams_with_form": 30,
   "api_requests_used": 1,
-  "recent_matches_loaded": 515,
+  "recent_matches_loaded": 516,
   "picks": [
     {
       "game_id": "moalu",
@@ -352,7 +352,9 @@
   "notes": [
     "All basketball leagues and competitions returned by SportStatsAPI.",
     "Up to five recent completed games per team within the same league; at least three required.",
-    "Top five eligible winner predictions, prioritizing today's local games and then confidence. Estimates are not guarantees.",
+    "Fetches up to 300 matches per run across all competitions, subject to provider coverage and free-plan date limits.",
+    "Point forecast accuracy is tracked with mean absolute error (MAE); lower is better.",
+    "Top five eligible predictions, prioritizing today's local games and then winner confidence. Estimates are not guarantees.",
     "Data: SportStatsAPI (https://sportstatsapi.com).",
     "Projected team points and game total are model estimates, not sportsbook lines.",
     "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",

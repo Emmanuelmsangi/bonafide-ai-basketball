@@ -1,12 +1,15 @@
 {
-  "updated_at": "2026-12-12T00:27:54.776472-06:00",
+  "updated_at": "2026-12-12T04:20:15.129339-06:00",
   "summary": {
     "total": 14,
     "settled": 0,
     "pending": 14,
     "won": 0,
     "lost": 0,
-    "hit_rate": null
+    "hit_rate": null,
+    "team_points_mae": null,
+    "total_points_mae": null,
+    "points_games_measured": 0
   },
   "predictions": [
     {
