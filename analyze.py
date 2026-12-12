@@ -9,7 +9,7 @@ KEY = os.getenv("SPORTSTATS_API_KEY", "").strip()
 TZ = ZoneInfo(os.getenv("TIMEZONE", "America/Chicago"))
 DATA_PATH = "docs/data.json"
 PERF_PATH = "docs/performance.json"
-MAX_REQUESTS = 3
+MAX_REQUESTS = 5
 requests_used = 0
 session = requests.Session()
 session.headers.update({"Authorization": f"Bearer {KEY}"})
@@ -113,8 +113,8 @@ def local_match_day(match):
         return raw[:10]
 
 def fetch_range(start, end):
-    # Fetch up to three pages (300 matches) across all competitions.
-    # This stays below the provider's five-requests-per-minute limit.
+    # Fetch up to five pages (500 matches) across all competitions.
+    # This uses the provider's full five-requests-per-minute allowance.
     # History accumulates between daily runs.
     all_rows = []
     for page in range(MAX_REQUESTS):
@@ -126,7 +126,10 @@ def fetch_range(start, end):
             "order": "desc"
         })
         all_rows.extend(rows)
-        if not meta.get("has_more") or not rows:
+        # Some provider responses omit has_more even when the result is paginated.
+        # Continue by offset while a full page is returned; stop only on an
+        # explicit has_more=false or a short/empty page.
+        if meta.get("has_more") is False or len(rows) < 100:
             break
     return all_rows
 
@@ -346,7 +349,7 @@ def main():
         "notes": [
             "All basketball leagues and competitions returned by SportStatsAPI.",
             "Up to seven recent completed games per team within the same league; at least three required.",
-            "Fetches up to 300 matches per run across all competitions, subject to provider coverage and free-plan date limits.",
+            "Fetches up to 500 matches per run across all competitions using offset pagination; daily history accumulates, subject to provider coverage and free-plan limits.",
             "Point forecast accuracy is tracked with mean absolute error (MAE); lower is better.",
             "Top five eligible predictions, prioritizing today's local games and then winner confidence. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
