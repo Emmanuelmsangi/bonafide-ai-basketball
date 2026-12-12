@@ -209,8 +209,8 @@ def main():
             continue
         lid = league_key(m)
         h, a = team(m, "home"), team(m, "away")
-        hf = forms.get((lid, team_key(m, "home")), [])[:5]
-        af = forms.get((lid, team_key(m, "away")), [])[:5]
+        hf = forms.get((lid, team_key(m, "home")), [])[:7]
+        af = forms.get((lid, team_key(m, "away")), [])[:7]
         if len(hf) < 3 or len(af) < 3:
             continue
         h_for = sum(x["for"] for x in hf) / len(hf)
@@ -276,8 +276,8 @@ def main():
             "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
             "best_market": best_market,
             "quarter_outlook": quarter_outlook,
-            "home_last5": len(hf),
-            "away_last5": len(af),
+            "home_last7": len(hf),
+            "away_last7": len(af),
             "status": "pending"
         })
     # Prioritize games scheduled for the user's local today, then rank by confidence.
@@ -345,7 +345,7 @@ def main():
         "picks": picks,
         "notes": [
             "All basketball leagues and competitions returned by SportStatsAPI.",
-            "Up to five recent completed games per team within the same league; at least three required.",
+            "Up to seven recent completed games per team within the same league; at least three required.",
             "Fetches up to 300 matches per run across all competitions, subject to provider coverage and free-plan date limits.",
             "Point forecast accuracy is tracked with mean absolute error (MAE); lower is better.",
             "Top five eligible predictions, prioritizing today's local games and then winner confidence. Estimates are not guarantees.",
