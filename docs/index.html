@@ -27,9 +27,10 @@ footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 <div class="stat"><strong id="count">0</strong><span>Upcoming predictions</span></div>
 <div class="stat"><strong id="hit">—</strong><span>Settled hit rate</span></div>
 <div class="stat"><strong id="settled">0</strong><span>Settled predictions</span></div>
+<div class="stat"><strong id="pointsMae">—</strong><span>Average team-points error · lower is better</span></div>
 </div>
 <section><h2>Upcoming strongest basketball picks · All leagues · Next 3 days</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
-<section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to five). Match and quarter winner percentages are model estimates, not guarantees. Quarter picks require at least three games with period scores for each team. Projected game and team points are estimates only. For Over/Under, team totals, and spreads, compare these projections with the actual sportsbook line; the dashboard does not invent bookmaker odds or betting lines. If the data is weak, the system should show no strong pick.</p></section>
+<section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to five). Projected team and game points are displayed first and are tracked against final scores using average absolute error; lower is better. Winner and quarter percentages are secondary model estimates, not guarantees. Quarter picks require at least three games with period scores for each team. Compare point projections with actual sportsbook lines; the dashboard does not invent bookmaker odds or betting lines. If the data is weak, the system should show no strong pick.</p></section>
 <footer> BONAFIDE AI · Basketball edition · Data supplied by SportStatsAPI. <a href="https://sportstatsapi.com" target="_blank" rel="noopener">Data source</a>. For informational purposes only.</footer>
 </main>
 <script>
@@ -40,16 +41,17 @@ async function load(){
   document.getElementById('count').textContent=(d.picks||[]).length;
   document.getElementById('hit').textContent=p.summary&&p.summary.hit_rate!=null?p.summary.hit_rate+'%':'—';
   document.getElementById('settled').textContent=p.summary?.settled||0;
+  document.getElementById('pointsMae').textContent=p.summary?.team_points_mae!=null?p.summary.team_points_mae+' pts':'—';
   document.getElementById('generated').textContent=d.generated_at?'Updated '+new Date(d.generated_at).toLocaleString()+' · '+(d.fixtures_found||0)+' fixtures found':'No successful run yet.';
   const root=document.getElementById('picks');root.innerHTML='';
   if(!d.picks||!d.picks.length){root.innerHTML='<div class="section">No qualifying games found. Check back after the next successful run.</div>';return;}
   for(const x of d.picks){
    const el=document.createElement('article');el.className='pick';
    const title=document.createElement('h3');title.textContent=x.league||'Basketball';
-   const tag=document.createElement('span');tag.className='tag';tag.textContent='Winner: '+x.winner+' · '+x.confidence+'% model confidence';
+   const tag=document.createElement('span');tag.className='tag';tag.textContent='Projected points: '+x.projected_home_points+' – '+x.projected_away_points+' ('+x.projected_total_points+' total)';
    const teams=document.createElement('div');teams.className='teams';teams.textContent=x.home+' vs '+x.away;
    const gameDate=document.createElement('p');gameDate.className='muted';gameDate.textContent='Game time: '+new Date(x.date).toLocaleString();
-   const probs=document.createElement('div');probs.className='muted';probs.textContent='Home win '+x.home_win_probability+'% · Away win '+x.away_win_probability+'%';
+   const probs=document.createElement('div');probs.className='muted';probs.textContent='Secondary winner lean: '+x.winner+' · Home win '+x.home_win_probability+'% · Away win '+x.away_win_probability+'%';
    const proj=document.createElement('div');proj.className='projection';
    const a=document.createElement('span');a.textContent='Projected score';
    const b=document.createElement('strong');b.textContent=x.projected_home_points+' – '+x.projected_away_points;
