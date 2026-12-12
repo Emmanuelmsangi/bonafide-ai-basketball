@@ -9,7 +9,7 @@ KEY = os.getenv("SPORTSTATS_API_KEY", "").strip()
 TZ = ZoneInfo(os.getenv("TIMEZONE", "America/Chicago"))
 DATA_PATH = "docs/data.json"
 PERF_PATH = "docs/performance.json"
-MAX_REQUESTS = 1
+MAX_REQUESTS = 3
 requests_used = 0
 session = requests.Session()
 session.headers.update({"Authorization": f"Bearer {KEY}"})
@@ -113,17 +113,22 @@ def local_match_day(match):
         return raw[:10]
 
 def fetch_range(start, end):
-    # Free plan allows only five requests per minute. One broad request per run
-    # avoids pagination bursts; results accumulate in docs/history.json over days.
-    # No league_id filter: collect basketball fixtures across all competitions.
-    rows, _ = api_matches({
-        "date_from": start,
-        "date_to": end,
-        "limit": 100,
-        "offset": 0,
-        "order": "desc"
-    })
-    return rows
+    # Fetch up to three pages (300 matches) across all competitions.
+    # This stays below the provider's five-requests-per-minute limit.
+    # History accumulates between daily runs.
+    all_rows = []
+    for page in range(MAX_REQUESTS):
+        rows, meta = api_matches({
+            "date_from": start,
+            "date_to": end,
+            "limit": 100,
+            "offset": page * 100,
+            "order": "desc"
+        })
+        all_rows.extend(rows)
+        if not meta.get("has_more") or not rows:
+            break
+    return all_rows
 
 def main():
     if not KEY:
@@ -294,21 +299,43 @@ def main():
         actual = "Home" if hp > ap else "Away"
         row["status"] = "won" if row.get("winner_pick") == actual else "lost"
         row["actual_home_points"], row["actual_away_points"] = hp, ap
+        row["actual_total_points"] = hp + ap
     known = {str(x.get("game_id")) for x in performance.get("predictions", [])}
     for p in picks:
         if str(p["game_id"]) not in known:
             performance.setdefault("predictions", []).append({
-                k: p[k] for k in ("game_id","date","league","home","away","winner_pick","winner","confidence","status")
+                **{k: p[k] for k in ("game_id","date","league","home","away","winner_pick","winner","confidence","status")},
+                "predicted_home_points": p["projected_home_points"],
+                "predicted_away_points": p["projected_away_points"],
+                "predicted_total_points": p["projected_total_points"]
             })
     rows = performance.get("predictions", [])
     settled = [x for x in rows if x.get("status") in ("won","lost")]
     wins = sum(x.get("status") == "won" for x in settled)
+    point_errors = []
+    total_errors = []
+    for row in settled:
+        if row.get("actual_home_points") is None or row.get("actual_away_points") is None:
+            continue
+        if row.get("predicted_home_points") is None or row.get("predicted_away_points") is None:
+            continue
+        point_errors.extend([
+            abs(float(row["actual_home_points"]) - float(row["predicted_home_points"])),
+            abs(float(row["actual_away_points"]) - float(row["predicted_away_points"]))
+        ])
+        predicted_total = row.get("predicted_total_points")
+        if predicted_total is not None:
+            actual_total = float(row["actual_home_points"]) + float(row["actual_away_points"])
+            total_errors.append(abs(actual_total - float(predicted_total)))
     performance["updated_at"] = now.isoformat()
     performance["summary"] = {
         "total": len(rows), "settled": len(settled),
         "pending": sum(x.get("status") == "pending" for x in rows),
         "won": wins, "lost": len(settled)-wins,
-        "hit_rate": round(wins/len(settled)*100,1) if settled else None
+        "hit_rate": round(wins/len(settled)*100,1) if settled else None,
+        "team_points_mae": round(sum(point_errors)/len(point_errors), 1) if point_errors else None,
+        "total_points_mae": round(sum(total_errors)/len(total_errors), 1) if total_errors else None,
+        "points_games_measured": len(total_errors)
     }
     write_json(PERF_PATH, performance)
     write_json(DATA_PATH, {
@@ -319,7 +346,9 @@ def main():
         "notes": [
             "All basketball leagues and competitions returned by SportStatsAPI.",
             "Up to five recent completed games per team within the same league; at least three required.",
-            "Top five eligible winner predictions, prioritizing today's local games and then confidence. Estimates are not guarantees.",
+            "Fetches up to 300 matches per run across all competitions, subject to provider coverage and free-plan date limits.",
+            "Point forecast accuracy is tracked with mean absolute error (MAE); lower is better.",
+            "Top five eligible predictions, prioritizing today's local games and then winner confidence. Estimates are not guarantees.",
             "Data: SportStatsAPI (https://sportstatsapi.com).",
             "Projected team points and game total are model estimates, not sportsbook lines.",
             "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
