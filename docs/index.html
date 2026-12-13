@@ -17,6 +17,11 @@ main{max-width:1100px;margin:24px auto;padding:0 16px}h1{margin:0;font-size:clam
 .intel{margin-top:14px;padding:12px;background:#10182a;border:1px solid var(--line);border-radius:10px}
 .intel h4{margin:0 0 8px;color:#ffd28a}.intel p{margin:6px 0}.quarter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
 .quarter{background:#202c45;border-radius:8px;padding:8px;text-align:center;font-size:12px}.quarter strong{display:block;font-size:15px}
+.market-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px;margin-top:12px}
+.market{background:#202c45;border:1px solid var(--line);border-radius:9px;padding:11px}
+.market strong{display:block;color:#ffd28a;margin-bottom:5px}
+.market input{width:100%;padding:9px;margin:7px 0;background:#10182a;color:#fff;border:1px solid #53627d;border-radius:7px;font-size:15px}
+.market-result{font-weight:bold;margin-top:5px}.market small{color:var(--muted);display:block;line-height:1.4}
 footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 </style></head>
 <body>
@@ -60,8 +65,30 @@ async function load(){
    const intel=document.createElement('div');intel.className='intel';
    const bestTitle=document.createElement('h4');bestTitle.textContent='BONAFIDE AI BETTING INTELLIGENCE';
    const best=document.createElement('p');best.textContent='Best model angle: '+(x.best_market?.label||'MODEL LEAN')+' — '+(x.best_market?.pick||x.winner_pick)+' '+(x.best_market?.type||'Match winner')+' ('+(x.best_market?.confidence??x.confidence)+'%)';
-   const note=document.createElement('p');note.className='muted';note.textContent='Points markets: use the projected total and team points as estimates, then compare them with the actual line at your sportsbook. No bookmaker line or odds are provided.';
+   const note=document.createElement('p');note.className='muted';note.textContent='Enter the actual sportsbook line below. The model gives Over or Under only when the line is far enough from its projection to clear a recent-scoring-volatility safety margin; otherwise it says PASS.';
    intel.append(bestTitle,best,note);
+   const markets=document.createElement('div');markets.className='market-grid';
+   const ou=x.over_under||{};
+   function addTotalMarket(label,key){
+    const m=ou[key];if(!m)return;
+    const box=document.createElement('div');box.className='market';
+    const heading=document.createElement('strong');heading.textContent=label+' · Projection '+m.projection;
+    const detail=document.createElement('small');detail.textContent='OVER at line ≤ '+m.over_if_line_at_or_below+' · UNDER at line ≥ '+m.under_if_line_at_or_above+' · Otherwise PASS';
+    const input=document.createElement('input');input.type='number';input.step='0.5';input.placeholder='Enter sportsbook points line';
+    const result=document.createElement('div');result.className='market-result';result.textContent='Enter a line to get a suggestion.';
+    input.addEventListener('input',()=>{
+     const line=Number(input.value);
+     if(input.value.trim()===''||!Number.isFinite(line)){result.textContent='Enter a valid line.';return;}
+     if(line<=m.over_if_line_at_or_below)result.textContent='Suggested: OVER '+line;
+     else if(line>=m.under_if_line_at_or_above)result.textContent='Suggested: UNDER '+line;
+     else result.textContent='Suggested: PASS — line is too close to projection.';
+    });
+    box.append(heading,detail,input,result);markets.append(box);
+   }
+   addTotalMarket('Full game total points','game_total');
+   addTotalMarket(x.home+' team total','home_team_total');
+   addTotalMarket(x.away+' team total','away_team_total');
+   intel.append(markets);
    const quarters=x.quarter_outlook||{};
    const qKeys=Object.keys(quarters);
    if(qKeys.length){
