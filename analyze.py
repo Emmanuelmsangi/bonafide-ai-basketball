@@ -92,6 +92,31 @@ def period_score(match, quarter, side):
                     return None
     return None
 
+def spread_buffer(values, minimum):
+    # A modest safety margin based on recent scoring volatility.
+    clean = [float(v) for v in values if v is not None]
+    if len(clean) >= 3:
+        mean = sum(clean) / len(clean)
+        variance = sum((v - mean) ** 2 for v in clean) / len(clean)
+        sd = variance ** 0.5
+    else:
+        sd = minimum / 0.35
+    return round(max(minimum, 0.35 * sd), 1)
+
+def total_market(projection, values, minimum):
+    buffer = spread_buffer(values, minimum)
+    return {
+        "projection": round(projection, 1),
+        "over_if_line_at_or_below": round(projection - buffer, 1),
+        "under_if_line_at_or_above": round(projection + buffer, 1),
+        "no_bet_between": [
+            round(projection - buffer, 1),
+            round(projection + buffer, 1)
+        ],
+        "buffer": buffer,
+        "sample": len(values)
+    }
+
 def is_final(match):
     code = str(match.get("status_code") or "").lower()
     status = str(match.get("status") or "").lower()
@@ -252,6 +277,12 @@ def main():
             }
             quarter_candidates.append(("Q" + str(q), qpick, qconfidence))
         best_quarter = max(quarter_candidates, key=lambda x: x[2]) if quarter_candidates else None
+        game_total_history = [x["for"] + x["against"] for x in hf + af]
+        home_scoring_history = [x["for"] for x in hf]
+        away_scoring_history = [x["for"] for x in af]
+        game_total_market = total_market(hp + ap, game_total_history, 5.0)
+        home_total_market = total_market(hp, home_scoring_history, 3.0)
+        away_total_market = total_market(ap, away_scoring_history, 3.0)
         best_market = {"type": "Match winner", "pick": side.title(), "confidence": round(max(p_home,1-p_home)*100,1)}
         if best_quarter and best_quarter[2] > best_market["confidence"]:
             best_market = {"type": best_quarter[0] + " winner", "pick": best_quarter[1], "confidence": best_quarter[2]}
@@ -276,7 +307,12 @@ def main():
             "projected_home_points": round(hp, 1),
             "projected_away_points": round(ap, 1),
             "projected_total_points": round(hp+ap, 1),
-            "projected_total_note": "Compare with your sportsbook total; no bookmaker line is available in this model.",
+            "over_under": {
+                "game_total": game_total_market,
+                "home_team_total": home_total_market,
+                "away_team_total": away_total_market
+            },
+            "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
             "best_market": best_market,
             "quarter_outlook": quarter_outlook,
             "home_last7": len(hf),
@@ -355,7 +391,8 @@ def main():
             "Data: SportStatsAPI (https://sportstatsapi.com).",
             "Projected team points and game total are model estimates, not sportsbook lines.",
             "Quarter winner estimates use available Q1-Q4 scores from at least three recent games per team; quarters without enough data are omitted.",
-            "No verified bookmaker lines are supplied, so Over/Under and handicap sides are not recommended."
+            "Over/Under guidance is available for game total and each team's total: enter the actual sportsbook line; the model recommends Over or Under only when the line clears a volatility-based safety margin, otherwise Pass.",
+            "No bookmaker lines are supplied by the data provider; users enter their sportsbook lines for comparison."
         ]
     })
     print(f"SportStatsAPI all-leagues OK; recent matches {len(recent)}; upcoming fixtures {len(candidate_rows)}; "
