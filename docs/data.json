@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T07:14:01.907330-06:00",
+  "generated_at": "2026-12-13T22:19:18.210757-06:00",
   "date": "2026-12-13",
   "forecast_window_days": 3,
-  "fixtures_found": 1022,
+  "fixtures_found": 1024,
   "fixtures_analyzed": 5,
   "teams_with_form": 30,
   "api_requests_used": 5,
-  "recent_matches_loaded": 1236,
+  "recent_matches_loaded": 1238,
   "picks": [
     {
       "game_id": "moam6",
