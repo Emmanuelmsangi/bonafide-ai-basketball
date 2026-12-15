@@ -36,6 +36,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 <div class="stat"><strong id="pointsMae">—</strong><span>Average team-points error · lower is better</span></div>
 </div>
 <section><h2>Upcoming strongest basketball picks · All leagues · Next 3 days</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
+<section class="section history-wrap"><h2>League coverage & qualification</h2><p class="muted">Shows which competitions have completed data, upcoming fixtures, and enough recent form to qualify. A league can be covered by the provider but still have too little history to generate a pick.</p><div class="history-list" id="leagueCoverage"><p class="muted">Loading league diagnostics…</p></div></section>
 <section class="section history-wrap"><h2>Previous completed games</h2><p class="muted">Latest completed results received from the data provider.</p><div class="history-list" id="recentResults"><p class="muted">Loading previous results…</p></div></section>
 <section class="section history-wrap"><h2>Prediction history & results</h2><p class="muted">Tracks the app's own recorded predictions and checks them against final scores.</p><div class="history-list" id="predictionHistory"><p class="muted">Loading prediction history…</p></div></section>
 <section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to seven). Projected team and game points are displayed first and are tracked against final scores using average absolute error; lower is better. Winner and quarter percentages are secondary model estimates, not guarantees. Quarter picks require at least three games with period scores for each team. Compare point projections with actual sportsbook lines; the dashboard does not invent bookmaker odds or betting lines. If the data is weak, the system should show no strong pick.</p></section>
@@ -51,6 +52,19 @@ async function load(){
   document.getElementById('settled').textContent=p.summary?.settled||0;
   document.getElementById('pointsMae').textContent=p.summary?.team_points_mae!=null?p.summary.team_points_mae+' pts':'—';
   document.getElementById('generated').textContent=d.generated_at?'Updated '+new Date(d.generated_at).toLocaleString()+' · '+(d.fixtures_found||0)+' fixtures found':'No successful run yet.';
+  const leagueRoot=document.getElementById('leagueCoverage');leagueRoot.innerHTML='';
+  const leagueRows=d.league_coverage||[];
+  if(!leagueRows.length){leagueRoot.textContent='League diagnostics will appear after the next successful analysis run.';}
+  for(const l of leagueRows){
+   const row=document.createElement('div');row.className='history-row';
+   const name=document.createElement('div');const title=document.createElement('strong');title.textContent=l.league;
+   const meta=document.createElement('div');meta.className='result-meta';meta.textContent='Loaded '+l.matches_loaded+' · Completed '+l.completed_matches+' · Upcoming '+l.upcoming_fixtures;
+   name.append(title,meta);
+   const coverage=document.createElement('div');coverage.className='result-meta';coverage.textContent='Teams with form: '+l.teams_with_form+' · Eligible games: '+l.eligible_fixtures;
+   const selected=document.createElement('div');selected.className='result-meta';selected.textContent='Top-five picks: '+l.selected_picks;
+   row.append(name,coverage,selected);leagueRoot.append(row);
+  }
+
   const root=document.getElementById('picks');root.innerHTML='';
   if(!d.picks||!d.picks.length){root.innerHTML='<div class="section">No qualifying upcoming games found. Previous results remain available below.</div>';}
   else for(const x of d.picks){
