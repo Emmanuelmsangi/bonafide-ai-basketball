@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-14T00:09:19.378702-06:00",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-15T02:33:15.941131-06:00",
+  "date": "2026-12-15",
   "forecast_window_days": 3,
-  "fixtures_found": 1283,
+  "fixtures_found": 1596,
   "fixtures_analyzed": 5,
-  "teams_with_form": 30,
+  "teams_with_form": 32,
   "api_requests_used": 5,
-  "recent_matches_loaded": 1612,
+  "recent_matches_loaded": 2112,
   "picks": [
     {
-      "game_id": "moamf",
-      "date": "2026-12-15T01:30:00Z",
-      "local_date": "2026-12-14",
+      "game_id": "moamk",
+      "date": "2026-12-16T04:00:00Z",
+      "local_date": "2026-12-15",
       "league": "Usa: Nba",
-      "home": "Houston Rockets",
-      "away": "New York Knicks",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
       "winner_pick": "Home",
-      "winner": "Houston Rockets",
+      "winner": "Portland Trail Blazers",
       "home_win_probability": 92.0,
       "away_win_probability": 8.0,
       "confidence": 92.0,
-      "projected_home_points": 120.9,
-      "projected_away_points": 104.7,
-      "projected_total_points": 225.5,
+      "projected_home_points": 116.9,
+      "projected_away_points": 103.0,
+      "projected_total_points": 219.9,
       "over_under": {
         "game_total": {
-          "projection": 225.5,
-          "over_if_line_at_or_below": 220.5,
-          "under_if_line_at_or_above": 230.5,
+          "projection": 219.9,
+          "over_if_line_at_or_below": 214.9,
+          "under_if_line_at_or_above": 224.9,
           "no_bet_between": [
-            220.5,
-            230.5
+            214.9,
+            224.9
           ],
           "buffer": 5.0,
           "sample": 13
         },
         "home_team_total": {
-          "projection": 120.9,
-          "over_if_line_at_or_below": 117.9,
-          "under_if_line_at_or_above": 123.9,
+          "projection": 116.9,
+          "over_if_line_at_or_below": 113.6,
+          "under_if_line_at_or_above": 120.2,
           "no_bet_between": [
-            117.9,
-            123.9
+            113.6,
+            120.2
+          ],
+          "buffer": 3.3,
+          "sample": 7
+        },
+        "away_team_total": {
+          "projection": 103.0,
+          "over_if_line_at_or_below": 100.0,
+          "under_if_line_at_or_above": 106.0,
+          "no_bet_between": [
+            100.0,
+            106.0
           ],
           "buffer": 3.0,
           "sample": 6
-        },
-        "away_team_total": {
-          "projection": 104.7,
-          "over_if_line_at_or_below": 101.7,
-          "under_if_line_at_or_above": 107.7,
-          "no_bet_between": [
-            101.7,
-            107.7
-          ],
-          "buffer": 3.0,
-          "sample": 7
         }
       },
       "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
@@ -68,247 +68,41 @@
       "quarter_outlook": {
         "Q1": {
           "pick": "Home",
-          "home_probability": 89.8,
-          "away_probability": 10.2,
-          "confidence": 89.8,
-          "projected_home_points": 30.6,
-          "projected_away_points": 26.3,
-          "home_sample": 6,
-          "away_sample": 7
+          "home_probability": 62.6,
+          "away_probability": 37.4,
+          "confidence": 62.6,
+          "projected_home_points": 27.5,
+          "projected_away_points": 26.5,
+          "home_sample": 7,
+          "away_sample": 6
         },
         "Q2": {
           "pick": "Home",
-          "home_probability": 67.3,
-          "away_probability": 32.7,
-          "confidence": 67.3,
-          "projected_home_points": 28.8,
-          "projected_away_points": 27.4,
-          "home_sample": 6,
-          "away_sample": 7
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 69.2,
-          "away_probability": 30.8,
-          "confidence": 69.2,
+          "home_probability": 75.4,
+          "away_probability": 24.6,
+          "confidence": 75.4,
           "projected_home_points": 28.6,
-          "projected_away_points": 27.0,
-          "home_sample": 6,
-          "away_sample": 7
-        },
-        "Q4": {
-          "pick": "Home",
-          "home_probability": 63.6,
-          "away_probability": 36.4,
-          "confidence": 63.6,
-          "projected_home_points": 28.8,
-          "projected_away_points": 27.7,
-          "home_sample": 6,
-          "away_sample": 7
-        }
-      },
-      "home_last7": 6,
-      "away_last7": 7,
-      "status": "pending"
-    },
-    {
-      "game_id": "moami",
-      "date": "2026-12-15T03:00:00Z",
-      "local_date": "2026-12-14",
-      "league": "Usa: Nba",
-      "home": "Los Angeles Lakers",
-      "away": "New Orleans Pelicans",
-      "winner_pick": "Home",
-      "winner": "Los Angeles Lakers",
-      "home_win_probability": 89.8,
-      "away_win_probability": 10.2,
-      "confidence": 89.8,
-      "projected_home_points": 115.6,
-      "projected_away_points": 104.3,
-      "projected_total_points": 219.9,
-      "over_under": {
-        "game_total": {
-          "projection": 219.9,
-          "over_if_line_at_or_below": 213.3,
-          "under_if_line_at_or_above": 226.5,
-          "no_bet_between": [
-            213.3,
-            226.5
-          ],
-          "buffer": 6.6,
-          "sample": 12
-        },
-        "home_team_total": {
-          "projection": 115.6,
-          "over_if_line_at_or_below": 111.9,
-          "under_if_line_at_or_above": 119.3,
-          "no_bet_between": [
-            111.9,
-            119.3
-          ],
-          "buffer": 3.7,
-          "sample": 6
-        },
-        "away_team_total": {
-          "projection": 104.3,
-          "over_if_line_at_or_below": 100.7,
-          "under_if_line_at_or_above": 107.9,
-          "no_bet_between": [
-            100.7,
-            107.9
-          ],
-          "buffer": 3.6,
-          "sample": 6
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Match winner",
-        "pick": "Home",
-        "confidence": 89.8,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 74.6,
-          "away_probability": 25.4,
-          "confidence": 74.6,
-          "projected_home_points": 28.5,
           "projected_away_points": 26.4,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 64.2,
-          "away_probability": 35.8,
-          "confidence": 64.2,
-          "projected_home_points": 27.2,
-          "projected_away_points": 26.0,
-          "home_sample": 6,
+          "home_sample": 7,
           "away_sample": 6
         },
         "Q3": {
-          "pick": "Away",
-          "home_probability": 18.4,
-          "away_probability": 81.6,
-          "confidence": 81.6,
-          "projected_home_points": 25.1,
-          "projected_away_points": 28.0,
-          "home_sample": 6,
+          "pick": "Home",
+          "home_probability": 54.7,
+          "away_probability": 45.3,
+          "confidence": 54.7,
+          "projected_home_points": 29.1,
+          "projected_away_points": 28.8,
+          "home_sample": 7,
           "away_sample": 6
         },
         "Q4": {
           "pick": "Home",
-          "home_probability": 84.6,
-          "away_probability": 15.4,
-          "confidence": 84.6,
-          "projected_home_points": 31.0,
-          "projected_away_points": 27.6,
-          "home_sample": 6,
-          "away_sample": 6
-        }
-      },
-      "home_last7": 6,
-      "away_last7": 6,
-      "status": "pending"
-    },
-    {
-      "game_id": "moamb",
-      "date": "2026-12-15T00:30:00Z",
-      "local_date": "2026-12-14",
-      "league": "Usa: Nba",
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "winner_pick": "Home",
-      "winner": "Boston Celtics",
-      "home_win_probability": 88.9,
-      "away_win_probability": 11.1,
-      "confidence": 88.9,
-      "projected_home_points": 113.7,
-      "projected_away_points": 102.9,
-      "projected_total_points": 216.6,
-      "over_under": {
-        "game_total": {
-          "projection": 216.6,
-          "over_if_line_at_or_below": 208.2,
-          "under_if_line_at_or_above": 225.0,
-          "no_bet_between": [
-            208.2,
-            225.0
-          ],
-          "buffer": 8.4,
-          "sample": 13
-        },
-        "home_team_total": {
-          "projection": 113.7,
-          "over_if_line_at_or_below": 108.0,
-          "under_if_line_at_or_above": 119.4,
-          "no_bet_between": [
-            108.0,
-            119.4
-          ],
-          "buffer": 5.7,
-          "sample": 7
-        },
-        "away_team_total": {
-          "projection": 102.9,
-          "over_if_line_at_or_below": 99.3,
-          "under_if_line_at_or_above": 106.5,
-          "no_bet_between": [
-            99.3,
-            106.5
-          ],
-          "buffer": 3.6,
-          "sample": 6
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Q2 winner",
-        "pick": "Home",
-        "confidence": 92.0,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 70.3,
-          "away_probability": 29.7,
-          "confidence": 70.3,
+          "home_probability": 79.0,
+          "away_probability": 21.0,
+          "confidence": 79.0,
           "projected_home_points": 27.7,
-          "projected_away_points": 26.0,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q2": {
-          "pick": "Home",
-          "home_probability": 92.0,
-          "away_probability": 8.0,
-          "confidence": 92.0,
-          "projected_home_points": 31.2,
-          "projected_away_points": 24.0,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 10.0,
-          "away_probability": 90.0,
-          "confidence": 90.0,
-          "projected_home_points": 26.4,
-          "projected_away_points": 30.7,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 33.6,
-          "away_probability": 66.4,
-          "confidence": 66.4,
-          "projected_home_points": 24.6,
-          "projected_away_points": 26.0,
+          "projected_away_points": 25.1,
           "home_sample": 7,
           "away_sample": 6
         }
@@ -318,100 +112,100 @@
       "status": "pending"
     },
     {
-      "game_id": "moam9",
-      "date": "2026-12-15T00:00:00Z",
-      "local_date": "2026-12-14",
+      "game_id": "moamj",
+      "date": "2026-12-16T01:00:00Z",
+      "local_date": "2026-12-15",
       "league": "Usa: Nba",
-      "home": "Detroit Pistons",
-      "away": "Brooklyn Nets",
-      "winner_pick": "Home",
-      "winner": "Detroit Pistons",
-      "home_win_probability": 88.1,
-      "away_win_probability": 11.9,
-      "confidence": 88.1,
-      "projected_home_points": 111.8,
-      "projected_away_points": 101.3,
-      "projected_total_points": 213.1,
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "winner_pick": "Away",
+      "winner": "San Antonio Spurs",
+      "home_win_probability": 45.3,
+      "away_win_probability": 54.7,
+      "confidence": 54.7,
+      "projected_home_points": 112.6,
+      "projected_away_points": 113.6,
+      "projected_total_points": 226.3,
       "over_under": {
         "game_total": {
-          "projection": 213.1,
-          "over_if_line_at_or_below": 206.7,
-          "under_if_line_at_or_above": 219.5,
+          "projection": 226.3,
+          "over_if_line_at_or_below": 221.2,
+          "under_if_line_at_or_above": 231.4,
           "no_bet_between": [
-            206.7,
-            219.5
+            221.2,
+            231.4
           ],
-          "buffer": 6.4,
+          "buffer": 5.1,
           "sample": 13
         },
         "home_team_total": {
-          "projection": 111.8,
-          "over_if_line_at_or_below": 108.8,
-          "under_if_line_at_or_above": 114.8,
+          "projection": 112.6,
+          "over_if_line_at_or_below": 109.6,
+          "under_if_line_at_or_above": 115.6,
           "no_bet_between": [
-            108.8,
-            114.8
+            109.6,
+            115.6
           ],
           "buffer": 3.0,
           "sample": 6
         },
         "away_team_total": {
-          "projection": 101.3,
-          "over_if_line_at_or_below": 98.3,
-          "under_if_line_at_or_above": 104.3,
+          "projection": 113.6,
+          "over_if_line_at_or_below": 110.5,
+          "under_if_line_at_or_above": 116.7,
           "no_bet_between": [
-            98.3,
-            104.3
+            110.5,
+            116.7
           ],
-          "buffer": 3.0,
+          "buffer": 3.1,
           "sample": 7
         }
       },
       "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
       "best_market": {
-        "type": "Q3 winner",
-        "pick": "Home",
+        "type": "Q4 winner",
+        "pick": "Away",
         "confidence": 92.0,
         "label": "STRONG MODEL LEAN"
       },
       "quarter_outlook": {
         "Q1": {
-          "pick": "Away",
-          "home_probability": 10.2,
-          "away_probability": 89.8,
-          "confidence": 89.8,
-          "projected_home_points": 25.2,
-          "projected_away_points": 29.4,
-          "home_sample": 6,
-          "away_sample": 7
-        },
-        "Q2": {
           "pick": "Home",
-          "home_probability": 72.3,
-          "away_probability": 27.7,
-          "confidence": 72.3,
-          "projected_home_points": 27.0,
-          "projected_away_points": 25.1,
-          "home_sample": 6,
-          "away_sample": 7
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 92.0,
-          "away_probability": 8.0,
-          "confidence": 92.0,
-          "projected_home_points": 30.7,
+          "home_probability": 88.8,
+          "away_probability": 11.2,
+          "confidence": 88.8,
+          "projected_home_points": 29.4,
           "projected_away_points": 25.3,
           "home_sample": 6,
           "away_sample": 7
         },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 9.3,
+          "away_probability": 90.7,
+          "confidence": 90.7,
+          "projected_home_points": 26.2,
+          "projected_away_points": 30.7,
+          "home_sample": 6,
+          "away_sample": 7
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 18.4,
+          "away_probability": 81.6,
+          "confidence": 81.6,
+          "projected_home_points": 26.5,
+          "projected_away_points": 29.4,
+          "home_sample": 6,
+          "away_sample": 7
+        },
         "Q4": {
-          "pick": "Home",
-          "home_probability": 50.3,
-          "away_probability": 49.7,
-          "confidence": 50.3,
-          "projected_home_points": 25.2,
-          "projected_away_points": 25.1,
+          "pick": "Away",
+          "home_probability": 8.0,
+          "away_probability": 92.0,
+          "confidence": 92.0,
+          "projected_home_points": 26.7,
+          "projected_away_points": 32.4,
           "home_sample": 6,
           "away_sample": 7
         }
@@ -421,50 +215,50 @@
       "status": "pending"
     },
     {
-      "game_id": "moamd",
-      "date": "2026-12-15T01:00:00Z",
-      "local_date": "2026-12-14",
+      "game_id": "moamw",
+      "date": "2026-12-17T01:30:00Z",
+      "local_date": "2026-12-16",
       "league": "Usa: Nba",
-      "home": "Dallas Mavericks",
+      "home": "Houston Rockets",
       "away": "Milwaukee Bucks",
       "winner_pick": "Home",
-      "winner": "Dallas Mavericks",
-      "home_win_probability": 84.6,
-      "away_win_probability": 15.4,
-      "confidence": 84.6,
-      "projected_home_points": 115.7,
-      "projected_away_points": 106.8,
-      "projected_total_points": 222.4,
+      "winner": "Houston Rockets",
+      "home_win_probability": 92.0,
+      "away_win_probability": 8.0,
+      "confidence": 92.0,
+      "projected_home_points": 121.1,
+      "projected_away_points": 105.1,
+      "projected_total_points": 226.2,
       "over_under": {
         "game_total": {
-          "projection": 222.4,
-          "over_if_line_at_or_below": 217.0,
-          "under_if_line_at_or_above": 227.8,
+          "projection": 226.2,
+          "over_if_line_at_or_below": 221.2,
+          "under_if_line_at_or_above": 231.2,
           "no_bet_between": [
-            217.0,
-            227.8
+            221.2,
+            231.2
           ],
-          "buffer": 5.4,
+          "buffer": 5.0,
           "sample": 13
         },
         "home_team_total": {
-          "projection": 115.7,
-          "over_if_line_at_or_below": 112.7,
-          "under_if_line_at_or_above": 118.7,
+          "projection": 121.1,
+          "over_if_line_at_or_below": 118.1,
+          "under_if_line_at_or_above": 124.1,
           "no_bet_between": [
-            112.7,
-            118.7
+            118.1,
+            124.1
           ],
           "buffer": 3.0,
           "sample": 6
         },
         "away_team_total": {
-          "projection": 106.8,
-          "over_if_line_at_or_below": 102.8,
-          "under_if_line_at_or_above": 110.8,
+          "projection": 105.1,
+          "over_if_line_at_or_below": 101.1,
+          "under_if_line_at_or_above": 109.1,
           "no_bet_between": [
-            102.8,
-            110.8
+            101.1,
+            109.1
           ],
           "buffer": 4.0,
           "sample": 7
@@ -472,54 +266,260 @@
       },
       "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
       "best_market": {
-        "type": "Q3 winner",
-        "pick": "Away",
-        "confidence": 87.4,
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 92.0,
         "label": "STRONG MODEL LEAN"
       },
       "quarter_outlook": {
         "Q1": {
-          "pick": "Away",
-          "home_probability": 44.5,
-          "away_probability": 55.5,
-          "confidence": 55.5,
-          "projected_home_points": 27.8,
-          "projected_away_points": 28.2,
+          "pick": "Home",
+          "home_probability": 62.3,
+          "away_probability": 37.7,
+          "confidence": 62.3,
+          "projected_home_points": 29.3,
+          "projected_away_points": 28.4,
           "home_sample": 6,
           "away_sample": 7
         },
         "Q2": {
           "pick": "Home",
-          "home_probability": 72.4,
-          "away_probability": 27.6,
-          "confidence": 72.4,
-          "projected_home_points": 27.7,
-          "projected_away_points": 25.8,
+          "home_probability": 77.8,
+          "away_probability": 22.2,
+          "confidence": 77.8,
+          "projected_home_points": 28.4,
+          "projected_away_points": 25.9,
           "home_sample": 6,
           "away_sample": 7
         },
         "Q3": {
-          "pick": "Away",
-          "home_probability": 12.6,
-          "away_probability": 87.4,
-          "confidence": 87.4,
-          "projected_home_points": 26.0,
-          "projected_away_points": 29.8,
+          "pick": "Home",
+          "home_probability": 60.3,
+          "away_probability": 39.7,
+          "confidence": 60.3,
+          "projected_home_points": 28.6,
+          "projected_away_points": 27.7,
           "home_sample": 6,
           "away_sample": 7
         },
         "Q4": {
           "pick": "Home",
-          "home_probability": 85.2,
-          "away_probability": 14.8,
-          "confidence": 85.2,
-          "projected_home_points": 30.3,
-          "projected_away_points": 26.8,
+          "home_probability": 87.5,
+          "away_probability": 12.5,
+          "confidence": 87.5,
+          "projected_home_points": 30.7,
+          "projected_away_points": 26.9,
           "home_sample": 6,
           "away_sample": 7
         }
       },
       "home_last7": 6,
+      "away_last7": 7,
+      "status": "pending"
+    },
+    {
+      "game_id": "moamp",
+      "date": "2026-12-17T00:00:00Z",
+      "local_date": "2026-12-16",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "home_win_probability": 91.6,
+      "away_win_probability": 8.4,
+      "confidence": 91.6,
+      "projected_home_points": 114.9,
+      "projected_away_points": 102.5,
+      "projected_total_points": 217.4,
+      "over_under": {
+        "game_total": {
+          "projection": 217.4,
+          "over_if_line_at_or_below": 212.4,
+          "under_if_line_at_or_above": 222.4,
+          "no_bet_between": [
+            212.4,
+            222.4
+          ],
+          "buffer": 5.0,
+          "sample": 12
+        },
+        "home_team_total": {
+          "projection": 114.9,
+          "over_if_line_at_or_below": 111.0,
+          "under_if_line_at_or_above": 118.8,
+          "no_bet_between": [
+            111.0,
+            118.8
+          ],
+          "buffer": 3.9,
+          "sample": 6
+        },
+        "away_team_total": {
+          "projection": 102.5,
+          "over_if_line_at_or_below": 99.5,
+          "under_if_line_at_or_above": 105.5,
+          "no_bet_between": [
+            99.5,
+            105.5
+          ],
+          "buffer": 3.0,
+          "sample": 6
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 91.6,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Away",
+          "home_probability": 24.2,
+          "away_probability": 75.8,
+          "confidence": 75.8,
+          "projected_home_points": 24.1,
+          "projected_away_points": 26.4,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 78.1,
+          "away_probability": 21.9,
+          "confidence": 78.1,
+          "projected_home_points": 29.1,
+          "projected_away_points": 26.7,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 59.3,
+          "away_probability": 40.7,
+          "confidence": 59.3,
+          "projected_home_points": 28.1,
+          "projected_away_points": 27.4,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 87.8,
+          "away_probability": 12.2,
+          "confidence": 87.8,
+          "projected_home_points": 29.7,
+          "projected_away_points": 25.8,
+          "home_sample": 6,
+          "away_sample": 6
+        }
+      },
+      "home_last7": 6,
+      "away_last7": 6,
+      "status": "pending"
+    },
+    {
+      "game_id": "moamv",
+      "date": "2026-12-17T01:00:00Z",
+      "local_date": "2026-12-16",
+      "league": "Usa: Nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "winner_pick": "Home",
+      "winner": "Oklahoma City Thunder",
+      "home_win_probability": 91.2,
+      "away_win_probability": 8.8,
+      "confidence": 91.2,
+      "projected_home_points": 117.4,
+      "projected_away_points": 105.3,
+      "projected_total_points": 222.7,
+      "over_under": {
+        "game_total": {
+          "projection": 222.7,
+          "over_if_line_at_or_below": 217.7,
+          "under_if_line_at_or_above": 227.7,
+          "no_bet_between": [
+            217.7,
+            227.7
+          ],
+          "buffer": 5.0,
+          "sample": 14
+        },
+        "home_team_total": {
+          "projection": 117.4,
+          "over_if_line_at_or_below": 114.4,
+          "under_if_line_at_or_above": 120.4,
+          "no_bet_between": [
+            114.4,
+            120.4
+          ],
+          "buffer": 3.0,
+          "sample": 7
+        },
+        "away_team_total": {
+          "projection": 105.3,
+          "over_if_line_at_or_below": 102.3,
+          "under_if_line_at_or_above": 108.3,
+          "no_bet_between": [
+            102.3,
+            108.3
+          ],
+          "buffer": 3.0,
+          "sample": 7
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Q2 winner",
+        "pick": "Home",
+        "confidence": 91.4,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 61.5,
+          "away_probability": 38.5,
+          "confidence": 61.5,
+          "projected_home_points": 27.6,
+          "projected_away_points": 26.7,
+          "home_sample": 7,
+          "away_sample": 7
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 91.4,
+          "away_probability": 8.6,
+          "confidence": 91.4,
+          "projected_home_points": 29.7,
+          "projected_away_points": 25.0,
+          "home_sample": 7,
+          "away_sample": 7
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 31.8,
+          "away_probability": 68.2,
+          "confidence": 68.2,
+          "projected_home_points": 28.3,
+          "projected_away_points": 29.7,
+          "home_sample": 7,
+          "away_sample": 7
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 54.1,
+          "away_probability": 45.9,
+          "confidence": 54.1,
+          "projected_home_points": 28.0,
+          "projected_away_points": 27.7,
+          "home_sample": 7,
+          "away_sample": 7
+        }
+      },
+      "home_last7": 7,
       "away_last7": 7,
       "status": "pending"
     }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T00:09:19.378702-06:00",
+  "updated_at": "2026-12-15T02:33:15.941131-06:00",
   "summary": {
-    "total": 21,
+    "total": 26,
     "settled": 0,
-    "pending": 21,
+    "pending": 26,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -263,6 +263,76 @@
       "predicted_home_points": 115.7,
       "predicted_away_points": 106.8,
       "predicted_total_points": 222.4
+    },
+    {
+      "game_id": "moamk",
+      "date": "2026-12-16T04:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "winner_pick": "Home",
+      "winner": "Portland Trail Blazers",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 116.9,
+      "predicted_away_points": 103.0,
+      "predicted_total_points": 219.9
+    },
+    {
+      "game_id": "moamj",
+      "date": "2026-12-16T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "winner_pick": "Away",
+      "winner": "San Antonio Spurs",
+      "confidence": 54.7,
+      "status": "pending",
+      "predicted_home_points": 112.6,
+      "predicted_away_points": 113.6,
+      "predicted_total_points": 226.3
+    },
+    {
+      "game_id": "moamw",
+      "date": "2026-12-17T01:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "winner_pick": "Home",
+      "winner": "Houston Rockets",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 121.1,
+      "predicted_away_points": 105.1,
+      "predicted_total_points": 226.2
+    },
+    {
+      "game_id": "moamp",
+      "date": "2026-12-17T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "confidence": 91.6,
+      "status": "pending",
+      "predicted_home_points": 114.9,
+      "predicted_away_points": 102.5,
+      "predicted_total_points": 217.4
+    },
+    {
+      "game_id": "moamv",
+      "date": "2026-12-17T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "winner_pick": "Home",
+      "winner": "Oklahoma City Thunder",
+      "confidence": 91.2,
+      "status": "pending",
+      "predicted_home_points": 117.4,
+      "predicted_away_points": 105.3,
+      "predicted_total_points": 222.7
     }
   ]
 }
