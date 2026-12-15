@@ -22,6 +22,7 @@ main{max-width:1100px;margin:24px auto;padding:0 16px}h1{margin:0;font-size:clam
 .market strong{display:block;color:#ffd28a;margin-bottom:5px}
 .market input{width:100%;padding:9px;margin:7px 0;background:#10182a;color:#fff;border:1px solid #53627d;border-radius:7px;font-size:15px}
 .market-result{font-weight:bold;margin-top:5px}.market small{color:var(--muted);display:block;line-height:1.4}
+.history-wrap{margin-top:22px}.history-list{display:grid;gap:9px}.history-row{display:grid;grid-template-columns:1.2fr 1fr auto;gap:10px;align-items:center;background:#10182a;border:1px solid var(--line);border-radius:9px;padding:11px}.history-row strong{display:block}.score{font-size:18px;font-weight:bold;white-space:nowrap}.result-meta{font-size:12px;color:var(--muted)}.status-won{color:#79d69a}.status-lost{color:#ff9292}.status-pending{color:#ffd28a}@media(max-width:600px){.history-row{grid-template-columns:1fr auto}.history-row .result-meta{grid-column:1/-1}}
 footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 </style></head>
 <body>
@@ -35,6 +36,8 @@ footer{color:var(--muted);font-size:13px;padding:28px 0}a{color:#ffd28a}
 <div class="stat"><strong id="pointsMae">—</strong><span>Average team-points error · lower is better</span></div>
 </div>
 <section><h2>Upcoming strongest basketball picks · All leagues · Next 3 days</h2><p class="muted" id="generated">Loading analysis…</p><div class="picks" id="picks"></div></section>
+<section class="section history-wrap"><h2>Previous completed games</h2><p class="muted">Latest completed results received from the data provider.</p><div class="history-list" id="recentResults"><p class="muted">Loading previous results…</p></div></section>
+<section class="section history-wrap"><h2>Prediction history & results</h2><p class="muted">Tracks the app's own recorded predictions and checks them against final scores.</p><div class="history-list" id="predictionHistory"><p class="muted">Loading prediction history…</p></div></section>
 <section class="section" style="margin-top:20px"><h2>How to read the predictions</h2><p class="muted">Each pick uses each team's latest available completed games in that league (up to seven). Projected team and game points are displayed first and are tracked against final scores using average absolute error; lower is better. Winner and quarter percentages are secondary model estimates, not guarantees. Quarter picks require at least three games with period scores for each team. Compare point projections with actual sportsbook lines; the dashboard does not invent bookmaker odds or betting lines. If the data is weak, the system should show no strong pick.</p></section>
 <footer> BONAFIDE AI · Basketball edition · Data supplied by SportStatsAPI. <a href="https://sportstatsapi.com" target="_blank" rel="noopener">Data source</a>. For informational purposes only.</footer>
 </main>
@@ -49,8 +52,8 @@ async function load(){
   document.getElementById('pointsMae').textContent=p.summary?.team_points_mae!=null?p.summary.team_points_mae+' pts':'—';
   document.getElementById('generated').textContent=d.generated_at?'Updated '+new Date(d.generated_at).toLocaleString()+' · '+(d.fixtures_found||0)+' fixtures found':'No successful run yet.';
   const root=document.getElementById('picks');root.innerHTML='';
-  if(!d.picks||!d.picks.length){root.innerHTML='<div class="section">No qualifying games found. Check back after the next successful run.</div>';return;}
-  for(const x of d.picks){
+  if(!d.picks||!d.picks.length){root.innerHTML='<div class="section">No qualifying upcoming games found. Previous results remain available below.</div>';}
+  else for(const x of d.picks){
    const el=document.createElement('article');el.className='pick';
    const title=document.createElement('h3');title.textContent=x.league||'Basketball';
    const tag=document.createElement('span');tag.className='tag';tag.textContent='Projected points: '+x.projected_home_points+' – '+x.projected_away_points+' ('+x.projected_total_points+' total)';
@@ -106,6 +109,32 @@ async function load(){
     const qNote=document.createElement('p');qNote.className='muted';qNote.textContent='Quarter picks unavailable: not enough recent quarter-score data yet.';intel.append(qNote);
    }
    el.append(title,tag,teams,gameDate,probs,proj,total,intel);root.append(el);
+  }
+  const resultsRoot=document.getElementById('recentResults');resultsRoot.innerHTML='';
+  const results=d.recent_results||[];
+  if(!results.length){resultsRoot.textContent='No completed games are available in the saved history yet.';}
+  for(const r of results){
+   const row=document.createElement('div');row.className='history-row';
+   const teams=document.createElement('div');const matchup=document.createElement('strong');matchup.textContent=r.home+' vs '+r.away;
+   const meta=document.createElement('div');meta.className='result-meta';meta.textContent=(r.league||'Basketball')+' · '+new Date(r.date).toLocaleDateString();
+   teams.append(matchup,meta);
+   const score=document.createElement('div');score.className='score';score.textContent=r.home_points+' – '+r.away_points;
+   const total=document.createElement('div');total.className='result-meta';total.textContent='Total: '+r.total_points;
+   row.append(teams,score,total);resultsRoot.append(row);
+  }
+  const historyRoot=document.getElementById('predictionHistory');historyRoot.innerHTML='';
+  const records=d.prediction_history||[];
+  if(!records.length){historyRoot.textContent='No recorded predictions yet.';}
+  for(const r of records){
+   const row=document.createElement('div');row.className='history-row';
+   const teams=document.createElement('div');const matchup=document.createElement('strong');matchup.textContent=r.home+' vs '+r.away;
+   const meta=document.createElement('div');meta.className='result-meta';meta.textContent=(r.league||'Basketball')+' · '+new Date(r.date).toLocaleDateString();
+   teams.append(matchup,meta);
+   const score=document.createElement('div');score.className='score';
+   score.textContent=r.actual_home_points!=null?(r.actual_home_points+' – '+r.actual_away_points):(r.predicted_home_points!=null?'Pred: '+r.predicted_home_points+' – '+r.predicted_away_points:'Awaiting final score');
+   const status=document.createElement('div');status.className='result-meta '+(r.status==='won'?'status-won':r.status==='lost'?'status-lost':'status-pending');
+   status.textContent=r.status==='won'?'WON':r.status==='lost'?'LOST':'PENDING';
+   row.append(teams,score,status);historyRoot.append(row);
   }
  }catch(e){document.getElementById('generated').textContent='Could not load dashboard data. Run the GitHub Actions workflow.';}
 }
