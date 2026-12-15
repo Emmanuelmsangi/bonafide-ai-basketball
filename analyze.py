@@ -248,6 +248,49 @@ def main():
     for values in forms.values():
         values.sort(key=lambda x: x["date"], reverse=True)
 
+    # Build transparent per-league coverage diagnostics. This shows which
+    # competitions have enough same-league history to qualify for predictions.
+    league_stats = {}
+    league_names_by_key = {}
+    for m in recent:
+        lname = str(m.get("league_name") or "Unknown competition")
+        lid = league_key(m)
+        if lid:
+            league_names_by_key[lid] = lname
+        stat = league_stats.setdefault(lname, {
+            "league": lname, "matches_loaded": 0, "completed_matches": 0,
+            "upcoming_fixtures": 0, "teams_with_form": 0,
+            "eligible_fixtures": 0, "selected_picks": 0
+        })
+        stat["matches_loaded"] += 1
+        if is_final(m) and score(m, "home") is not None and score(m, "away") is not None:
+            stat["completed_matches"] += 1
+    for m in candidate_rows:
+        lname = str(m.get("league_name") or "Unknown competition")
+        if not is_final(m) and str(m.get("status_code", "")).lower() in {"scheduled", "not_started", "ns", "upcoming"}:
+            league_stats.setdefault(lname, {
+                "league": lname, "matches_loaded": 0, "completed_matches": 0,
+                "upcoming_fixtures": 0, "teams_with_form": 0,
+                "eligible_fixtures": 0, "selected_picks": 0
+            })["upcoming_fixtures"] += 1
+    for (lid, tid), values in forms.items():
+        lname = league_names_by_key.get(lid, "Unknown competition")
+        league_stats.setdefault(lname, {
+            "league": lname, "matches_loaded": 0, "completed_matches": 0,
+            "upcoming_fixtures": 0, "teams_with_form": 0,
+            "eligible_fixtures": 0, "selected_picks": 0
+        })["teams_with_form"] += 1
+    for m in candidate_rows:
+        if is_final(m) or str(m.get("status_code", "")).lower() not in {"scheduled", "not_started", "ns", "upcoming"}:
+            continue
+        lid = league_key(m)
+        if len(forms.get((lid, team_key(m, "home")), [])) >= 3 and len(forms.get((lid, team_key(m, "away")), [])) >= 3:
+            lname = str(m.get("league_name") or "Unknown competition")
+            league_stats.setdefault(lname, {
+                "league": lname, "matches_loaded": 0, "completed_matches": 0,
+                "upcoming_fixtures": 0, "teams_with_form": 0,
+                "eligible_fixtures": 0, "selected_picks": 0
+            })["eligible_fixtures"] += 1
     print(f"Form-building diagnostics: final matches={sum(1 for m in recent if is_final(m))}; teams with form={len(forms)}; upcoming fixtures={len(candidate_rows)}")
     picks = []
     for m in candidate_rows:
@@ -341,6 +384,19 @@ def main():
     # Keep the dashboard focused on the five strongest eligible games.
     picks.sort(key=lambda x: (x.get("local_date") != today_s, -x["confidence"]))
     picks = picks[:5]
+    for p in picks:
+        stat = league_stats.setdefault(p.get("league") or "Unknown competition", {
+            "league": p.get("league") or "Unknown competition", "matches_loaded": 0,
+            "completed_matches": 0, "upcoming_fixtures": 0,
+            "teams_with_form": 0, "eligible_fixtures": 0, "selected_picks": 0
+        })
+        stat["selected_picks"] += 1
+    league_coverage = sorted(
+        league_stats.values(),
+        key=lambda x: (x["eligible_fixtures"], x["upcoming_fixtures"], x["completed_matches"]),
+        reverse=True
+    )
+
 
     performance = read_json(PERF_PATH, {"summary": {}, "predictions": []})
     final_by_id = {str(match_id(m)): m for m in recent if is_final(m)}
@@ -416,6 +472,19 @@ def main():
         "total_points_mae": round(sum(total_errors)/len(total_errors), 1) if total_errors else None,
         "points_games_measured": len(total_errors)
     }
+    # League-by-league prediction results, kept separate from the global score.
+    league_performance = {}
+    for row in performance.get("predictions", []):
+        lname = str(row.get("league") or "Unknown competition")
+        stat = league_performance.setdefault(lname, {"league": lname, "total": 0, "settled": 0, "pending": 0, "won": 0, "lost": 0})
+        stat["total"] += 1
+        if row.get("status") == "pending":
+            stat["pending"] += 1
+        elif row.get("status") in ("won", "lost"):
+            stat["settled"] += 1
+            stat[row["status"]] += 1
+    for stat in league_performance.values():
+        stat["hit_rate"] = round(stat["won"] / stat["settled"] * 100, 1) if stat["settled"] else None
     write_json(PERF_PATH, performance)
     recent_results = []
     completed_matches = [m for m in recent if is_final(m)
@@ -440,10 +509,12 @@ def main():
         "fixtures_found": len(candidate_rows), "fixtures_analyzed": len(picks), "teams_with_form": len(forms),
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
+        "league_coverage": league_coverage,
+        "league_performance": sorted(league_performance.values(), key=lambda x: (x["settled"], x["total"]), reverse=True),
         "recent_results": recent_results,
         "prediction_history": prediction_history,
         "notes": [
-            "All basketball leagues and competitions returned by SportStatsAPI.",
+            "All basketball leagues and competitions returned by SportStatsAPI; league_coverage reports which leagues have enough recent same-league form to qualify.",
             "Up to seven recent completed games per team within the same league; at least three required.",
             "Fetches up to 500 matches per run across all competitions using offset pagination; daily history accumulates, subject to provider coverage and free-plan limits.",
             "Point forecast accuracy is tracked with mean absolute error (MAE); lower is better.",
