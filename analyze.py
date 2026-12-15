@@ -137,6 +137,24 @@ def local_match_day(match):
     except ValueError:
         return raw[:10]
 
+def normalized_team_name(value):
+    return "".join(ch.lower() for ch in str(value or "") if ch.isalnum())
+
+def performance_match_day(value):
+    if not value:
+        return ""
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=ZoneInfo("UTC"))
+        return parsed.astimezone(TZ).date().isoformat()
+    except ValueError:
+        return str(value)[:10]
+
+def performance_team_name(match, side):
+    value = team(match, side)
+    return value.get("display_name") or value.get("name") or ""
+
 def fetch_range(start, end):
     # Fetch up to five pages (500 matches) across all competitions.
     # This uses the provider's full five-requests-per-minute allowance.
@@ -326,19 +344,41 @@ def main():
 
     performance = read_json(PERF_PATH, {"summary": {}, "predictions": []})
     final_by_id = {str(match_id(m)): m for m in recent if is_final(m)}
+    # Some provider records use a different identifier between schedule and final
+    # result feeds. Match safely by local date and both team names as a fallback.
+    final_by_teams = {}
+    for finished in recent:
+        if not is_final(finished):
+            continue
+        key = (local_match_day(finished),
+               normalized_team_name(performance_team_name(finished, "home")),
+               normalized_team_name(performance_team_name(finished, "away")))
+        final_by_teams.setdefault(key, finished)
     for row in performance.get("predictions", []):
         if row.get("status") != "pending":
             continue
         m = final_by_id.get(str(row.get("game_id")))
+        reversed_teams = False
+        if not m:
+            day = performance_match_day(row.get("date"))
+            home_name = normalized_team_name(row.get("home"))
+            away_name = normalized_team_name(row.get("away"))
+            m = final_by_teams.get((day, home_name, away_name))
+            if not m:
+                m = final_by_teams.get((day, away_name, home_name))
+                reversed_teams = m is not None
         if not m:
             continue
         hp, ap = score(m, "home"), score(m, "away")
         if hp is None or ap is None or hp == ap:
             continue
+        if reversed_teams:
+            hp, ap = ap, hp
         actual = "Home" if hp > ap else "Away"
         row["status"] = "won" if row.get("winner_pick") == actual else "lost"
         row["actual_home_points"], row["actual_away_points"] = hp, ap
         row["actual_total_points"] = hp + ap
+        row["result_date"] = match_date(m)
     known = {str(x.get("game_id")) for x in performance.get("predictions", [])}
     for p in picks:
         if str(p["game_id"]) not in known:
@@ -377,11 +417,31 @@ def main():
         "points_games_measured": len(total_errors)
     }
     write_json(PERF_PATH, performance)
+    recent_results = []
+    completed_matches = [m for m in recent if is_final(m)
+                         and score(m, "home") is not None and score(m, "away") is not None]
+    completed_matches.sort(key=lambda m: match_date(m), reverse=True)
+    for finished in completed_matches[:40]:
+        recent_results.append({
+            "game_id": match_id(finished),
+            "date": match_date(finished),
+            "local_date": local_match_day(finished),
+            "league": finished.get("league_name") or "Basketball",
+            "home": performance_team_name(finished, "home"),
+            "away": performance_team_name(finished, "away"),
+            "home_points": score(finished, "home"),
+            "away_points": score(finished, "away"),
+            "total_points": score(finished, "home") + score(finished, "away")
+        })
+    prediction_history = sorted(performance.get("predictions", []),
+                                key=lambda x: str(x.get("date") or ""), reverse=True)[:40]
     write_json(DATA_PATH, {
         "generated_at": now.isoformat(), "date": today_s, "forecast_window_days": 3,
         "fixtures_found": len(candidate_rows), "fixtures_analyzed": len(picks), "teams_with_form": len(forms),
         "api_requests_used": requests_used, "recent_matches_loaded": len(recent),
         "picks": picks,
+        "recent_results": recent_results,
+        "prediction_history": prediction_history,
         "notes": [
             "All basketball leagues and competitions returned by SportStatsAPI.",
             "Up to seven recent completed games per team within the same league; at least three required.",
