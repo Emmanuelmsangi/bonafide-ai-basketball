@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T04:02:43.628476-06:00",
+  "generated_at": "2026-12-16T15:37:04.379558-06:00",
   "date": "2026-12-16",
   "forecast_window_days": 3,
-  "fixtures_found": 1784,
+  "fixtures_found": 1787,
   "fixtures_analyzed": 5,
   "teams_with_form": 34,
   "api_requests_used": 5,
-  "recent_matches_loaded": 2612,
+  "recent_matches_loaded": 2615,
   "picks": [
     {
       "game_id": "moamw",
@@ -545,9 +545,9 @@
     },
     {
       "league": "Usa: Ncaa",
-      "matches_loaded": 271,
+      "matches_loaded": 272,
       "completed_matches": 0,
-      "upcoming_fixtures": 140,
+      "upcoming_fixtures": 141,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -1300,6 +1300,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Portugal: Proliga",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 2 Toscana - Girone B",
       "matches_loaded": 5,
       "completed_matches": 0,
@@ -1437,15 +1446,6 @@
     {
       "league": "Italy: Serie C Piemonte - Girone A",
       "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Portugal: Proliga",
-      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -2669,6 +2669,15 @@
     },
     {
       "league": "Portugal: Lfb Women",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Argentina: Liga Femenina Women - Apertura - Play Offs",
       "matches_loaded": 2,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
