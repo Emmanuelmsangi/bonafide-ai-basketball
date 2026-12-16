@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15T04:43:05.728208-06:00",
+  "updated_at": "2026-12-16T00:26:15.799862-06:00",
   "summary": {
-    "total": 26,
+    "total": 28,
     "settled": 0,
-    "pending": 26,
+    "pending": 28,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -333,6 +333,34 @@
       "predicted_home_points": 117.4,
       "predicted_away_points": 105.3,
       "predicted_total_points": 222.7
+    },
+    {
+      "game_id": "moamn",
+      "date": "2026-12-17T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns",
+      "winner_pick": "Home",
+      "winner": "Detroit Pistons",
+      "confidence": 91.0,
+      "status": "pending",
+      "predicted_home_points": 111.0,
+      "predicted_away_points": 98.9,
+      "predicted_total_points": 209.9
+    },
+    {
+      "game_id": "moaml",
+      "date": "2026-12-17T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "winner_pick": "Home",
+      "winner": "Boston Celtics",
+      "confidence": 88.9,
+      "status": "pending",
+      "predicted_home_points": 113.7,
+      "predicted_away_points": 102.9,
+      "predicted_total_points": 216.6
     }
   ]
 }
