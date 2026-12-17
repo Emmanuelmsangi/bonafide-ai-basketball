@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:37:04.379558-06:00",
+  "generated_at": "2026-12-16T21:04:51.151980-06:00",
   "date": "2026-12-16",
   "forecast_window_days": 3,
   "fixtures_found": 1787,
@@ -4027,15 +4027,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Landesliga Herren 2 - Niedersachsen",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Kreisliga Herren C - Hessen, Gießen",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -5243,6 +5234,15 @@
     },
     {
       "league": "Germany: Regionsklasse Braunschweig Herren - Niedersachsen, Region Braunschweig",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Landesliga Herren 2 - Niedersachsen",
       "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
