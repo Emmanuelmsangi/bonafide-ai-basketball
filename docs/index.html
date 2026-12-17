@@ -14,6 +14,7 @@ main{max-width:1100px;margin:24px auto;padding:0 16px}h1{margin:0;font-size:clam
 .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
 .pick h3{margin:0 0 8px}.tag{display:inline-block;background:#263652;border-radius:30px;padding:4px 10px;font-size:12px;color:#ffd28a}
 .teams{font-size:18px;font-weight:bold;margin:12px 0}.projection{display:flex;justify-content:space-between;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.winner-panel{margin-top:14px;padding:14px;background:linear-gradient(135deg,#1b3550,#17233a);border:1px solid #42617f;border-radius:11px}.winner-heading{font-size:12px;letter-spacing:.08em;color:#a9c8e8;font-weight:bold}.winner-name{font-size:21px;font-weight:bold;margin:4px 0 2px}.winner-chance{font-size:27px;font-weight:bold;color:#ffd28a}.winbar{display:flex;height:11px;overflow:hidden;border-radius:20px;background:#33415b;margin:10px 0 7px}.winbar-home{background:#4ea4e8}.winbar-away{background:#e3a54c}.win-legend{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#d8e2f1}.win-legend strong{color:#fff}
 .intel{margin-top:14px;padding:12px;background:#10182a;border:1px solid var(--line);border-radius:10px}
 .intel h4{margin:0 0 8px;color:#ffd28a}.intel p{margin:6px 0}.quarter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}
 .quarter{background:#202c45;border-radius:8px;padding:8px;text-align:center;font-size:12px}.quarter strong{display:block;font-size:15px}
@@ -73,7 +74,20 @@ async function load(){
    const tag=document.createElement('span');tag.className='tag';tag.textContent='Projected points: '+x.projected_home_points+' – '+x.projected_away_points+' ('+x.projected_total_points+' total)';
    const teams=document.createElement('div');teams.className='teams';teams.textContent=x.home+' vs '+x.away;
    const gameDate=document.createElement('p');gameDate.className='muted';gameDate.textContent='Game time: '+new Date(x.date).toLocaleString();
-   const probs=document.createElement('div');probs.className='muted';probs.textContent='Secondary winner lean: '+x.winner+' · Home win '+x.home_win_probability+'% · Away win '+x.away_win_probability+'%';
+   const winnerPanel=document.createElement('div');winnerPanel.className='winner-panel';
+   const winnerHeading=document.createElement('div');winnerHeading.className='winner-heading';winnerHeading.textContent='MATCH WINNER PREDICTION';
+   const winnerName=document.createElement('div');winnerName.className='winner-name';winnerName.textContent='Model pick: '+(x.winner||((x.winner_pick==='Home')?x.home:x.away));
+   const winnerChance=document.createElement('div');winnerChance.className='winner-chance';winnerChance.textContent=(x.winner_pick==='Home'?x.home_win_probability:x.away_win_probability)+'% estimated win chance';
+   const winbar=document.createElement('div');winbar.className='winbar';
+   const homeBar=document.createElement('div');homeBar.className='winbar-home';homeBar.style.width=Math.max(0,Math.min(100,Number(x.home_win_probability)||0))+'%';
+   const awayBar=document.createElement('div');awayBar.className='winbar-away';awayBar.style.width=Math.max(0,Math.min(100,Number(x.away_win_probability)||0))+'%';
+   winbar.append(homeBar,awayBar);
+   const winLegend=document.createElement('div');winLegend.className='win-legend';
+   const homeChance=document.createElement('strong');homeChance.textContent=x.home+' · '+x.home_win_probability+'%';
+   const awayChance=document.createElement('strong');awayChance.textContent=x.away+' · '+x.away_win_probability+'%';
+   winLegend.append(homeChance,awayChance);
+   const caveat=document.createElement('small');caveat.className='muted';caveat.textContent='Model-estimated probability based on recent team scoring form; not a guarantee or bookmaker odds.';
+   winnerPanel.append(winnerHeading,winnerName,winnerChance,winbar,winLegend,caveat);
    const proj=document.createElement('div');proj.className='projection';
    const a=document.createElement('span');a.textContent='Projected score';
    const b=document.createElement('strong');b.textContent=x.projected_home_points+' – '+x.projected_away_points;
@@ -122,7 +136,7 @@ async function load(){
    }else{
     const qNote=document.createElement('p');qNote.className='muted';qNote.textContent='Quarter picks unavailable: not enough recent quarter-score data yet.';intel.append(qNote);
    }
-   el.append(title,tag,teams,gameDate,probs,proj,total,intel);root.append(el);
+   el.append(title,tag,teams,gameDate,winnerPanel,proj,total,intel);root.append(el);
   }
   const resultsRoot=document.getElementById('recentResults');resultsRoot.innerHTML='';
   const results=d.recent_results||[];
