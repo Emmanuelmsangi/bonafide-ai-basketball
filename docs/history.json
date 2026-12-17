@@ -27,7 +27,7 @@
       "display_name": "Valdivia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T06:08:11Z",
       "state_changed_at": "2026-12-14T06:08:11Z",
       "stale": false
@@ -62,7 +62,7 @@
       "display_name": "Tulsa Golden Hurricane W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:11Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -97,7 +97,7 @@
       "display_name": "Platense"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T13:45:41Z",
       "stale": false
@@ -132,7 +132,7 @@
       "display_name": "California Golden Bears W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T05:12:19Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -167,7 +167,7 @@
       "display_name": "Austin Peay W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -202,7 +202,7 @@
       "display_name": "Sacramento Kings"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
@@ -237,7 +237,7 @@
       "display_name": "Utah Jazz"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
@@ -250,10 +250,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "23:00",
     "start_at": "2026-12-20T23:00:00Z",
@@ -272,8 +272,8 @@
       "display_name": "North Dakota"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -285,10 +285,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "23:00",
     "start_at": "2026-12-20T23:00:00Z",
@@ -307,9 +307,44 @@
       "display_name": "Colorado State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi84",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "23:00",
+    "start_at": "2026-12-20T23:00:00Z",
+    "original_start_at": "2026-12-20T23:00:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "t1gzj",
+      "name": "Texas Legends",
+      "display_name": "Texas Legends"
+    },
+    "away_team": {
+      "code": "t1gly",
+      "name": "Delaware Blue Coats",
+      "display_name": "Delaware Blue Coats"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
       "stale": false
     },
     "has_box_score": false
@@ -341,7 +376,7 @@
       "display_name": "TSC Spandau 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-01T23:24:19Z",
       "state_changed_at": null,
       "stale": false
@@ -375,7 +410,7 @@
       "display_name": "Voľno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T23:53:00Z",
       "state_changed_at": null,
       "stale": false
@@ -409,7 +444,7 @@
       "display_name": "TuS Lichterfelde 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:14:54Z",
       "state_changed_at": null,
       "stale": false
@@ -444,7 +479,7 @@
       "display_name": "Clemson W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -479,7 +514,7 @@
       "display_name": "Portland State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -514,7 +549,7 @@
       "display_name": "Lafayette W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -549,7 +584,7 @@
       "display_name": "Texas A&M-CC W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -584,7 +619,7 @@
       "display_name": "Texas Longhorns W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:10Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -597,10 +632,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "22:00",
     "start_at": "2026-12-20T22:00:00Z",
@@ -610,8 +645,8 @@
     "schedule_tracked_since": "2026-12-15T15:37:21Z",
     "home_team": {
       "code": "t1c6u",
-      "name": "Cal State Fullerton",
-      "display_name": "Cal State Fullerton"
+      "name": "CS Fullerton",
+      "display_name": "CS Fullerton"
     },
     "away_team": {
       "code": "t1cb2",
@@ -619,9 +654,44 @@
       "display_name": "Utah Tech"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi83",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "22:00",
+    "start_at": "2026-12-20T22:00:00Z",
+    "original_start_at": "2026-12-20T22:00:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "tm6l",
+      "name": "Long Island Nets",
+      "display_name": "Long Island Nets"
+    },
+    "away_team": {
+      "code": "to2p",
+      "name": "Rio Grande Valley Vipers",
+      "display_name": "Rio Grande Valley Vipers"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
       "stale": false
     },
     "has_box_score": false
@@ -632,10 +702,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:30",
     "start_at": "2026-12-20T21:30:00Z",
@@ -654,8 +724,8 @@
       "display_name": "Portland State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -689,7 +759,7 @@
       "display_name": "Vanguard Lions W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -724,7 +794,7 @@
       "display_name": "UTSA Roadrunners W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -759,7 +829,7 @@
       "display_name": "Simpson University W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -794,7 +864,7 @@
       "display_name": "Hawaii W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -829,7 +899,7 @@
       "display_name": "Howard W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -864,7 +934,7 @@
       "display_name": "UC Riverside W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -899,7 +969,7 @@
       "display_name": "Phoenix Suns"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
@@ -912,10 +982,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:00",
     "start_at": "2026-12-20T21:00:00Z",
@@ -934,8 +1004,8 @@
       "display_name": "Fairleigh Dickinson"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -947,10 +1017,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:00",
     "start_at": "2026-12-20T21:00:00Z",
@@ -969,8 +1039,8 @@
       "display_name": "Northern Kentucky"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -982,10 +1052,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:00",
     "start_at": "2026-12-20T21:00:00Z",
@@ -1004,8 +1074,8 @@
       "display_name": "Bethune-Cookman"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -1017,10 +1087,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:00",
     "start_at": "2026-12-20T21:00:00Z",
@@ -1039,8 +1109,8 @@
       "display_name": "Regis University"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -1052,10 +1122,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "21:00",
     "start_at": "2026-12-20T21:00:00Z",
@@ -1074,8 +1144,8 @@
       "display_name": "Marist"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -1108,7 +1178,7 @@
       "display_name": "Надежда-2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T10:07:06Z",
       "state_changed_at": null,
       "stale": false
@@ -1143,7 +1213,7 @@
       "display_name": "Kentucky W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1178,7 +1248,7 @@
       "display_name": "San Diego State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:09Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1213,7 +1283,7 @@
       "display_name": "Houston Rockets"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
@@ -1247,7 +1317,7 @@
       "display_name": "O.SA.L. Novate"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:15Z",
       "state_changed_at": null,
       "stale": false
@@ -1281,7 +1351,7 @@
       "display_name": "Basket Brugherio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:39Z",
       "state_changed_at": null,
       "stale": false
@@ -1315,9 +1385,44 @@
       "display_name": "Tigers Milano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:39Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi82",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "20:30",
+    "start_at": "2026-12-20T20:30:00Z",
+    "original_start_at": "2026-12-20T20:30:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "t1gzh",
+      "name": "Santa Cruz Warriors",
+      "display_name": "Santa Cruz Warriors"
+    },
+    "away_team": {
+      "code": "t1gzi",
+      "name": "Laketown Squadron",
+      "display_name": "Laketown Squadron"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
       "stale": false
     },
     "has_box_score": false
@@ -1349,7 +1454,7 @@
       "display_name": "Odori Basket Reggello"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-06T07:09:21Z",
       "state_changed_at": null,
       "stale": false
@@ -1383,7 +1488,7 @@
       "display_name": "A.S. Unisport"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-06T21:39:12Z",
       "state_changed_at": null,
       "stale": false
@@ -1417,7 +1522,7 @@
       "display_name": "Pall. Trino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:30Z",
       "state_changed_at": null,
       "stale": false
@@ -1451,7 +1556,7 @@
       "display_name": "POL. Virtus Lissone"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:33Z",
       "state_changed_at": null,
       "stale": false
@@ -1485,7 +1590,7 @@
       "display_name": "San Gabriele Milano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-03T19:39:54Z",
       "state_changed_at": null,
       "stale": false
@@ -1519,7 +1624,7 @@
       "display_name": "Pallacanestro Femminile Pisa"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T06:51:03Z",
       "state_changed_at": null,
       "stale": false
@@ -1554,7 +1659,7 @@
       "display_name": "Indiana State Sycamores W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1589,7 +1694,7 @@
       "display_name": "University of the Cumberlands (KY) W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1624,7 +1729,7 @@
       "display_name": "Cincinnati Bearcats W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1659,7 +1764,7 @@
       "display_name": "Mobile W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1694,7 +1799,7 @@
       "display_name": "Prairie View A&M W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1729,7 +1834,7 @@
       "display_name": "Evansville W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1764,7 +1869,7 @@
       "display_name": "Bradley W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1799,7 +1904,7 @@
       "display_name": "Viterbo W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1834,7 +1939,7 @@
       "display_name": "Fisk W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1869,7 +1974,7 @@
       "display_name": "St. John's (N.Y.) W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1904,7 +2009,7 @@
       "display_name": "Oklahoma State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1939,7 +2044,7 @@
       "display_name": "Wright State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -1974,7 +2079,7 @@
       "display_name": "Southern Illinois W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -2009,7 +2114,7 @@
       "display_name": "Creighton Bluejays W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -2044,7 +2149,7 @@
       "display_name": "Washington Wizards"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T11:07:54Z",
       "stale": false
@@ -2079,7 +2184,7 @@
       "display_name": "Jackson State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": null,
       "stale": false
@@ -2114,7 +2219,7 @@
       "display_name": "Southern Univ."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": null,
       "stale": false
@@ -2127,10 +2232,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "20:00",
     "start_at": "2026-12-20T20:00:00Z",
@@ -2140,8 +2245,8 @@
     "schedule_tracked_since": "2026-12-15T15:37:21Z",
     "home_team": {
       "code": "t1c87",
-      "name": "Middle Tennessee",
-      "display_name": "Middle Tennessee"
+      "name": "Middle Tenn. St.",
+      "display_name": "Middle Tenn. St."
     },
     "away_team": {
       "code": "t1cdz",
@@ -2149,8 +2254,8 @@
       "display_name": "UT Southern"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -2162,10 +2267,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "20:00",
     "start_at": "2026-12-20T20:00:00Z",
@@ -2174,18 +2279,18 @@
     "rescheduled": false,
     "schedule_tracked_since": "2026-12-15T15:37:21Z",
     "home_team": {
-      "code": "tncm",
-      "name": "UConn",
-      "display_name": "UConn"
-    },
-    "away_team": {
       "code": "t1c4x",
       "name": "Virginia",
       "display_name": "Virginia"
     },
+    "away_team": {
+      "code": "tncm",
+      "name": "UConn",
+      "display_name": "UConn"
+    },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -2218,7 +2323,7 @@
       "display_name": "Basket Donoratico"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:12Z",
       "state_changed_at": null,
       "stale": false
@@ -2252,7 +2357,7 @@
       "display_name": "Audax Pistoia JR"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:51Z",
       "state_changed_at": null,
       "stale": false
@@ -2286,7 +2391,7 @@
       "display_name": "Montemurlo Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:51Z",
       "state_changed_at": null,
       "stale": false
@@ -2320,7 +2425,7 @@
       "display_name": "Avigliana Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:15Z",
       "state_changed_at": null,
       "stale": false
@@ -2354,7 +2459,7 @@
       "display_name": "TAM TAM BLU"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:06Z",
       "state_changed_at": null,
       "stale": false
@@ -2388,7 +2493,7 @@
       "display_name": "Crocetta Basket Futura"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:12Z",
       "state_changed_at": null,
       "stale": false
@@ -2422,7 +2527,7 @@
       "display_name": "Oegreen SPA Bollate Goss"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:51Z",
       "state_changed_at": null,
       "stale": false
@@ -2456,7 +2561,7 @@
       "display_name": "ASD Ardita Juventus"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:27Z",
       "state_changed_at": null,
       "stale": false
@@ -2490,7 +2595,7 @@
       "display_name": "POL. Basket Vesuvio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T19:11:09Z",
       "state_changed_at": null,
       "stale": false
@@ -2524,7 +2629,7 @@
       "display_name": "C.S. Secondigliano "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T01:40:03Z",
       "state_changed_at": null,
       "stale": false
@@ -2558,7 +2663,7 @@
       "display_name": "POL. DIL. Azzurra Onlus"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T11:13:00Z",
       "state_changed_at": null,
       "stale": false
@@ -2593,7 +2698,7 @@
       "display_name": "Libertas Livorno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -2627,7 +2732,7 @@
       "display_name": "BK Pontdonnas Paolo Preti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:24Z",
       "state_changed_at": null,
       "stale": false
@@ -2661,7 +2766,7 @@
       "display_name": "Bussoleno Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:39Z",
       "state_changed_at": null,
       "stale": false
@@ -2695,7 +2800,7 @@
       "display_name": "Eteila  Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:30Z",
       "state_changed_at": null,
       "stale": false
@@ -2729,7 +2834,7 @@
       "display_name": "Italcontrol Team 86 BK Villasa"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:09Z",
       "state_changed_at": null,
       "stale": false
@@ -2763,7 +2868,7 @@
       "display_name": "Pallacanestro Femminile Firenz"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T06:51:03Z",
       "state_changed_at": null,
       "stale": false
@@ -2797,7 +2902,7 @@
       "display_name": "Cerrus Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T03:29:21Z",
       "state_changed_at": null,
       "stale": false
@@ -2831,7 +2936,7 @@
       "display_name": "Basket San Cesareo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:57Z",
       "state_changed_at": null,
       "stale": false
@@ -2865,7 +2970,7 @@
       "display_name": "Tiger Roma"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:12Z",
       "state_changed_at": null,
       "stale": false
@@ -2899,7 +3004,7 @@
       "display_name": "Capo A.S.D."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-07T12:30:06Z",
       "state_changed_at": null,
       "stale": false
@@ -2933,7 +3038,7 @@
       "display_name": "L. A. Academy Faenza"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-29T07:12:24Z",
       "state_changed_at": null,
       "stale": false
@@ -2967,7 +3072,7 @@
       "display_name": "S.Ilario Basketvolley"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-02T09:40:06Z",
       "state_changed_at": null,
       "stale": false
@@ -3001,7 +3106,7 @@
       "display_name": "HSC Roma Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:12Z",
       "state_changed_at": null,
       "stale": false
@@ -3035,7 +3140,7 @@
       "display_name": "US Sales"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:39Z",
       "state_changed_at": null,
       "stale": false
@@ -3069,7 +3174,7 @@
       "display_name": "Castelfranco Frogs"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:33Z",
       "state_changed_at": null,
       "stale": false
@@ -3103,7 +3208,7 @@
       "display_name": "Proxima  LO.VI Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:24Z",
       "state_changed_at": null,
       "stale": false
@@ -3137,7 +3242,7 @@
       "display_name": "TAM TAM Bianco"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:06Z",
       "state_changed_at": null,
       "stale": false
@@ -3171,7 +3276,7 @@
       "display_name": "Giaveno Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:39Z",
       "state_changed_at": null,
       "stale": false
@@ -3205,7 +3310,7 @@
       "display_name": "GAMMA SEGRATE giallo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:06Z",
       "state_changed_at": null,
       "stale": false
@@ -3239,7 +3344,7 @@
       "display_name": "Amministraz. Stabili San Marti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:48Z",
       "state_changed_at": null,
       "stale": false
@@ -3273,7 +3378,7 @@
       "display_name": "AP Monopoli SSD ARL"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T09:59:21Z",
       "state_changed_at": null,
       "stale": false
@@ -3307,9 +3412,44 @@
       "display_name": "SI CON TE Attila Basket P.Reca"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T04:39:30Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi81",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "19:30",
+    "start_at": "2026-12-20T19:30:00Z",
+    "original_start_at": "2026-12-20T19:30:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "tmh1",
+      "name": "Stockton Kings",
+      "display_name": "Stockton Kings"
+    },
+    "away_team": {
+      "code": "t1gr4",
+      "name": "Noblesville Boom",
+      "display_name": "Noblesville Boom"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
       "stale": false
     },
     "has_box_score": false
@@ -3341,7 +3481,7 @@
       "display_name": "Lido di Roma Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:12Z",
       "state_changed_at": null,
       "stale": false
@@ -3375,7 +3515,7 @@
       "display_name": "Frigomania Beinaschese-OTB"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-24T13:30:00Z",
       "state_changed_at": null,
       "stale": false
@@ -3409,7 +3549,7 @@
       "display_name": "G.S. Quartiere S.Ambrogio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:36Z",
       "state_changed_at": null,
       "stale": false
@@ -3443,7 +3583,7 @@
       "display_name": "Cinecitta' Polaris"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:33Z",
       "state_changed_at": null,
       "stale": false
@@ -3477,7 +3617,7 @@
       "display_name": "Montesacro Roma 1987"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:24Z",
       "state_changed_at": null,
       "stale": false
@@ -3512,7 +3652,7 @@
       "display_name": "West Virginia W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3547,7 +3687,7 @@
       "display_name": "Colorado Buffaloes W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3582,7 +3722,7 @@
       "display_name": "Longwood W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3617,7 +3757,7 @@
       "display_name": "Loyola Chicago W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3652,7 +3792,7 @@
       "display_name": "Morgan State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3687,7 +3827,7 @@
       "display_name": "Presbyterian College W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3722,7 +3862,7 @@
       "display_name": "Xavier W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3757,7 +3897,7 @@
       "display_name": "Kent State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3792,7 +3932,7 @@
       "display_name": "Defiance College W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3827,7 +3967,7 @@
       "display_name": "Air Force W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3862,7 +4002,7 @@
       "display_name": "Charlotte 49ers W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T00:08:27Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3897,7 +4037,7 @@
       "display_name": "Cornell W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:07Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -3931,7 +4071,7 @@
       "display_name": "Lasalle Italia Sport"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:21Z",
       "state_changed_at": null,
       "stale": false
@@ -3965,7 +4105,7 @@
       "display_name": "AZ Disinfestazioni SRL Virtus "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:49:30Z",
       "state_changed_at": null,
       "stale": false
@@ -3999,7 +4139,7 @@
       "display_name": "Basket Club Russi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T11:49:30Z",
       "state_changed_at": null,
       "stale": false
@@ -4034,7 +4174,7 @@
       "display_name": "Liberty W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -4068,7 +4208,7 @@
       "display_name": "RIM Sport Cerveteri"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:39Z",
       "state_changed_at": null,
       "stale": false
@@ -4081,10 +4221,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4103,8 +4243,8 @@
       "display_name": "Vermont"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4116,10 +4256,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4134,12 +4274,12 @@
     },
     "away_team": {
       "code": "t1cb1",
-      "name": "Gardner-Webb",
-      "display_name": "Gardner-Webb"
+      "name": "Gardner Webb",
+      "display_name": "Gardner Webb"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4151,10 +4291,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4173,8 +4313,8 @@
       "display_name": "Alcorn State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4186,10 +4326,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4208,8 +4348,8 @@
       "display_name": "Sacred Heart"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4221,10 +4361,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4239,12 +4379,12 @@
     },
     "away_team": {
       "code": "t1cev",
-      "name": "Bethany (WV)",
-      "display_name": "Bethany (WV)"
+      "name": "Bethany",
+      "display_name": "Bethany"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4278,7 +4418,7 @@
       "display_name": "Idaho State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": null,
       "stale": false
@@ -4291,10 +4431,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4313,8 +4453,8 @@
       "display_name": "Niagara"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4326,10 +4466,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4348,8 +4488,8 @@
       "display_name": "Lehigh"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4361,10 +4501,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "19:00",
     "start_at": "2026-12-20T19:00:00Z",
@@ -4379,12 +4519,12 @@
     },
     "away_team": {
       "code": "t1c45",
-      "name": "Central Connecticut",
-      "display_name": "Central Connecticut"
+      "name": "Central Connecticut State",
+      "display_name": "Central Connecticut State"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -4417,7 +4557,7 @@
       "display_name": "Loverz Livorno Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:12Z",
       "state_changed_at": null,
       "stale": false
@@ -4451,7 +4591,7 @@
       "display_name": "CUS Verona"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:12Z",
       "state_changed_at": null,
       "stale": false
@@ -4485,7 +4625,7 @@
       "display_name": "Rotaliana Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-20T20:44:27Z",
       "state_changed_at": null,
       "stale": false
@@ -4519,7 +4659,7 @@
       "display_name": "Demones Ozieri"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T07:00:06Z",
       "state_changed_at": null,
       "stale": false
@@ -4553,7 +4693,7 @@
       "display_name": "Astro SSDRL"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:09Z",
       "state_changed_at": null,
       "stale": false
@@ -4587,7 +4727,7 @@
       "display_name": "Baldissero Sport Onlus"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:15Z",
       "state_changed_at": null,
       "stale": false
@@ -4621,7 +4761,7 @@
       "display_name": "Venaria Reale Pall."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:15Z",
       "state_changed_at": null,
       "stale": false
@@ -4655,7 +4795,7 @@
       "display_name": "YOU Pubblicita' LO.VI Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:21Z",
       "state_changed_at": null,
       "stale": false
@@ -4689,7 +4829,7 @@
       "display_name": "Marvulli I Delfini Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-25T20:40:00Z",
       "state_changed_at": null,
       "stale": false
@@ -4723,7 +4863,7 @@
       "display_name": "Basket Spinea"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -4757,7 +4897,7 @@
       "display_name": "Basket Cairo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:42Z",
       "state_changed_at": null,
       "stale": false
@@ -4791,7 +4931,7 @@
       "display_name": "Atletico San Lorenzo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T11:49:12Z",
       "state_changed_at": null,
       "stale": false
@@ -4825,7 +4965,7 @@
       "display_name": "הפועל באר טוביה"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-07T14:53:00Z",
       "state_changed_at": null,
       "stale": false
@@ -4859,7 +4999,7 @@
       "display_name": "DJK Grün-Weiß Werl e. V."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:16:36Z",
       "state_changed_at": null,
       "stale": false
@@ -4893,7 +5033,7 @@
       "display_name": "TV Lohmar 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:16:12Z",
       "state_changed_at": null,
       "stale": false
@@ -4927,7 +5067,7 @@
       "display_name": "SC Borchen 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:16:00Z",
       "state_changed_at": null,
       "stale": false
@@ -4961,7 +5101,7 @@
       "display_name": "FC Schalke 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:15:06Z",
       "state_changed_at": null,
       "stale": false
@@ -4995,7 +5135,7 @@
       "display_name": "TSV Viktoria Mülheim 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:42Z",
       "state_changed_at": null,
       "stale": false
@@ -5029,7 +5169,7 @@
       "display_name": "Hürther BC 5"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:06:47Z",
       "state_changed_at": null,
       "stale": false
@@ -5063,7 +5203,7 @@
       "display_name": "TSV Gräfelfing e.V. 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:55:28Z",
       "state_changed_at": null,
       "stale": false
@@ -5097,7 +5237,7 @@
       "display_name": "EBE Porte Pall. Pancalieri"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T03:29:30Z",
       "state_changed_at": null,
       "stale": false
@@ -5131,8 +5271,42 @@
       "display_name": "Pall. Interclub Muggia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T03:29:03Z",
+      "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "mbi8f",
+    "sport": "basketball",
+    "league_code": "l2io",
+    "division_code": "d182",
+    "league_name": "Israel: Liga Alef - Center",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T17:34:10Z",
+    "start_date": "2026-12-20",
+    "start_time": "19:00",
+    "start_at": "2026-12-20T19:00:00Z",
+    "original_start_at": null,
+    "start_changed_at": "2026-12-17T17:34:10Z",
+    "rescheduled": true,
+    "schedule_tracked_since": "2026-12-15T15:37:21Z",
+    "home_team": {
+      "code": "ts57",
+      "name": "ע.ל.ה. יהוד",
+      "display_name": "ע.ל.ה. יהוד"
+    },
+    "away_team": {
+      "code": "ts5f",
+      "name": "הפועל גזר/נצר סרני ג",
+      "display_name": "הפועל גזר/נצר סרני ג"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T17:34:10Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -5166,7 +5340,7 @@
       "display_name": "Maccabi Ironi Ramat Gan"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:04:00Z",
       "stale": false
@@ -5200,7 +5374,7 @@
       "display_name": "Walddörfer Sportverein (3)"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T18:54:24Z",
       "state_changed_at": null,
       "stale": false
@@ -5234,7 +5408,7 @@
       "display_name": "A. POL. DIL. Rainbow Sport VAL"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T11:21:54Z",
       "state_changed_at": null,
       "stale": false
@@ -5268,7 +5442,7 @@
       "display_name": "Jungle Team Palestrina"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:57Z",
       "state_changed_at": null,
       "stale": false
@@ -5302,7 +5476,7 @@
       "display_name": "Centri Laziali Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:48Z",
       "state_changed_at": null,
       "stale": false
@@ -5336,7 +5510,7 @@
       "display_name": "Okticket Circulo Gijon"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T15:00:03Z",
       "state_changed_at": null,
       "stale": false
@@ -5371,7 +5545,7 @@
       "display_name": "Partizan Mozzart Bet"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:22:19Z",
       "stale": false
@@ -5406,7 +5580,7 @@
       "display_name": "Virtus Bologna"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:04:38Z",
       "stale": false
@@ -5441,7 +5615,7 @@
       "display_name": "Bashkimi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T07:39:12Z",
       "stale": false
@@ -5476,7 +5650,7 @@
       "display_name": "Zadar W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T06:38:41Z",
       "stale": false
@@ -5510,7 +5684,7 @@
       "display_name": "Freccia Azzurra FI Basket A"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:57:00Z",
       "state_changed_at": null,
       "stale": false
@@ -5544,7 +5718,7 @@
       "display_name": "Libertas San Bartolomeo Anghia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:48Z",
       "state_changed_at": null,
       "stale": false
@@ -5578,7 +5752,7 @@
       "display_name": "Vitalis Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:09Z",
       "state_changed_at": null,
       "stale": false
@@ -5612,7 +5786,7 @@
       "display_name": "Virtus S.Agostino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:42Z",
       "state_changed_at": null,
       "stale": false
@@ -5646,7 +5820,7 @@
       "display_name": "Valbelluna Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -5680,7 +5854,7 @@
       "display_name": "KOR San Giuliano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-24T13:51:18Z",
       "state_changed_at": null,
       "stale": false
@@ -5714,7 +5888,7 @@
       "display_name": "C.M.B. RHO"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:54Z",
       "state_changed_at": null,
       "stale": false
@@ -5748,7 +5922,7 @@
       "display_name": "Basket Arzano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:42:15Z",
       "state_changed_at": null,
       "stale": false
@@ -5782,7 +5956,7 @@
       "display_name": "מכבי שהם/תל אביב ניצ"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T18:43:50Z",
       "state_changed_at": null,
       "stale": false
@@ -5816,7 +5990,7 @@
       "display_name": "מכבי חדרה"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:17:00Z",
       "state_changed_at": null,
       "stale": false
@@ -5850,7 +6024,7 @@
       "display_name": "עירוני אליצור גבעתיים"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-11T00:27:00Z",
       "state_changed_at": null,
       "stale": false
@@ -5884,7 +6058,7 @@
       "display_name": "אליצור נווה דוד רמלה"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:02:10Z",
       "state_changed_at": null,
       "stale": false
@@ -5918,7 +6092,7 @@
       "display_name": "מכבי דימונה"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:02:10Z",
       "state_changed_at": null,
       "stale": false
@@ -5952,7 +6126,7 @@
       "display_name": "מכבי מעלה אדומים"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:02:10Z",
       "state_changed_at": null,
       "stale": false
@@ -5986,7 +6160,7 @@
       "display_name": "BG Harburg-Hittfeld (3)"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:16:42Z",
       "state_changed_at": null,
       "stale": false
@@ -6020,7 +6194,7 @@
       "display_name": "DBV Charlottenburg 5"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:14:06Z",
       "state_changed_at": null,
       "stale": false
@@ -6054,7 +6228,7 @@
       "display_name": "Nova Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T09:59:39Z",
       "state_changed_at": null,
       "stale": false
@@ -6088,7 +6262,7 @@
       "display_name": "IL Cavaliere Polis Senago"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-22T07:13:27Z",
       "state_changed_at": null,
       "stale": false
@@ -6123,7 +6297,7 @@
       "display_name": "Ole Miss W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:06Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6158,7 +6332,7 @@
       "display_name": "Wichita State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6193,7 +6367,7 @@
       "display_name": "UT Martin W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6228,7 +6402,7 @@
       "display_name": "Villanova W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6263,7 +6437,7 @@
       "display_name": "LSU Tigers W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:05Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6298,7 +6472,7 @@
       "display_name": "William & Mary W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6333,7 +6507,7 @@
       "display_name": "Central Michigan W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6368,7 +6542,7 @@
       "display_name": "Florida State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6403,7 +6577,7 @@
       "display_name": "Valparaiso W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6438,7 +6612,7 @@
       "display_name": "Md.-East. Shore W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6473,7 +6647,7 @@
       "display_name": "UNC Greensboro W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6508,7 +6682,7 @@
       "display_name": "Mississippi St. W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6543,7 +6717,7 @@
       "display_name": "Chattanooga Mocs W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -6577,7 +6751,7 @@
       "display_name": "Velabasket CB Sueca"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6611,7 +6785,7 @@
       "display_name": "Personalhome Adesavi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6645,7 +6819,7 @@
       "display_name": "Servigroup Benidorm"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6679,7 +6853,7 @@
       "display_name": "Burjassot CB"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T16:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6713,7 +6887,7 @@
       "display_name": "Halal Food Quality Uixó Bàsquet"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T16:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6747,7 +6921,7 @@
       "display_name": "Sese A"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:30:03Z",
       "state_changed_at": null,
       "stale": false
@@ -6782,7 +6956,7 @@
       "display_name": "Central Connecticut State W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -6817,7 +6991,7 @@
       "display_name": "Dijon"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:23:04Z",
       "stale": false
@@ -6852,7 +7026,7 @@
       "display_name": "Strumica"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T18:08:13Z",
       "state_changed_at": "2026-10-28T10:56:12Z",
       "stale": false
@@ -6887,7 +7061,7 @@
       "display_name": "Ujbuda BEAC W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T08:37:56Z",
       "stale": false
@@ -6922,7 +7096,7 @@
       "display_name": "Doxa Lefkadas"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T07:38:56Z",
       "stale": false
@@ -6957,7 +7131,7 @@
       "display_name": "Real Madrid"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T06:39:54Z",
       "stale": false
@@ -6992,7 +7166,7 @@
       "display_name": "Studio Zagreb W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T06:38:41Z",
       "stale": false
@@ -7026,7 +7200,7 @@
       "display_name": "Virtus Ariccia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:21Z",
       "state_changed_at": null,
       "stale": false
@@ -7039,10 +7213,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "18:00",
     "start_at": "2026-12-20T18:00:00Z",
@@ -7061,8 +7235,8 @@
       "display_name": "Northwestern"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -7074,10 +7248,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "18:00",
     "start_at": "2026-12-20T18:00:00Z",
@@ -7087,8 +7261,8 @@
     "schedule_tracked_since": "2026-12-15T15:37:21Z",
     "home_team": {
       "code": "t1c4n",
-      "name": "Bryant",
-      "display_name": "Bryant"
+      "name": "Bryant University",
+      "display_name": "Bryant University"
     },
     "away_team": {
       "code": "t1c8m",
@@ -7096,8 +7270,8 @@
       "display_name": "Delaware"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -7131,7 +7305,7 @@
       "display_name": "Manhattan"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": null,
       "stale": false
@@ -7144,10 +7318,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "18:00",
     "start_at": "2026-12-20T18:00:00Z",
@@ -7166,8 +7340,8 @@
       "display_name": "Boston University"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -7179,10 +7353,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "18:00",
     "start_at": "2026-12-20T18:00:00Z",
@@ -7201,8 +7375,8 @@
       "display_name": "Houston"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -7235,7 +7409,7 @@
       "display_name": "Kungsholmen OG"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T16:29:21Z",
       "state_changed_at": null,
       "stale": false
@@ -7269,7 +7443,7 @@
       "display_name": "Ficeclum Fucecchio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:30Z",
       "state_changed_at": null,
       "stale": false
@@ -7303,7 +7477,7 @@
       "display_name": "Pall. Favaro"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -7337,7 +7511,7 @@
       "display_name": "Basket Misterbianco"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:36Z",
       "state_changed_at": null,
       "stale": false
@@ -7371,7 +7545,7 @@
       "display_name": "Polisportiva DIL. Salusport"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:36Z",
       "state_changed_at": null,
       "stale": false
@@ -7405,7 +7579,7 @@
       "display_name": "Basket Ghilarza"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:18Z",
       "state_changed_at": null,
       "stale": false
@@ -7439,7 +7613,7 @@
       "display_name": "A.S.D. Genneruxi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:09Z",
       "state_changed_at": null,
       "stale": false
@@ -7473,7 +7647,7 @@
       "display_name": "Asti Mens Sana"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-30T21:39:03Z",
       "state_changed_at": null,
       "stale": false
@@ -7507,7 +7681,7 @@
       "display_name": "Basket Grugliasco"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T08:10:33Z",
       "state_changed_at": null,
       "stale": false
@@ -7541,7 +7715,7 @@
       "display_name": "Basket Cigliano "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:21Z",
       "state_changed_at": null,
       "stale": false
@@ -7575,7 +7749,7 @@
       "display_name": "Basket Giovani Lupe"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -7609,7 +7783,7 @@
       "display_name": "Seagulls Genova Academy"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:27Z",
       "state_changed_at": null,
       "stale": false
@@ -7643,7 +7817,7 @@
       "display_name": "Arenzano Ducks Basket School"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:51Z",
       "state_changed_at": null,
       "stale": false
@@ -7677,7 +7851,7 @@
       "display_name": "New Basket A.B.C. Ponente"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T05:49:45Z",
       "state_changed_at": null,
       "stale": false
@@ -7711,7 +7885,7 @@
       "display_name": "POL LIB. Pasian di Prato 'B'"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:15Z",
       "state_changed_at": null,
       "stale": false
@@ -7745,7 +7919,7 @@
       "display_name": "PGS Bellaria BO"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:43:54Z",
       "state_changed_at": null,
       "stale": false
@@ -7779,7 +7953,7 @@
       "display_name": "POL. Basket Vesuvio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:42:15Z",
       "state_changed_at": null,
       "stale": false
@@ -7813,7 +7987,7 @@
       "display_name": "Granianum Basket Academy"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-12T03:39:30Z",
       "state_changed_at": null,
       "stale": false
@@ -7847,7 +8021,7 @@
       "display_name": "Cava DEI Tirreni Bkball"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:48Z",
       "state_changed_at": null,
       "stale": false
@@ -7881,7 +8055,7 @@
       "display_name": "POL. Virtus 04"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:48Z",
       "state_changed_at": null,
       "stale": false
@@ -7915,7 +8089,7 @@
       "display_name": "A.S.DIL. VIS Reggio Calabria"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:21Z",
       "state_changed_at": null,
       "stale": false
@@ -7949,7 +8123,7 @@
       "display_name": "הפועל כפר סבא"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:17:00Z",
       "state_changed_at": null,
       "stale": false
@@ -7983,7 +8157,7 @@
       "display_name": "הפועל אילת זהר"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T13:04:00Z",
       "state_changed_at": null,
       "stale": false
@@ -8017,7 +8191,7 @@
       "display_name": "VfL Rastede II"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-11T00:14:52Z",
       "state_changed_at": null,
       "stale": false
@@ -8051,7 +8225,7 @@
       "display_name": "TSG Jerstedt Blue Devils"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T10:55:12Z",
       "state_changed_at": null,
       "stale": false
@@ -8085,7 +8259,7 @@
       "display_name": "BTS Neustadt V"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T09:03:48Z",
       "state_changed_at": null,
       "stale": false
@@ -8119,7 +8293,7 @@
       "display_name": "TuS Zetel"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-30T22:24:54Z",
       "state_changed_at": null,
       "stale": false
@@ -8153,7 +8327,7 @@
       "display_name": "Team Ostfriesland U20"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-04T18:03:21Z",
       "state_changed_at": null,
       "stale": false
@@ -8187,7 +8361,7 @@
       "display_name": "ESG Frankonia Karlsruhe 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:36:42Z",
       "state_changed_at": null,
       "stale": false
@@ -8221,7 +8395,7 @@
       "display_name": "TSG Bergedorf von 1860 (2)"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-04T14:13:09Z",
       "state_changed_at": null,
       "stale": false
@@ -8255,7 +8429,7 @@
       "display_name": "Lupe San Martino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T10:51:21Z",
       "state_changed_at": null,
       "stale": false
@@ -8289,7 +8463,7 @@
       "display_name": "Basket Antonianum"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T10:51:45Z",
       "state_changed_at": null,
       "stale": false
@@ -8323,9 +8497,79 @@
       "display_name": "Polisportiva Torretta"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T03:29:12Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi80",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "18:00",
+    "start_at": "2026-12-20T18:00:00Z",
+    "original_start_at": "2026-12-20T18:00:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "tm9t",
+      "name": "Iowa Wolves",
+      "display_name": "Iowa Wolves"
+    },
+    "away_team": {
+      "code": "t1gm0",
+      "name": "Westchester",
+      "display_name": "Westchester"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "mn690",
+    "sport": "basketball",
+    "league_code": "l1lq",
+    "division_code": "d36x",
+    "league_name": "Serbia: First League",
+    "file_group": "serbia",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "18:00",
+    "start_at": "2026-12-20T18:00:00Z",
+    "original_start_at": null,
+    "start_changed_at": "2026-12-17T12:08:19Z",
+    "rescheduled": true,
+    "schedule_tracked_since": "2026-12-15T15:37:21Z",
+    "home_team": {
+      "code": "tnqc",
+      "name": "KK Metalac",
+      "display_name": "KK Metalac"
+    },
+    "away_team": {
+      "code": "tn1z",
+      "name": "Zlatibor",
+      "display_name": "Zlatibor"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-10-28T03:52:36Z",
       "stale": false
     },
     "has_box_score": false
@@ -8357,7 +8601,7 @@
       "display_name": "A.DIL. Basket Conversano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-18T07:01:39Z",
       "state_changed_at": null,
       "stale": false
@@ -8391,7 +8635,7 @@
       "display_name": "Fundació Caixa Rural Vila-Real"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T16:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8425,7 +8669,7 @@
       "display_name": "Bava Opportunity Shop Pozzuoli"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T11:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8459,7 +8703,7 @@
       "display_name": "NKR21"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:30Z",
       "state_changed_at": null,
       "stale": false
@@ -8493,7 +8737,7 @@
       "display_name": "Basket Pyrgi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8527,7 +8771,7 @@
       "display_name": "ASD Bellfika Mesagne"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-23T04:19:36Z",
       "state_changed_at": null,
       "stale": false
@@ -8561,7 +8805,7 @@
       "display_name": "ASD Messapica Basket Ceglie"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T06:21:12Z",
       "state_changed_at": null,
       "stale": false
@@ -8595,7 +8839,7 @@
       "display_name": "POL. DIL. Nuova Matteotti Cora"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T06:21:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8629,7 +8873,7 @@
       "display_name": "A.S.D. Nuovo Basket Canicatti'"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T04:59:12Z",
       "state_changed_at": null,
       "stale": false
@@ -8663,7 +8907,7 @@
       "display_name": "CB Ifach Calpe"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8697,7 +8941,7 @@
       "display_name": "C.B. Cuarte de Huerva"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:30:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8731,7 +8975,7 @@
       "display_name": "Basket Castelbolognese"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-29T07:12:24Z",
       "state_changed_at": null,
       "stale": false
@@ -8766,7 +9010,7 @@
       "display_name": "Besiktas"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T12:21:03Z",
       "stale": false
@@ -8801,7 +9045,7 @@
       "display_name": "Essex Rebels W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T10:55:46Z",
       "stale": false
@@ -8836,7 +9080,7 @@
       "display_name": "Tres Cantos"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T09:49:43Z",
       "stale": false
@@ -8870,7 +9114,7 @@
       "display_name": "Samurai Basket Aprilia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:39Z",
       "state_changed_at": null,
       "stale": false
@@ -8904,7 +9148,7 @@
       "display_name": "GEMIN Valdobasket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -8938,7 +9182,7 @@
       "display_name": "Autoetruria Volterra"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
@@ -8972,7 +9216,7 @@
       "display_name": "D.L.F. Firenze Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:57Z",
       "state_changed_at": null,
       "stale": false
@@ -9006,7 +9250,7 @@
       "display_name": "Freccia Azzurra Firenze"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:57Z",
       "state_changed_at": null,
       "stale": false
@@ -9040,7 +9284,7 @@
       "display_name": "Basket Don Bosco Figline"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:48Z",
       "state_changed_at": null,
       "stale": false
@@ -9074,7 +9318,7 @@
       "display_name": "Valdelsa Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:48Z",
       "state_changed_at": null,
       "stale": false
@@ -9108,7 +9352,7 @@
       "display_name": "Valmec SM  SRL SEI Rose"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
@@ -9142,7 +9386,7 @@
       "display_name": "Junior BK Leoncino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:21Z",
       "state_changed_at": null,
       "stale": false
@@ -9176,7 +9420,7 @@
       "display_name": "A.S.D. Panormus C.F.G."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:27Z",
       "state_changed_at": null,
       "stale": false
@@ -9210,7 +9454,7 @@
       "display_name": "A.S.D. Golfobasket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:27Z",
       "state_changed_at": null,
       "stale": false
@@ -9244,7 +9488,7 @@
       "display_name": "H.S. Costruzioni SRL Carovigno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:42Z",
       "state_changed_at": null,
       "stale": false
@@ -9278,7 +9522,7 @@
       "display_name": "Junior Pall. Molfetta"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:33Z",
       "state_changed_at": null,
       "stale": false
@@ -9312,7 +9556,7 @@
       "display_name": "Granda College"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:12Z",
       "state_changed_at": null,
       "stale": false
@@ -9346,7 +9590,7 @@
       "display_name": "Rhinos Robbiate"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:33Z",
       "state_changed_at": null,
       "stale": false
@@ -9380,7 +9624,7 @@
       "display_name": "Sportiva Gibe Basketball"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:48Z",
       "state_changed_at": null,
       "stale": false
@@ -9414,7 +9658,7 @@
       "display_name": "McDonald’s ROZZANO PRO LOCO"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T07:19:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9448,7 +9692,7 @@
       "display_name": "Basket Club Arlunese"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:45Z",
       "state_changed_at": null,
       "stale": false
@@ -9482,7 +9726,7 @@
       "display_name": "ANSPI ASD Pol.S.Nazario Varazz"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:27Z",
       "state_changed_at": null,
       "stale": false
@@ -9516,7 +9760,7 @@
       "display_name": "Surrr...Gelo Basket Alatri"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:18Z",
       "state_changed_at": null,
       "stale": false
@@ -9550,7 +9794,7 @@
       "display_name": "POL. Maremola"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:42Z",
       "state_changed_at": null,
       "stale": false
@@ -9584,7 +9828,7 @@
       "display_name": "Stelle Marine Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-24T13:29:42Z",
       "state_changed_at": null,
       "stale": false
@@ -9618,7 +9862,7 @@
       "display_name": "Wonderfulglass Secondigliano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-24T09:52:54Z",
       "state_changed_at": null,
       "stale": false
@@ -9652,7 +9896,7 @@
       "display_name": "Baronissi Basketball Academy"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T07:29:45Z",
       "state_changed_at": null,
       "stale": false
@@ -9686,7 +9930,7 @@
       "display_name": "La Rustichella Truffless Forto"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:42:06Z",
       "state_changed_at": null,
       "stale": false
@@ -9720,7 +9964,7 @@
       "display_name": "Altrц Basketball Palmese "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:48Z",
       "state_changed_at": null,
       "stale": false
@@ -9754,7 +9998,7 @@
       "display_name": "Sangio Wolves BK"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9788,7 +10032,7 @@
       "display_name": "A.DIL. Salus Basket Gualdo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T13:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9822,7 +10066,7 @@
       "display_name": "G.B.P. Pier Giorgio Frassati"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T11:49:21Z",
       "state_changed_at": null,
       "stale": false
@@ -9856,7 +10100,7 @@
       "display_name": "מכבי כרמיאל עירוני"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:17:00Z",
       "state_changed_at": null,
       "stale": false
@@ -9890,7 +10134,7 @@
       "display_name": "Pall. Gattamelata PD"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T12:09:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9924,7 +10168,7 @@
       "display_name": "PFM-Leoncino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T12:09:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9958,7 +10202,7 @@
       "display_name": "BCC ICCREA Martellago"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T12:09:03Z",
       "state_changed_at": null,
       "stale": false
@@ -9992,7 +10236,7 @@
       "display_name": "Pall. Motta"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T12:09:03Z",
       "state_changed_at": null,
       "stale": false
@@ -10026,7 +10270,7 @@
       "display_name": "Acciaierie Valbruna Bolzano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T10:51:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10060,7 +10304,7 @@
       "display_name": "A. DIL. M.B. AZZURRA Lanciano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T05:01:12Z",
       "state_changed_at": null,
       "stale": false
@@ -10094,7 +10338,7 @@
       "display_name": "Mannucci Packaging Castelf."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-19T06:51:03Z",
       "state_changed_at": null,
       "stale": false
@@ -10128,7 +10372,7 @@
       "display_name": "POL. Dinamo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T12:09:27Z",
       "state_changed_at": null,
       "stale": false
@@ -10162,7 +10406,7 @@
       "display_name": "Stefanizzi Insurance Partners "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T11:49:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10196,7 +10440,7 @@
       "display_name": "Gruppo Spera Marigliano "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-06T11:19:39Z",
       "state_changed_at": null,
       "stale": false
@@ -10230,7 +10474,7 @@
       "display_name": "Basket Robbiano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T11:59:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10264,7 +10508,7 @@
       "display_name": "Vigna PIA"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T11:11:48Z",
       "state_changed_at": null,
       "stale": false
@@ -10298,9 +10542,44 @@
       "display_name": "Rimini Happy Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T12:49:21Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2my8f",
+    "sport": "basketball",
+    "league_code": "l1xd",
+    "division_code": "d3qr",
+    "league_name": "Albania: Superliga",
+    "file_group": "albania",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T18:08:11Z",
+    "start_date": "2026-12-20",
+    "start_time": "17:30",
+    "start_at": "2026-12-20T17:30:00Z",
+    "original_start_at": null,
+    "start_changed_at": "2026-12-17T18:08:11Z",
+    "rescheduled": true,
+    "schedule_tracked_since": "2026-12-15T15:37:21Z",
+    "home_team": {
+      "code": "tskp",
+      "name": "Vllaznia",
+      "display_name": "Vllaznia"
+    },
+    "away_team": {
+      "code": "tmyz",
+      "name": "Kamza Basket",
+      "display_name": "Kamza Basket"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
+      "state_changed_at": "2026-12-12T09:34:09Z",
       "stale": false
     },
     "has_box_score": false
@@ -10332,7 +10611,7 @@
       "display_name": "Nuovocentro Sportivo Corsico"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:42Z",
       "state_changed_at": null,
       "stale": false
@@ -10366,7 +10645,7 @@
       "display_name": "Ibersol CB Tarragona"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:30:03Z",
       "state_changed_at": null,
       "stale": false
@@ -10400,7 +10679,7 @@
       "display_name": "IK Hephata"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T16:29:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10434,7 +10713,7 @@
       "display_name": "KFUM Huddinge Basketklubb"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T16:29:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10468,7 +10747,7 @@
       "display_name": "La Crocetta San Miniato"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
@@ -10502,7 +10781,7 @@
       "display_name": "TELEA MEDICAL Vicenza"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:12Z",
       "state_changed_at": null,
       "stale": false
@@ -10536,7 +10815,7 @@
       "display_name": "עירוני ק.אונו שיקו"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:17:00Z",
       "state_changed_at": null,
       "stale": false
@@ -10570,7 +10849,7 @@
       "display_name": "Hertener Löwen 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:15:06Z",
       "state_changed_at": null,
       "stale": false
@@ -10604,7 +10883,7 @@
       "display_name": "Logimatic Group Ozzano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T10:11:21Z",
       "state_changed_at": null,
       "stale": false
@@ -10638,7 +10917,7 @@
       "display_name": "Algarve Roma Torrino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T11:11:48Z",
       "state_changed_at": null,
       "stale": false
@@ -10673,7 +10952,7 @@
       "display_name": "Neptūnas"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T12:07:24Z",
       "stale": false
@@ -10708,7 +10987,7 @@
       "display_name": "Siu Edwardsville W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T05:14:04Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10743,7 +11022,7 @@
       "display_name": "Holy Cross W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10778,7 +11057,7 @@
       "display_name": "Duquesne W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10813,7 +11092,7 @@
       "display_name": "Fordham W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10848,7 +11127,7 @@
       "display_name": "UC Davis W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10883,7 +11162,7 @@
       "display_name": "Richmond Spiders W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
       "stale": false
@@ -10918,44 +11197,9 @@
       "display_name": "Lake Erie W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T18:08:11Z",
       "state_changed_at": "2026-12-13T00:08:28Z",
-      "stale": false
-    },
-    "has_box_score": false
-  },
-  {
-    "code": "m2my8f",
-    "sport": "basketball",
-    "league_code": "l1xd",
-    "division_code": "d3qr",
-    "league_name": "Albania: Superliga",
-    "file_group": "albania",
-    "status": "NS",
-    "status_code": "scheduled",
-    "updated_at": "2026-12-13T00:08:27Z",
-    "start_date": "2026-12-20",
-    "start_time": "17:00",
-    "start_at": "2026-12-20T17:00:00Z",
-    "original_start_at": null,
-    "start_changed_at": null,
-    "rescheduled": false,
-    "schedule_tracked_since": "2026-12-15T15:37:21Z",
-    "home_team": {
-      "code": "tskp",
-      "name": "Vllaznia",
-      "display_name": "Vllaznia"
-    },
-    "away_team": {
-      "code": "tmyz",
-      "name": "Kamza Basket",
-      "display_name": "Kamza Basket"
-    },
-    "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-13T00:08:27Z",
-      "state_changed_at": "2026-12-12T09:34:09Z",
       "stale": false
     },
     "has_box_score": false
@@ -10988,7 +11232,7 @@
       "display_name": "Sitra Club"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-12-13T00:08:27Z",
       "stale": false
@@ -11022,7 +11266,7 @@
       "display_name": "ASD Dinamo Basket Putignano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-18T07:01:39Z",
       "state_changed_at": null,
       "stale": false
@@ -11056,7 +11300,7 @@
       "display_name": "ASD Nuovo Basket Aquilano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T09:11:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11090,7 +11334,7 @@
       "display_name": "Basket 2K5 l'Aquila"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-05T09:11:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11124,7 +11368,7 @@
       "display_name": "A.S.D. TIGER SHARKs"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-06T09:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11158,7 +11402,7 @@
       "display_name": "A.S.DIL.Polisportiva Team 79"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:12:15Z",
       "state_changed_at": null,
       "stale": false
@@ -11192,7 +11436,7 @@
       "display_name": "BK Ferentino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:57Z",
       "state_changed_at": null,
       "stale": false
@@ -11226,7 +11470,7 @@
       "display_name": "Virtus Cassino"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:57Z",
       "state_changed_at": null,
       "stale": false
@@ -11260,7 +11504,7 @@
       "display_name": "La Biglia del Seven"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-04T06:11:39Z",
       "state_changed_at": null,
       "stale": false
@@ -11294,7 +11538,7 @@
       "display_name": "ASD Magic Galatina"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-17T06:31:39Z",
       "state_changed_at": null,
       "stale": false
@@ -11328,7 +11572,7 @@
       "display_name": "ASD Basket Fasano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T06:21:12Z",
       "state_changed_at": null,
       "stale": false
@@ -11362,7 +11606,7 @@
       "display_name": "ASD Scuola Basket Martinese"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-03T06:21:12Z",
       "state_changed_at": null,
       "stale": false
@@ -11396,7 +11640,7 @@
       "display_name": "Pallacanestro Olimpia Corato"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T05:50:12Z",
       "state_changed_at": null,
       "stale": false
@@ -11430,7 +11674,7 @@
       "display_name": "Pallacanestro Santa Venerina"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-30T07:11:12Z",
       "state_changed_at": null,
       "stale": false
@@ -11464,7 +11708,7 @@
       "display_name": "ASD BP Basket Point ACI Sant'A"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-30T07:11:12Z",
       "state_changed_at": null,
       "stale": false
@@ -11498,7 +11742,7 @@
       "display_name": "Basket Castellammare"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-30T07:11:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11532,7 +11776,7 @@
       "display_name": "Ribera Knights Basketball"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-30T07:11:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11566,7 +11810,7 @@
       "display_name": "Inversus - Aceitunas Fruyper A.D. Costera Sur"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11600,7 +11844,7 @@
       "display_name": "Ecoculture CB Almería"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T18:30:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11634,7 +11878,7 @@
       "display_name": "Lisdata Bezana"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T17:10:03Z",
       "state_changed_at": null,
       "stale": false
@@ -11668,7 +11912,7 @@
       "display_name": "Sunrise Basket Rimini"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-29T07:12:33Z",
       "state_changed_at": null,
       "stale": false
@@ -11703,7 +11947,7 @@
       "display_name": "Nebraska O. W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -11738,7 +11982,7 @@
       "display_name": "Navy W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -11773,7 +12017,7 @@
       "display_name": "Charleston Southern Buccaneers W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T19:48:27Z",
       "stale": false
@@ -11808,7 +12052,7 @@
       "display_name": "JuVi Cremona"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -11843,7 +12087,7 @@
       "display_name": "Cento"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -11878,7 +12122,7 @@
       "display_name": "Sebastiani Rieti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -11913,7 +12157,7 @@
       "display_name": "Fortitudo Bologna"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -11948,7 +12192,7 @@
       "display_name": "Caserta"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -11983,7 +12227,7 @@
       "display_name": "Sassari"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -12018,7 +12262,7 @@
       "display_name": "Montecatini"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T15:35:18Z",
       "stale": false
@@ -12053,7 +12297,7 @@
       "display_name": "Lim Berane"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T18:08:11Z",
       "state_changed_at": "2026-10-28T13:08:03Z",
       "stale": false
@@ -12088,7 +12332,7 @@
       "display_name": "Podgorica"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T18:08:13Z",
       "state_changed_at": "2026-10-28T13:08:03Z",
       "stale": false
@@ -12123,7 +12367,7 @@
       "display_name": "Ulm"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:23:42Z",
       "stale": false
@@ -12158,7 +12402,7 @@
       "display_name": "Dubai"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:22:19Z",
       "stale": false
@@ -12193,7 +12437,7 @@
       "display_name": "Verona"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T12:04:38Z",
       "stale": false
@@ -12228,7 +12472,7 @@
       "display_name": "Rabotnicki"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-15T18:08:13Z",
       "state_changed_at": "2026-10-28T10:56:12Z",
       "stale": false
@@ -12263,7 +12507,7 @@
       "display_name": "Zamora"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T09:49:30Z",
       "stale": false
@@ -12298,7 +12542,7 @@
       "display_name": "Palencia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T09:49:30Z",
       "stale": false
@@ -12333,7 +12577,7 @@
       "display_name": "Estudiantes"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T09:49:30Z",
       "stale": false
@@ -12368,7 +12612,7 @@
       "display_name": "Roma San Raffaele W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T09:47:52Z",
       "stale": false
@@ -12403,7 +12647,7 @@
       "display_name": "Vysoka"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T08:38:45Z",
       "stale": false
@@ -12438,7 +12682,7 @@
       "display_name": "Sporting CP W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T08:38:33Z",
       "stale": false
@@ -12473,7 +12717,7 @@
       "display_name": "Radenthein"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T07:38:25Z",
       "stale": false
@@ -12508,7 +12752,7 @@
       "display_name": "San Martino W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T07:37:46Z",
       "stale": false
@@ -12543,7 +12787,7 @@
       "display_name": "Campobasso W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T07:37:46Z",
       "stale": false
@@ -12578,7 +12822,7 @@
       "display_name": "San Giovanni W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T07:37:46Z",
       "stale": false
@@ -12613,7 +12857,7 @@
       "display_name": "SCM Craiova"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": "2026-10-28T07:37:29Z",
       "stale": false
@@ -12648,7 +12892,7 @@
       "display_name": "Brod na Savi W"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T06:38:41Z",
       "stale": false
@@ -12683,7 +12927,7 @@
       "display_name": "Alkar"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:27Z",
       "state_changed_at": "2026-10-28T06:37:46Z",
       "stale": false
@@ -12717,7 +12961,7 @@
       "display_name": "Support_O"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:57Z",
       "state_changed_at": null,
       "stale": false
@@ -12751,7 +12995,7 @@
       "display_name": "Guidonia Basketball Academy"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:39Z",
       "state_changed_at": null,
       "stale": false
@@ -12785,7 +13029,7 @@
       "display_name": "Roma Nord 2012"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-28T05:41:12Z",
       "state_changed_at": null,
       "stale": false
@@ -12819,7 +13063,7 @@
       "display_name": "Edilizia Innovativa CZ C.Baske"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-07T12:29:03Z",
       "state_changed_at": null,
       "stale": false
@@ -12854,7 +13098,7 @@
       "display_name": "New Haven Chargers"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-13T00:08:28Z",
       "state_changed_at": null,
       "stale": false
@@ -12867,10 +13111,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "17:00",
     "start_at": "2026-12-20T17:00:00Z",
@@ -12889,8 +13133,8 @@
       "display_name": "Army"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -12902,10 +13146,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "17:00",
     "start_at": "2026-12-20T17:00:00Z",
@@ -12924,8 +13168,8 @@
       "display_name": "Central Penn"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -12937,10 +13181,10 @@
     "league_code": "l1p3",
     "division_code": "d5wl",
     "league_name": "Usa: Ncaa",
-    "file_group": "ncaa",
+    "file_group": "usa",
     "status": "NS",
     "status_code": "scheduled",
-    "updated_at": "2026-12-17T06:08:24Z",
+    "updated_at": "2026-12-17T18:08:11Z",
     "start_date": "2026-12-20",
     "start_time": "17:00",
     "start_at": "2026-12-20T17:00:00Z",
@@ -12959,8 +13203,8 @@
       "display_name": "Siena"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
-      "updated_at": "2026-12-17T06:08:24Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T18:08:11Z",
       "state_changed_at": null,
       "stale": false
     },
@@ -12993,7 +13237,7 @@
       "display_name": "Sigma Favl Basket Viterbo"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-06T01:39:48Z",
       "state_changed_at": null,
       "stale": false
@@ -13027,7 +13271,7 @@
       "display_name": "CU.RI.S.S. BK. Istrana"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -13061,7 +13305,7 @@
       "display_name": "POL. Mogliano Veneto"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-31T20:49:39Z",
       "state_changed_at": null,
       "stale": false
@@ -13095,7 +13339,7 @@
       "display_name": "La POL. Casale"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -13129,7 +13373,7 @@
       "display_name": "Shoemakers Basket Monsummano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:42Z",
       "state_changed_at": null,
       "stale": false
@@ -13163,7 +13407,7 @@
       "display_name": "Basket Ponsacco"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
@@ -13197,7 +13441,7 @@
       "display_name": "Polisportiva Nicola Chimenti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
@@ -13231,7 +13475,7 @@
       "display_name": "Banini Ivano SRL Follonica"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:15Z",
       "state_changed_at": null,
       "stale": false
@@ -13265,7 +13509,7 @@
       "display_name": "Pall. Audax Carrara"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:06Z",
       "state_changed_at": null,
       "stale": false
@@ -13299,7 +13543,7 @@
       "display_name": "Devitalia Sport Pisa I.E.S."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:06Z",
       "state_changed_at": null,
       "stale": false
@@ -13333,7 +13577,7 @@
       "display_name": "Pall. Endas Pistoia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:56:06Z",
       "state_changed_at": null,
       "stale": false
@@ -13367,7 +13611,7 @@
       "display_name": "G.S. Folgore Fucecchio"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:57Z",
       "state_changed_at": null,
       "stale": false
@@ -13401,7 +13645,7 @@
       "display_name": "Fides P. Montevarchi"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:48Z",
       "state_changed_at": null,
       "stale": false
@@ -13435,7 +13679,7 @@
       "display_name": "Costone Siena Fides 1904"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:48Z",
       "state_changed_at": null,
       "stale": false
@@ -13469,7 +13713,7 @@
       "display_name": "Studio Arcadia Valdicornia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
@@ -13503,7 +13747,7 @@
       "display_name": "Vela Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
@@ -13537,7 +13781,7 @@
       "display_name": "Juve Pontedera"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:39Z",
       "state_changed_at": null,
       "stale": false
@@ -13571,7 +13815,7 @@
       "display_name": "Montespertoli Montesport"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:30Z",
       "state_changed_at": null,
       "stale": false
@@ -13605,7 +13849,7 @@
       "display_name": "Synergy Basket Valdarno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:30Z",
       "state_changed_at": null,
       "stale": false
@@ -13639,7 +13883,7 @@
       "display_name": "CEB Motor CUS Firenze"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:30Z",
       "state_changed_at": null,
       "stale": false
@@ -13673,7 +13917,7 @@
       "display_name": "Pall. Vigodarzere"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:21Z",
       "state_changed_at": null,
       "stale": false
@@ -13707,7 +13951,7 @@
       "display_name": "Sangio Wolves BK"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:12Z",
       "state_changed_at": null,
       "stale": false
@@ -13741,7 +13985,7 @@
       "display_name": "Virtus BK. Alto Garda"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:55:12Z",
       "state_changed_at": null,
       "stale": false
@@ -13775,7 +14019,7 @@
       "display_name": "A.S.A. Sporting Club"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:36Z",
       "state_changed_at": null,
       "stale": false
@@ -13809,7 +14053,7 @@
       "display_name": "Cagliari Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:54:00Z",
       "state_changed_at": null,
       "stale": false
@@ -13843,7 +14087,7 @@
       "display_name": "G.S.O. Elmas"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-16T06:19:51Z",
       "state_changed_at": null,
       "stale": false
@@ -13877,7 +14121,7 @@
       "display_name": "M.B.A. Alghero"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:51Z",
       "state_changed_at": null,
       "stale": false
@@ -13911,7 +14155,7 @@
       "display_name": "The White City Ostuni"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:53:42Z",
       "state_changed_at": null,
       "stale": false
@@ -13945,7 +14189,7 @@
       "display_name": "Spig Vikings Paruzzaro Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-06T09:49:12Z",
       "state_changed_at": null,
       "stale": false
@@ -13979,7 +14223,7 @@
       "display_name": "Acaja Basket Fossano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:52:12Z",
       "state_changed_at": null,
       "stale": false
@@ -14013,7 +14257,7 @@
       "display_name": "Gieffe SBA Asti"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-06T13:39:27Z",
       "state_changed_at": null,
       "stale": false
@@ -14047,7 +14291,7 @@
       "display_name": "Tumminelli Romana Milano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-06T06:49:03Z",
       "state_changed_at": null,
       "stale": false
@@ -14081,7 +14325,7 @@
       "display_name": "Basket Team Paullo 2.0"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:50:06Z",
       "state_changed_at": null,
       "stale": false
@@ -14115,7 +14359,7 @@
       "display_name": "Pall. Carugate"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:39Z",
       "state_changed_at": null,
       "stale": false
@@ -14149,7 +14393,7 @@
       "display_name": "Polisportiva Garegnano 1976"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:49:12Z",
       "state_changed_at": null,
       "stale": false
@@ -14183,7 +14427,7 @@
       "display_name": "Tumminelli Romana Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:54Z",
       "state_changed_at": null,
       "stale": false
@@ -14217,7 +14461,7 @@
       "display_name": "Tigers Milano"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:54Z",
       "state_changed_at": null,
       "stale": false
@@ -14251,7 +14495,7 @@
       "display_name": "PGS Auxilium S.S.D.R.L."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:27Z",
       "state_changed_at": null,
       "stale": false
@@ -14285,7 +14529,7 @@
       "display_name": "Tiger Roma"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:18Z",
       "state_changed_at": null,
       "stale": false
@@ -14319,7 +14563,7 @@
       "display_name": "S.R.N. Group S.R.L. Civatese"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:46:09Z",
       "state_changed_at": null,
       "stale": false
@@ -14353,7 +14597,7 @@
       "display_name": "Club Marino Lions"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:33Z",
       "state_changed_at": null,
       "stale": false
@@ -14387,7 +14631,7 @@
       "display_name": "Basket Pegaso"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:45:24Z",
       "state_changed_at": null,
       "stale": false
@@ -14421,7 +14665,7 @@
       "display_name": "BCC Pordenonese e Monsile"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:44:21Z",
       "state_changed_at": null,
       "stale": false
@@ -14455,7 +14699,7 @@
       "display_name": "Composite Technical Systems - "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:44:21Z",
       "state_changed_at": null,
       "stale": false
@@ -14489,7 +14733,7 @@
       "display_name": "IN Fieri San Lazzaro"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:43:54Z",
       "state_changed_at": null,
       "stale": false
@@ -14523,7 +14767,7 @@
       "display_name": "Molino Grassi Magik Basket PAR"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:43:00Z",
       "state_changed_at": null,
       "stale": false
@@ -14557,7 +14801,7 @@
       "display_name": "Progresso Happy Basket '07 CAS"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:43:00Z",
       "state_changed_at": null,
       "stale": false
@@ -14591,7 +14835,7 @@
       "display_name": "Diesel Tecnica Sala Consilina"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:13:30Z",
       "state_changed_at": null,
       "stale": false
@@ -14625,7 +14869,7 @@
       "display_name": "Pakito Party CSA 79"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:13:12Z",
       "state_changed_at": null,
       "stale": false
@@ -14659,7 +14903,7 @@
       "display_name": "Reginauto Pozzuoli"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-11T13:49:12Z",
       "state_changed_at": null,
       "stale": false
@@ -14693,7 +14937,7 @@
       "display_name": "Hyria Basketball "
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-02T18:09:39Z",
       "state_changed_at": null,
       "stale": false
@@ -14727,7 +14971,7 @@
       "display_name": "Farmacia Grassia Parete"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-13T21:25:15Z",
       "state_changed_at": null,
       "stale": false
@@ -14761,7 +15005,7 @@
       "display_name": "A.S.D. Basket Ymca Siderno"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:30Z",
       "state_changed_at": null,
       "stale": false
@@ -14795,7 +15039,7 @@
       "display_name": "G.S. Belvedere"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-22T08:41:03Z",
       "state_changed_at": null,
       "stale": false
@@ -14829,7 +15073,7 @@
       "display_name": "Astra Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T13:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -14863,7 +15107,7 @@
       "display_name": "CUS Ancona ASD"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-18T13:59:03Z",
       "state_changed_at": null,
       "stale": false
@@ -14897,7 +15141,7 @@
       "display_name": "Ježica"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-14T23:15:06Z",
       "state_changed_at": null,
       "stale": false
@@ -14931,7 +15175,7 @@
       "display_name": "הפועל כ\"ס כ. יאיר"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:17:00Z",
       "state_changed_at": null,
       "stale": false
@@ -14999,7 +15243,7 @@
       "display_name": "הפועל באר טוביה"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T11:02:10Z",
       "state_changed_at": null,
       "stale": false
@@ -15033,7 +15277,7 @@
       "display_name": "Soproni Darazsak Akadémia"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T07:48:30Z",
       "state_changed_at": null,
       "stale": false
@@ -15067,7 +15311,7 @@
       "display_name": "ETO Basket II."
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T07:48:24Z",
       "state_changed_at": null,
       "stale": false
@@ -15101,7 +15345,7 @@
       "display_name": "Royal Castors Braine"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T07:45:48Z",
       "state_changed_at": null,
       "stale": false
@@ -15135,7 +15379,7 @@
       "display_name": "Bree Basket"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T07:44:12Z",
       "state_changed_at": null,
       "stale": false
@@ -15169,7 +15413,7 @@
       "display_name": "Mercurius BBC Hoboken-Berchem"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-09T07:44:00Z",
       "state_changed_at": null,
       "stale": false
@@ -15203,7 +15447,7 @@
       "display_name": "SSV Buchholz"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:24:06Z",
       "state_changed_at": null,
       "stale": false
@@ -15237,7 +15481,7 @@
       "display_name": "Detmolder SV 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:16:00Z",
       "state_changed_at": null,
       "stale": false
@@ -15271,7 +15515,7 @@
       "display_name": "BG Buer"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:15:06Z",
       "state_changed_at": null,
       "stale": false
@@ -15305,7 +15549,7 @@
       "display_name": "RSV Borken 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:14:48Z",
       "state_changed_at": null,
       "stale": false
@@ -15339,7 +15583,7 @@
       "display_name": "LippeBaskets Werne 5"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:14:18Z",
       "state_changed_at": null,
       "stale": false
@@ -15373,7 +15617,7 @@
       "display_name": "TSV Viktoria Mülheim 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:42Z",
       "state_changed_at": null,
       "stale": false
@@ -15407,7 +15651,7 @@
       "display_name": "Altenessener TV 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:42Z",
       "state_changed_at": null,
       "stale": false
@@ -15441,7 +15685,7 @@
       "display_name": "TV Jahn Königshardt 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-26T12:03:12Z",
       "state_changed_at": null,
       "stale": false
@@ -15475,7 +15719,7 @@
       "display_name": "GW Vernum"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:36Z",
       "state_changed_at": null,
       "stale": false
@@ -15509,7 +15753,7 @@
       "display_name": "VT Kempen 1859 e.V. - 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T08:53:42Z",
       "state_changed_at": null,
       "stale": false
@@ -15543,7 +15787,7 @@
       "display_name": "Willicher TV 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:30Z",
       "state_changed_at": null,
       "stale": false
@@ -15577,7 +15821,7 @@
       "display_name": "TV Grafenberg 1888 e.V. 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:25Z",
       "state_changed_at": null,
       "stale": false
@@ -15611,7 +15855,7 @@
       "display_name": "Mülheimer TG 56er Bären"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:13:06Z",
       "state_changed_at": null,
       "stale": false
@@ -15645,7 +15889,7 @@
       "display_name": "Lions Sports-Club Bonn"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:06:52Z",
       "state_changed_at": null,
       "stale": false
@@ -15679,7 +15923,7 @@
       "display_name": "FC Schalke 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:44:25Z",
       "state_changed_at": null,
       "stale": false
@@ -15713,7 +15957,7 @@
       "display_name": "TV Emsdetten"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:06:16Z",
       "state_changed_at": null,
       "stale": false
@@ -15747,7 +15991,7 @@
       "display_name": "DJK Adler Bottrop"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:06:16Z",
       "state_changed_at": null,
       "stale": false
@@ -15781,7 +16025,7 @@
       "display_name": "BG Niederrhein"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T07:33:19Z",
       "state_changed_at": null,
       "stale": false
@@ -15815,7 +16059,7 @@
       "display_name": "SV Alte Freunde Düsseldorf 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:06:05Z",
       "state_changed_at": null,
       "stale": false
@@ -15849,7 +16093,7 @@
       "display_name": "ART Düsseldorf 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-08T17:14:07Z",
       "state_changed_at": null,
       "stale": false
@@ -15883,7 +16127,7 @@
       "display_name": "DJK Frankenberg 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:05:41Z",
       "state_changed_at": null,
       "stale": false
@@ -15917,7 +16161,7 @@
       "display_name": "ETG Recklinghausen"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:05:16Z",
       "state_changed_at": null,
       "stale": false
@@ -15951,7 +16195,7 @@
       "display_name": "TV Gladbeck"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:05:16Z",
       "state_changed_at": null,
       "stale": false
@@ -15985,7 +16229,7 @@
       "display_name": "Schwerter TS"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-11-28T22:15:57Z",
       "state_changed_at": null,
       "stale": false
@@ -16019,7 +16263,7 @@
       "display_name": "Altenessener TV 3"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-12-01T11:03:27Z",
       "state_changed_at": null,
       "stale": false
@@ -16053,7 +16297,7 @@
       "display_name": "VfL Merkur Kleve"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:04:28Z",
       "state_changed_at": null,
       "stale": false
@@ -16087,7 +16331,7 @@
       "display_name": "Sportclub Krefeld 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:04:28Z",
       "state_changed_at": null,
       "stale": false
@@ -16121,7 +16365,7 @@
       "display_name": "Post-SV Bonn"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-23T09:15:19Z",
       "state_changed_at": null,
       "stale": false
@@ -16155,7 +16399,7 @@
       "display_name": "DJK Frankenberg 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:04:05Z",
       "state_changed_at": null,
       "stale": false
@@ -16189,7 +16433,7 @@
       "display_name": "SC G-W Paderborn 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:58Z",
       "state_changed_at": null,
       "stale": false
@@ -16223,7 +16467,7 @@
       "display_name": "Witten Baskets"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:52Z",
       "state_changed_at": null,
       "stale": false
@@ -16257,7 +16501,7 @@
       "display_name": "VfL Merkur Kleve"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:46Z",
       "state_changed_at": null,
       "stale": false
@@ -16291,7 +16535,7 @@
       "display_name": "Talents BonnRhöndorf 4"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:35Z",
       "state_changed_at": null,
       "stale": false
@@ -16325,7 +16569,7 @@
       "display_name": "DJK Südwest Köln 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:35Z",
       "state_changed_at": null,
       "stale": false
@@ -16359,7 +16603,7 @@
       "display_name": "TG Herford"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:28Z",
       "state_changed_at": null,
       "stale": false
@@ -16393,7 +16637,7 @@
       "display_name": "S.C. Union Lüdinghausen"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:22Z",
       "state_changed_at": null,
       "stale": false
@@ -16427,7 +16671,7 @@
       "display_name": "TVE Dortmund Barop 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:16Z",
       "state_changed_at": null,
       "stale": false
@@ -16461,7 +16705,7 @@
       "display_name": "TV Dortmund Mengede"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T22:03:16Z",
       "state_changed_at": null,
       "stale": false
@@ -16495,7 +16739,7 @@
       "display_name": "BG Bonn 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:56:48Z",
       "state_changed_at": null,
       "stale": false
@@ -16529,7 +16773,7 @@
       "display_name": "DJK TUSA Düsseldorf"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:56:42Z",
       "state_changed_at": null,
       "stale": false
@@ -16563,7 +16807,7 @@
       "display_name": "Heeßeler SV"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:53:30Z",
       "state_changed_at": null,
       "stale": false
@@ -16597,7 +16841,7 @@
       "display_name": "VfL Stade III"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:53:06Z",
       "state_changed_at": null,
       "stale": false
@@ -16631,7 +16875,7 @@
       "display_name": "TSG Lollar 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:44:51Z",
       "state_changed_at": null,
       "stale": false
@@ -16665,7 +16909,7 @@
       "display_name": "TSV Klein-Linden 1"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-24T10:45:12Z",
       "state_changed_at": null,
       "stale": false
@@ -16699,7 +16943,7 @@
       "display_name": "ESV Flügelrad Nürnberg 1"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:43:56Z",
       "state_changed_at": null,
       "stale": false
@@ -16733,7 +16977,7 @@
       "display_name": "TB 1888 Erlangen 2"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:43:56Z",
       "state_changed_at": null,
       "stale": false
@@ -16767,7 +17011,7 @@
       "display_name": "TG Nürtingen"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:43:09Z",
       "state_changed_at": null,
       "stale": false
@@ -16801,7 +17045,7 @@
       "display_name": "TSV Dreieichenhain"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:36:54Z",
       "state_changed_at": null,
       "stale": false
@@ -16835,7 +17079,7 @@
       "display_name": "TV Babenhausen"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:33:01Z",
       "state_changed_at": null,
       "stale": false
@@ -16869,7 +17113,7 @@
       "display_name": "BSW Sixers"
     },
     "freshness": {
-      "last_fetch_at": "2026-12-17T07:29:54Z",
+      "last_fetch_at": "2026-12-17T18:17:23Z",
       "updated_at": "2026-10-08T21:25:07Z",
       "state_changed_at": null,
       "stale": false
@@ -17110,6 +17354,76 @@
       "last_fetch_at": "2026-12-17T07:29:54Z",
       "updated_at": "2026-10-08T21:14:00Z",
       "state_changed_at": null,
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "m2qi7z",
+    "sport": "basketball",
+    "league_code": "lz2g",
+    "division_code": null,
+    "league_name": "Usa: Nba G League - Additional Match",
+    "file_group": "usa",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "17:00",
+    "start_at": "2026-12-20T17:00:00Z",
+    "original_start_at": "2026-12-20T17:00:00Z",
+    "start_changed_at": null,
+    "rescheduled": false,
+    "schedule_tracked_since": "2026-12-17T12:08:19Z",
+    "home_team": {
+      "code": "t1gr7",
+      "name": "Salt Lake City Stars",
+      "display_name": "Salt Lake City Stars"
+    },
+    "away_team": {
+      "code": "t1glx",
+      "name": "Raptors 905",
+      "display_name": "Raptors 905"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-12-17T12:08:19Z",
+      "stale": false
+    },
+    "has_box_score": false
+  },
+  {
+    "code": "mn7pc",
+    "sport": "basketball",
+    "league_code": "l1oz",
+    "division_code": "d36u",
+    "league_name": "Bosnia And Herzegovina: Prvenstvo Bih",
+    "file_group": "bosnia_and_herzegovina",
+    "status": "NS",
+    "status_code": "scheduled",
+    "updated_at": "2026-12-17T12:08:19Z",
+    "start_date": "2026-12-20",
+    "start_time": "17:00",
+    "start_at": "2026-12-20T17:00:00Z",
+    "original_start_at": null,
+    "start_changed_at": "2026-12-17T12:08:19Z",
+    "rescheduled": true,
+    "schedule_tracked_since": "2026-12-15T15:37:21Z",
+    "home_team": {
+      "code": "tlxv",
+      "name": "Zrinjski Mostar",
+      "display_name": "Zrinjski Mostar"
+    },
+    "away_team": {
+      "code": "tnoi",
+      "name": "Sloboda Tuzla",
+      "display_name": "Sloboda Tuzla"
+    },
+    "freshness": {
+      "last_fetch_at": "2026-12-17T18:17:23Z",
+      "updated_at": "2026-12-17T12:08:19Z",
+      "state_changed_at": "2026-10-28T04:01:48Z",
       "stale": false
     },
     "has_box_score": false

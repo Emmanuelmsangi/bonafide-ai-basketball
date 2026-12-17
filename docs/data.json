@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T01:44:13.337019-06:00",
+  "generated_at": "2026-12-17T12:17:34.912360-06:00",
   "date": "2026-12-17",
   "forecast_window_days": 3,
-  "fixtures_found": 1781,
+  "fixtures_found": 1790,
   "fixtures_analyzed": 5,
   "teams_with_form": 34,
   "api_requests_used": 5,
-  "recent_matches_loaded": 3115,
+  "recent_matches_loaded": 3124,
   "picks": [
     {
       "game_id": "moan0",
@@ -791,6 +791,15 @@
       "matches_loaded": 13,
       "completed_matches": 0,
       "upcoming_fixtures": 7,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Nba G League - Additional Match",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 6,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -2191,8 +2200,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie B Interregionale - Girone D",
-      "matches_loaded": 4,
+      "league": "Albania: Superliga",
+      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2200,8 +2209,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Albania: Superliga",
-      "matches_loaded": 3,
+      "league": "Italy: Serie B Interregionale - Girone D",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -3874,6 +3883,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Israel: Liga Alef - Center",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Germany: Herren Bezirksliga A - Hamburg",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -3957,6 +3975,15 @@
     {
       "league": "Italy: Serie B Femminile Sardegna",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Serbia: First League",
+      "matches_loaded": 9,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4146,6 +4173,15 @@
     {
       "league": "Germany: Damen Oberliga - Berlin",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Bosnia And Herzegovina: Prvenstvo Bih",
+      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -5845,15 +5881,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef - Center",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Oberliga Herren - Thüringen",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -5917,15 +5944,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Serbia: First League",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Bezirksliga Chemnitz Vorrunde A - Sachsen, Chemnitz",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -5946,15 +5964,6 @@
     {
       "league": "Russia: Winline Basket Cup",
       "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Bosnia And Herzegovina: Prvenstvo Bih",
-      "matches_loaded": 2,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
