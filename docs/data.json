@@ -1,116 +1,13 @@
 {
-  "generated_at": "2026-12-17T12:17:34.912360-06:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T11:32:58.308535-06:00",
+  "date": "2026-12-18",
   "forecast_window_days": 3,
-  "fixtures_found": 1790,
+  "fixtures_found": 1729,
   "fixtures_analyzed": 5,
   "teams_with_form": 34,
   "api_requests_used": 5,
-  "recent_matches_loaded": 3124,
+  "recent_matches_loaded": 3346,
   "picks": [
-    {
-      "game_id": "moan0",
-      "date": "2026-12-18T02:00:00Z",
-      "local_date": "2026-12-17",
-      "league": "Usa: Nba",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks",
-      "winner_pick": "Home",
-      "winner": "Denver Nuggets",
-      "home_win_probability": 63.1,
-      "away_win_probability": 36.9,
-      "confidence": 63.1,
-      "projected_home_points": 109.7,
-      "projected_away_points": 106.9,
-      "projected_total_points": 216.6,
-      "over_under": {
-        "game_total": {
-          "projection": 216.6,
-          "over_if_line_at_or_below": 210.1,
-          "under_if_line_at_or_above": 223.1,
-          "no_bet_between": [
-            210.1,
-            223.1
-          ],
-          "buffer": 6.5,
-          "sample": 11
-        },
-        "home_team_total": {
-          "projection": 109.7,
-          "over_if_line_at_or_below": 106.7,
-          "under_if_line_at_or_above": 112.7,
-          "no_bet_between": [
-            106.7,
-            112.7
-          ],
-          "buffer": 3.0,
-          "sample": 6
-        },
-        "away_team_total": {
-          "projection": 106.9,
-          "over_if_line_at_or_below": 101.5,
-          "under_if_line_at_or_above": 112.3,
-          "no_bet_between": [
-            101.5,
-            112.3
-          ],
-          "buffer": 5.4,
-          "sample": 5
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Q2 winner",
-        "pick": "Away",
-        "confidence": 86.6,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 55.4,
-          "away_probability": 44.6,
-          "confidence": 55.4,
-          "projected_home_points": 27.5,
-          "projected_away_points": 27.1,
-          "home_sample": 6,
-          "away_sample": 5
-        },
-        "Q2": {
-          "pick": "Away",
-          "home_probability": 13.4,
-          "away_probability": 86.6,
-          "confidence": 86.6,
-          "projected_home_points": 24.5,
-          "projected_away_points": 28.2,
-          "home_sample": 6,
-          "away_sample": 5
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 54.7,
-          "away_probability": 45.3,
-          "confidence": 54.7,
-          "projected_home_points": 29.2,
-          "projected_away_points": 28.8,
-          "home_sample": 6,
-          "away_sample": 5
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 27.2,
-          "away_probability": 72.8,
-          "confidence": 72.8,
-          "projected_home_points": 24.7,
-          "projected_away_points": 26.7,
-          "home_sample": 6,
-          "away_sample": 5
-        }
-      },
-      "home_last7": 6,
-      "away_last7": 5,
-      "status": "pending"
-    },
     {
       "game_id": "moanl",
       "date": "2026-12-20T23:00:00Z",
@@ -211,6 +108,109 @@
         }
       },
       "home_last7": 7,
+      "away_last7": 7,
+      "status": "pending"
+    },
+    {
+      "game_id": "moanm",
+      "date": "2026-12-21T00:00:00Z",
+      "local_date": "2026-12-20",
+      "league": "Usa: Nba",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "Atlanta Hawks",
+      "home_win_probability": 90.3,
+      "away_win_probability": 9.7,
+      "confidence": 90.3,
+      "projected_home_points": 116.4,
+      "projected_away_points": 104.8,
+      "projected_total_points": 221.2,
+      "over_under": {
+        "game_total": {
+          "projection": 221.2,
+          "over_if_line_at_or_below": 214.1,
+          "under_if_line_at_or_above": 228.3,
+          "no_bet_between": [
+            214.1,
+            228.3
+          ],
+          "buffer": 7.1,
+          "sample": 12
+        },
+        "home_team_total": {
+          "projection": 116.4,
+          "over_if_line_at_or_below": 111.0,
+          "under_if_line_at_or_above": 121.8,
+          "no_bet_between": [
+            111.0,
+            121.8
+          ],
+          "buffer": 5.4,
+          "sample": 5
+        },
+        "away_team_total": {
+          "projection": 104.8,
+          "over_if_line_at_or_below": 101.8,
+          "under_if_line_at_or_above": 107.8,
+          "no_bet_between": [
+            101.8,
+            107.8
+          ],
+          "buffer": 3.0,
+          "sample": 7
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 90.3,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 65.3,
+          "away_probability": 34.7,
+          "confidence": 65.3,
+          "projected_home_points": 28.7,
+          "projected_away_points": 27.4,
+          "home_sample": 5,
+          "away_sample": 7
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 61.3,
+          "away_probability": 38.7,
+          "confidence": 61.3,
+          "projected_home_points": 28.6,
+          "projected_away_points": 27.7,
+          "home_sample": 5,
+          "away_sample": 7
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 45.3,
+          "away_probability": 54.7,
+          "confidence": 54.7,
+          "projected_home_points": 28.2,
+          "projected_away_points": 28.6,
+          "home_sample": 5,
+          "away_sample": 7
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 74.6,
+          "away_probability": 25.4,
+          "confidence": 74.6,
+          "projected_home_points": 27.0,
+          "projected_away_points": 24.9,
+          "home_sample": 5,
+          "away_sample": 7
+        }
+      },
+      "home_last7": 5,
       "away_last7": 7,
       "status": "pending"
     },
@@ -421,140 +421,158 @@
       "status": "pending"
     },
     {
-      "game_id": "moand",
-      "date": "2026-12-19T23:00:00Z",
-      "local_date": "2026-12-19",
+      "game_id": "moanp",
+      "date": "2026-12-21T01:00:00Z",
+      "local_date": "2026-12-20",
       "league": "Usa: Nba",
-      "home": "Charlotte Hornets",
-      "away": "Portland Trail Blazers",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
       "winner_pick": "Home",
-      "winner": "Charlotte Hornets",
-      "home_win_probability": 66.9,
-      "away_win_probability": 33.1,
-      "confidence": 66.9,
-      "projected_home_points": 111.8,
-      "projected_away_points": 108.2,
-      "projected_total_points": 220.0,
+      "winner": "Milwaukee Bucks",
+      "home_win_probability": 80.1,
+      "away_win_probability": 19.9,
+      "confidence": 80.1,
+      "projected_home_points": 114.2,
+      "projected_away_points": 107.0,
+      "projected_total_points": 221.2,
       "over_under": {
         "game_total": {
-          "projection": 220.0,
-          "over_if_line_at_or_below": 215.0,
-          "under_if_line_at_or_above": 225.0,
+          "projection": 221.2,
+          "over_if_line_at_or_below": 214.0,
+          "under_if_line_at_or_above": 228.4,
           "no_bet_between": [
-            215.0,
-            225.0
+            214.0,
+            228.4
           ],
-          "buffer": 5.0,
+          "buffer": 7.2,
           "sample": 13
         },
         "home_team_total": {
-          "projection": 111.8,
-          "over_if_line_at_or_below": 108.8,
-          "under_if_line_at_or_above": 114.8,
+          "projection": 114.2,
+          "over_if_line_at_or_below": 110.2,
+          "under_if_line_at_or_above": 118.2,
           "no_bet_between": [
-            108.8,
-            114.8
+            110.2,
+            118.2
           ],
-          "buffer": 3.0,
-          "sample": 6
+          "buffer": 4.0,
+          "sample": 7
         },
         "away_team_total": {
-          "projection": 108.2,
-          "over_if_line_at_or_below": 104.9,
-          "under_if_line_at_or_above": 111.5,
+          "projection": 107.0,
+          "over_if_line_at_or_below": 102.1,
+          "under_if_line_at_or_above": 111.9,
           "no_bet_between": [
-            104.9,
-            111.5
+            102.1,
+            111.9
           ],
-          "buffer": 3.3,
-          "sample": 7
+          "buffer": 4.9,
+          "sample": 6
         }
       },
       "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
       "best_market": {
-        "type": "Q4 winner",
-        "pick": "Away",
-        "confidence": 78.8,
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 80.1,
         "label": "STRONG MODEL LEAN"
       },
       "quarter_outlook": {
         "Q1": {
           "pick": "Away",
-          "home_probability": 36.5,
-          "away_probability": 63.5,
-          "confidence": 63.5,
-          "projected_home_points": 26.5,
-          "projected_away_points": 27.5,
-          "home_sample": 6,
-          "away_sample": 7
+          "home_probability": 46.1,
+          "away_probability": 53.9,
+          "confidence": 53.9,
+          "projected_home_points": 27.4,
+          "projected_away_points": 27.7,
+          "home_sample": 7,
+          "away_sample": 6
         },
         "Q2": {
-          "pick": "Away",
-          "home_probability": 39.9,
-          "away_probability": 60.1,
-          "confidence": 60.1,
-          "projected_home_points": 28.7,
-          "projected_away_points": 29.5,
-          "home_sample": 6,
-          "away_sample": 7
+          "pick": "Home",
+          "home_probability": 52.8,
+          "away_probability": 47.2,
+          "confidence": 52.8,
+          "projected_home_points": 27.5,
+          "projected_away_points": 27.3,
+          "home_sample": 7,
+          "away_sample": 6
         },
         "Q3": {
           "pick": "Home",
-          "home_probability": 55.2,
-          "away_probability": 44.8,
-          "confidence": 55.2,
-          "projected_home_points": 26.8,
-          "projected_away_points": 26.4,
-          "home_sample": 6,
-          "away_sample": 7
+          "home_probability": 69.7,
+          "away_probability": 30.3,
+          "confidence": 69.7,
+          "projected_home_points": 29.5,
+          "projected_away_points": 27.9,
+          "home_sample": 7,
+          "away_sample": 6
         },
         "Q4": {
           "pick": "Away",
-          "home_probability": 21.2,
-          "away_probability": 78.8,
-          "confidence": 78.8,
-          "projected_home_points": 26.0,
-          "projected_away_points": 28.6,
-          "home_sample": 6,
-          "away_sample": 7
+          "home_probability": 26.2,
+          "away_probability": 73.8,
+          "confidence": 73.8,
+          "projected_home_points": 25.9,
+          "projected_away_points": 28.0,
+          "home_sample": 7,
+          "away_sample": 6
         }
       },
-      "home_last7": 6,
-      "away_last7": 7,
+      "home_last7": 7,
+      "away_last7": 6,
       "status": "pending"
     }
   ],
   "league_coverage": [
     {
       "league": "Usa: Nba",
-      "matches_loaded": 153,
+      "matches_loaded": 158,
       "completed_matches": 98,
-      "upcoming_fixtures": 7,
+      "upcoming_fixtures": 11,
       "teams_with_form": 30,
-      "eligible_fixtures": 7,
+      "eligible_fixtures": 11,
       "selected_picks": 5
     },
     {
       "league": "Usa: Ncaa Women",
-      "matches_loaded": 325,
+      "matches_loaded": 371,
       "completed_matches": 0,
-      "upcoming_fixtures": 167,
+      "upcoming_fixtures": 189,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Usa: Ncaa",
-      "matches_loaded": 303,
+      "matches_loaded": 342,
       "completed_matches": 0,
-      "upcoming_fixtures": 116,
+      "upcoming_fixtures": 151,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie A2",
-      "matches_loaded": 20,
+      "league": "China: Cba",
+      "matches_loaded": 28,
+      "completed_matches": 0,
+      "upcoming_fixtures": 12,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Brazil: Nbb",
+      "matches_loaded": 21,
+      "completed_matches": 0,
+      "upcoming_fixtures": 11,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Nba G League - Additional Match",
+      "matches_loaded": 10,
       "completed_matches": 0,
       "upcoming_fixtures": 10,
       "teams_with_form": 0,
@@ -562,7 +580,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Europe: Euroleague",
+      "league": "Italy: Serie A2",
       "matches_loaded": 20,
       "completed_matches": 0,
       "upcoming_fixtures": 10,
@@ -589,35 +607,8 @@
       "selected_picks": 0
     },
     {
-      "league": "China: Cba",
-      "matches_loaded": 23,
-      "completed_matches": 0,
-      "upcoming_fixtures": 9,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Spain: Tercera FEB - E-B",
-      "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 8,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Brazil: Nbb",
-      "matches_loaded": 15,
-      "completed_matches": 0,
-      "upcoming_fixtures": 8,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Russia: High League",
-      "matches_loaded": 8,
+      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 8,
       "teams_with_form": 0,
@@ -625,10 +616,10 @@
       "selected_picks": 0
     },
     {
-      "league": "Lithuania: Nkl",
-      "matches_loaded": 9,
+      "league": "Italy: Divisione Regionale 2 Toscana - Girone C",
+      "matches_loaded": 7,
       "completed_matches": 0,
-      "upcoming_fixtures": 8,
+      "upcoming_fixtures": 7,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -652,15 +643,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone L",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 1 Lombardia - Girone C",
       "matches_loaded": 7,
       "completed_matches": 0,
@@ -670,26 +652,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud B",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Toscana - Girone A",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Lombardia - Girone A",
-      "matches_loaded": 9,
+      "league": "Spain: Tercera FEB - E-B",
+      "matches_loaded": 11,
       "completed_matches": 0,
       "upcoming_fixtures": 7,
       "teams_with_form": 0,
@@ -726,15 +690,6 @@
     {
       "league": "Czech Republic: 1. Liga",
       "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Lombardia - Girone G",
-      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 7,
       "teams_with_form": 0,
@@ -787,16 +742,16 @@
       "selected_picks": 0
     },
     {
-      "league": "Russia: Super League",
-      "matches_loaded": 13,
+      "league": "Russia: High League Women",
+      "matches_loaded": 10,
       "completed_matches": 0,
-      "upcoming_fixtures": 7,
+      "upcoming_fixtures": 6,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Usa: Nba G League - Additional Match",
+      "league": "Europe: Admiralbet Aba League",
       "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
@@ -805,8 +760,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Russia: High League Women",
-      "matches_loaded": 7,
+      "league": "Iran: Super League",
+      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -834,6 +789,15 @@
     {
       "league": "Italy: Divisione Regionale 1 Piemonte - Girone B",
       "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 6,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Toscana - Girone A",
+      "matches_loaded": 9,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -877,6 +841,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Serie C Femminile Lombardia - Girone A",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 6,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 1 Veneto - Gir. NORD",
       "matches_loaded": 6,
       "completed_matches": 0,
@@ -904,15 +877,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Toscana - Girone C",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 6,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 1 Friuli Venezia Giulia - GIRONE EST",
       "matches_loaded": 6,
       "completed_matches": 0,
@@ -931,26 +895,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef Women - Center",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 6,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: 1.Regionalliga Herren - Nordrhein-Westfalen",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 6,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone D",
-      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -976,8 +922,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Iceland: Premier League",
-      "matches_loaded": 6,
+      "league": "Europe: Euroleague",
+      "matches_loaded": 20,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -985,16 +931,34 @@
       "selected_picks": 0
     },
     {
-      "league": "Iran: Super League",
-      "matches_loaded": 6,
+      "league": "Italy: Divisione Regionale 3 Marche - Gir.A",
+      "matches_loaded": 9,
       "completed_matches": 0,
-      "upcoming_fixtures": 6,
+      "upcoming_fixtures": 5,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 1 Toscana - Girone A",
+      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud A",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Super League",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Hungary: Férfi NB I. B - Zöld",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
@@ -1003,8 +967,26 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Promozione Femminile Lombardia - Girone B",
-      "matches_loaded": 6,
+      "league": "Saudi Arabia: Premier League",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Montenegro: Prva A Liga",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Portugal: Lfb Women",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1048,17 +1030,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Lazio - Girone G",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 4 Lombardia - Girone M",
-      "matches_loaded": 6,
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone L",
+      "matches_loaded": 8,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1084,17 +1057,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: 1. Kreisliga Essen - Nordrhein-Westfalen, Kreis Essen",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Admiralbet Aba League",
-      "matches_loaded": 5,
+      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud B",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1111,35 +1075,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Croatia: Premijer Liga Women",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Spain: Tercera FEB - E-A",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Spain: Tercera FEB - C-A",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Toscana - Girone B",
-      "matches_loaded": 8,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1174,26 +1111,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Croatia: Premijer Liga",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 1 Friuli Venezia Giulia - GIRONE OVEST",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 05 Herren - Nordrhein-Westfalen",
-      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1273,17 +1192,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Artzit Women - Center",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Artzit Women - North",
-      "matches_loaded": 6,
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone D",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1300,62 +1210,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Lombardia - Girone I",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone C",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone B",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Friuli Venezia Giulia - GIRONE PN",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Piemonte - Girone C",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Lithuania: RKL B divizionas - B grupė",
       "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "China: Wcba Women",
-      "matches_loaded": 14,
       "completed_matches": 0,
       "upcoming_fixtures": 5,
       "teams_with_form": 0,
@@ -1372,19 +1228,136 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Artzit Women - South",
-      "matches_loaded": 6,
+      "league": "Argentina: Liga A",
+      "matches_loaded": 12,
       "completed_matches": 0,
-      "upcoming_fixtures": 5,
+      "upcoming_fixtures": 4,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef Women - Sharon",
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone F",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone D",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone E",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone C",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone F",
       "matches_loaded": 5,
       "completed_matches": 0,
-      "upcoming_fixtures": 5,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Campania - Girone B",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Spain: Liga Femenina Challenge",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Lazio - Girone H",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Piemonte - Girone D",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Wbl Women",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Serbia: First League",
+      "matches_loaded": 12,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "China: Wcba Women",
+      "matches_loaded": 15,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -1399,8 +1372,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Piemonte - Girone C",
-      "matches_loaded": 6,
+      "league": "Italy: Divisione Regionale 1 Toscana - Girone A",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1409,6 +1382,15 @@
     },
     {
       "league": "Italy: Divisione Regionale 2 Sicilia - Girone B",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Lazio - Girone G",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
@@ -1453,8 +1435,26 @@
       "selected_picks": 0
     },
     {
+      "league": "Germany: 1. Kreisliga Essen - Nordrhein-Westfalen, Kreis Essen",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Spain: Tercera FEB - A-B",
       "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Croatia: Premijer Liga Women",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1471,25 +1471,7 @@
       "selected_picks": 0
     },
     {
-      "league": "France: Lnb",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Piemonte - Girone D",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone E",
+      "league": "Spain: Tercera FEB - C-A",
       "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
@@ -1525,6 +1507,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 2 Toscana - Girone B",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 1 Lazio - Girone C",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -1552,26 +1543,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie C Umbria - Conference G",
-      "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Montenegro: Prva A Liga",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud A",
-      "matches_loaded": 6,
+      "league": "Croatia: Premijer Liga",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1606,24 +1579,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Belgium: 1e Landelijke Heren",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 10 Herren - Nordrhein-Westfalen",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Serie C Femminile Lombardia - Girone B",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -1635,15 +1590,6 @@
     {
       "league": "Portugal: Proliga",
       "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Umbria - Girone A",
-      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1669,25 +1615,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Lebanon: Division 1",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Promozione Femminile Lombardia - Girone A",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Belgium: 1e Prov. Heren West-Vlaanderen",
       "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
@@ -1750,15 +1678,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie C Piemonte - Girone A",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Spain: Liga Femenina Women",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -1786,8 +1705,17 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Lombardia - Girone H",
+      "league": "Italy: Divisione Regionale 3 Lombardia - Girone I",
       "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone B",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1804,17 +1732,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Marche - Gir.A",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Hungary: Férfi NB I. B - Zöld",
-      "matches_loaded": 4,
+      "league": "Italy: Divisione Regionale 2 Piemonte - Girone C",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -1823,15 +1742,6 @@
     },
     {
       "league": "United Kingdom: Slb",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 08 Herren - Nordrhein-Westfalen",
       "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
@@ -1849,46 +1759,181 @@
       "selected_picks": 0
     },
     {
-      "league": "Latvia: NBL - Rietumi",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 1.třída (Praha) žen",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Kazakhstan: Higher League",
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone G",
       "matches_loaded": 8,
       "completed_matches": 0,
-      "upcoming_fixtures": 4,
+      "upcoming_fixtures": 3,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef Women - North",
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone C",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone A",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Toscana - Girone E",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Piemonte - Girone A",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Campania - Girone A",
       "matches_loaded": 5,
       "completed_matches": 0,
-      "upcoming_fixtures": 4,
+      "upcoming_fixtures": 3,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef Women - South",
+      "league": "Italy: Divisione Regionale 3 Sicilia - Girone A",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Marche - Gir.B",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE PN",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Campania - Girone B",
       "matches_loaded": 4,
       "completed_matches": 0,
-      "upcoming_fixtures": 4,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga Paderborn - Nordrhein-Westfalen, Kreis Paderborn",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Friuli Venezia Giulia",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Iceland: Premier League Women",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Nord",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Super League Women",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Poland: Basket Liga",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: Zbl Women",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Belarus: Premier League Women - Winners Stage",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Malaysia: MBL",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Argentina: Liga Argentina",
+      "matches_loaded": 15,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -1903,25 +1948,25 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 3 Piemonte - Girone C",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Promozione Femminile Lombardia - Girone B",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 3 Toscana - Girone A",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Toscana - Girone E",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Piemonte - Girone A",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
@@ -1957,35 +2002,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone C",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 4 Lombardia - Girone O",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Lazio - Girone C",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone NORD",
-      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2013,15 +2031,6 @@
     {
       "league": "Italy: Serie C Femminile Lazio - Girone A",
       "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga Paderborn - Nordrhein-Westfalen, Kreis Paderborn",
-      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2074,8 +2083,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Campania - Girone B",
-      "matches_loaded": 5,
+      "league": "France: Lnb",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2119,24 +2128,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Liguria - Girone B",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Regionsliga Herren OL/OF - Niedersachsen, Region Oldenburg",
       "matches_loaded": 5,
       "completed_matches": 0,
@@ -2155,15 +2146,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie C Campania - Division I",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 3 Lazio - Girone A",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -2173,26 +2155,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Puglia - Girone A",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 2 Campania - Girone A",
       "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Lazio - Girone B",
-      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2236,26 +2200,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Bbl",
       "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Portugal: Lfb Women",
-      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2272,34 +2218,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Toscana - Girone D",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Hungary: Női Amatőr NB I. - Fehér",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga Herren - Nordrhein-Westfalen, Kreis Niederrhein",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga Vorrunde D/NE - Nordrhein-Westfalen, Kreis Düsseldorf",
+      "league": "Italy: Divisione Regionale 3 Lombardia - Girone G",
       "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
@@ -2308,17 +2227,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: 1. Kreisliga Herren - Nordrhein-Westfalen, Kreis Bonn",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 1 Damen - Vorrundengruppe A - Nordrhein-Westfalen",
-      "matches_loaded": 3,
+      "league": "Belgium: 1e Landelijke Heren",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2335,8 +2245,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Bezirksliga 01 Herren - Nordrhein-Westfalen",
-      "matches_loaded": 5,
+      "league": "Germany: Bezirksliga 10 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2362,8 +2272,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Uruguay: Liga Uruguaya",
-      "matches_loaded": 8,
+      "league": "Italy: Divisione Regionale 2 Umbria - Girone A",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2382,6 +2292,15 @@
     {
       "league": "Spain: Tercera FEB - B-A",
       "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lebanon: Division 1",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2418,6 +2337,15 @@
     {
       "league": "Belgium: 3e Prov. Heren West-Vlaanderen - A",
       "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Belgium: 1e Prov. Heren West-Vlaanderen",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2479,15 +2407,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Spain: Liga Femenina Challenge",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Sweden: Herrar Division 3 Westra",
       "matches_loaded": 3,
       "completed_matches": 0,
@@ -2508,6 +2427,15 @@
     {
       "league": "Germany: Landesliga Herren 1 - Niedersachsen",
       "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Piemonte - Girone A",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2542,60 +2470,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Lazio - Girone H",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Slovakia: Extraliga",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone A",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Marche - Gir.A",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Marche - Gir.B",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone F",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Serie C Femminile Emilia Romagna - Girone D",
       "matches_loaded": 5,
       "completed_matches": 0,
@@ -2605,26 +2479,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone D",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: 2. Kreisliga Herren Grp. A - Nordrhein-Westfalen, Kreis Bonn",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga Herren Halle - Sachsen-Anhalt",
-      "matches_loaded": 3,
+      "league": "Germany: Bezirksliga 08 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -2659,7 +2515,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Czech Republic: Přebor (Praha) žen",
+      "league": "Latvia: NBL - Rietumi",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
@@ -2677,24 +2533,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Czech Republic: 2.třída A (Praha)",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "France: Espoirs U21",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Finland: I Divisioona A",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -2704,80 +2542,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Hungary: Férfi NB I. B - Piros",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone G",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone H",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 4 Lombardia - Girone N",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie B Nazionale - Girone B",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Emilia Romagna - Girone A",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 2.třída B (Praha)",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Chile: Lnb - Clausura - Play Offs",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Argentina: Liga A",
-      "matches_loaded": 10,
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -2786,6 +2552,42 @@
     },
     {
       "league": "Italy: Divisione Regionale 4 Lombardia - Girone P",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Emilia Romagna - Girone C",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Sicilia - Girone C",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone B",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: 1. Kreisliga Ostwestfalen Ost - Nordrhein-Westfalen, Kreis Ostwestfalen",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -2794,7 +2596,25 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Campania - Girone B",
+      "league": "Israel: Liga Bet - Tel Aviv",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Erftliga -Herren - Nordrhein-Westfalen, Kreis Erft",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Slovenia: 4. SKL - Skupina 4",
       "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -2803,7 +2623,52 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Toscana - Girone H",
+      "league": "Cyprus: Division A",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Turkey: Tkbl Women",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "South Korea: Wkbl Women",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "South Korea: Kbl",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Australia: Nbl",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Australia: Wnbl Women",
       "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -2821,6 +2686,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 4 Lombardia - Girone M",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Serie C Puglia - Girone A",
       "matches_loaded": 3,
       "completed_matches": 0,
@@ -2830,43 +2704,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Nord",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Erftliga -Herren - Nordrhein-Westfalen, Kreis Erft",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Friuli Venezia Giulia",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Super League",
+      "league": "Italy: Divisione Regionale 3 Lazio - Girone C",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -2929,6 +2767,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 2 Liguria - Girone B",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Israel: Liga Alef - South",
       "matches_loaded": 3,
       "completed_matches": 0,
@@ -2947,8 +2794,26 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Serie C Campania - Division I",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 3 Lazio - Girone D",
       "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Puglia - Girone A",
+      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3001,8 +2866,17 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Campania - Girone C",
+      "league": "Italy: Serie C Femminile Lazio - Girone B",
       "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Umbria - Conference G",
+      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3091,8 +2965,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 1 Sardegna",
-      "matches_loaded": 2,
+      "league": "Italy: Divisione Regionale 3 Toscana - Girone D",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3100,8 +2974,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Campania - Girone A",
-      "matches_loaded": 4,
+      "league": "Italy: Divisione Regionale 1 Sardegna",
+      "matches_loaded": 2,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3118,8 +2992,17 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Kreisliga MS Herren Gruppe A - Nordrhein-Westfalen, Kreis Münster",
-      "matches_loaded": 2,
+      "league": "Hungary: Női Amatőr NB I. - Fehér",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga Vorrunde D/NE - Nordrhein-Westfalen, Kreis Düsseldorf",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3129,6 +3012,15 @@
     {
       "league": "Germany: Landesliga 04 Herren - Nordrhein-Westfalen",
       "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: 1. Kreisliga Herren - Nordrhein-Westfalen, Kreis Bonn",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3146,6 +3038,24 @@
     },
     {
       "league": "Germany: Landesliga 2 Damen - Nordrhein-Westfalen",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga 05 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga 1 Damen - Vorrundengruppe A - Nordrhein-Westfalen",
       "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -3271,6 +3181,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Uruguay: Liga Uruguaya",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Argentina: Liga Femenina Women - Apertura - Play Offs",
       "matches_loaded": 2,
       "completed_matches": 0,
@@ -3327,15 +3246,6 @@
     {
       "league": "Italy: Divisione Regionale 2 Lazio - Girone C",
       "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Slovenia: 4. SKL - Skupina 2",
-      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3469,24 +3379,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Serie B Femminile Sicilia",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Netherlands: Dbl Cup",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 3 Puglia - Girone D",
       "matches_loaded": 2,
       "completed_matches": 0,
@@ -3541,25 +3433,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone F",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Marche - Girone A",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Emilia Romagna - Girone C",
+      "league": "Slovakia: Extraliga",
       "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -3568,8 +3442,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Sicilia - Girone A",
-      "matches_loaded": 2,
+      "league": "Italy: Divisione Regionale 3 Lombardia - Girone H",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3577,7 +3451,16 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE PN",
+      "league": "Italy: Divisione Regionale 2 Marche - Gir.A",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Friuli Venezia Giulia - GIRONE PN",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -3588,6 +3471,24 @@
     {
       "league": "Czech Republic: Přebor A (Praha)",
       "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Iceland: Premier League",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: 2. Kreisliga Herren Grp. A - Nordrhein-Westfalen, Kreis Bonn",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3613,26 +3514,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Bezirksliga 1 Damen - Vorrundengruppe B - Nordrhein-Westfalen",
+      "league": "Germany: Bezirksliga Herren Halle - Sachsen-Anhalt",
       "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Poland: Basket Liga",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: 1.KLH Köln - Nordrhein-Westfalen, Kreis Köln",
-      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3658,42 +3541,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Bezirksliga 03 Herren - Nordrhein-Westfalen",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: Severomoravská liga mužů - 2.třída - Skupina B",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Sweden: Basketettan",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 2.třída (Praha) žen",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Sweden: Basketligan Women",
       "matches_loaded": 3,
       "completed_matches": 0,
@@ -3712,15 +3559,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Czech Republic: Zbl Women",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Lithuania: RKL B divizionas - A grupė",
       "matches_loaded": 2,
       "completed_matches": 0,
@@ -3730,7 +3568,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Bulgaria: Nbl",
+      "league": "France: Espoirs U21",
       "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -3775,8 +3613,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Czech Republic: Nbl",
-      "matches_loaded": 3,
+      "league": "Hungary: Férfi NB I. B - Piros",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3784,35 +3622,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Belarus: Premier League Women - Winners Stage",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "South Korea: Kbl",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Australia: Wnbl Women",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Australia: Nbl",
-      "matches_loaded": 3,
+      "league": "Kazakhstan: Higher League",
+      "matches_loaded": 8,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -3821,34 +3632,124 @@
     },
     {
       "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone E",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: Přebor B (Praha)",
       "matches_loaded": 6,
       "completed_matches": 0,
-      "upcoming_fixtures": 2,
+      "upcoming_fixtures": 1,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Artzit Women - Haifa",
-      "matches_loaded": 3,
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone H",
+      "matches_loaded": 6,
       "completed_matches": 0,
-      "upcoming_fixtures": 2,
+      "upcoming_fixtures": 1,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Sicilia - Girone C",
-      "matches_loaded": 3,
+      "league": "Germany: Regionsliga Braunschweig Herren - Niedersachsen, Region Braunschweig",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 2. Brněnská liga",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Bet - Jerusalem",
+      "matches_loaded": 10,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit Women - South",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie B Nazionale - Girone B",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Bet - Haifa",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Liguria",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 2. liga žen - skupina B",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Waba League Women",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Qatar: Qbl",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Super League",
+      "matches_loaded": 14,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Toscana - Girone H",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -3858,6 +3759,15 @@
     {
       "league": "Italy: Serie B Interregionale - Division E",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone NORD",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -3883,6 +3793,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Israel: Liga Alef - Center",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -3894,15 +3813,6 @@
     {
       "league": "Germany: Herren Bezirksliga A - Hamburg",
       "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Bet - Tel Aviv",
-      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -3982,8 +3892,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Serbia: First League",
-      "matches_loaded": 9,
+      "league": "Italy: Divisione Regionale 2 Sicilia - Girone D",
+      "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -3991,8 +3901,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Sicilia - Girone D",
-      "matches_loaded": 1,
+      "league": "Italy: Divisione Regionale 2 Campania - Girone C",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4063,8 +3973,26 @@
       "selected_picks": 0
     },
     {
+      "league": "Germany: Kreisliga MS Herren Gruppe A - Nordrhein-Westfalen, Kreis Münster",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Germany: Kreisliga Lippe - Nordrhein-Westfalen, Kreis Unna/Soest",
       "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga Herren - Nordrhein-Westfalen, Kreis Niederrhein",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4083,6 +4011,15 @@
     {
       "league": "Germany: Bezirksliga 02 Herren - Nordrhein-Westfalen",
       "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga 01 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4270,6 +4207,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Slovenia: 4. SKL - Skupina 2",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Serie C Veneto - Nord Est gir. C",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -4308,6 +4254,15 @@
     {
       "league": "Italy: Serie B Femminile Campania",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit Women - Center",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4423,6 +4378,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Serie B Femminile Sicilia",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Germany: MFR Bezirksliga Herren - Bayern, Mittelfranken",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -4441,8 +4405,35 @@
       "selected_picks": 0
     },
     {
+      "league": "Israel: Liga Artzit Women - North",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Netherlands: Dbl Cup",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Croatia: Prva Liga",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef Women - Center",
+      "matches_loaded": 8,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4603,6 +4594,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 1 Marche - Girone A",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Slovenia: 4. SKL - Skupina 3",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -4648,7 +4648,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: 1. Kreisliga Ostwestfalen Ost - Nordrhein-Westfalen, Kreis Ostwestfalen",
+      "league": "Germany: Bezirksliga 7 Damen - Nordrhein-Westfalen",
       "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
@@ -4657,8 +4657,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Bezirksliga 7 Damen - Nordrhein-Westfalen",
-      "matches_loaded": 4,
+      "league": "Germany: Bezirksliga 03 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4684,6 +4684,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Czech Republic: Severomoravská liga mužů - 2.třída - Skupina B",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Czech Republic: 3.třída B (Praha)",
       "matches_loaded": 5,
       "completed_matches": 0,
@@ -4702,15 +4711,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Slovenia: 4. SKL - Skupina 4",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Sweden: Herrar Division 3 Skåne - höst",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -4722,6 +4722,15 @@
     {
       "league": "Italy: Promozione Femminile Toscana",
       "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Sweden: Basketettan",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4756,6 +4765,15 @@
       "selected_picks": 0
     },
     {
+      "league": "Czech Republic: 2.třída (Praha) žen",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Czech Republic: Východočeský přebor mužů",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -4766,6 +4784,15 @@
     },
     {
       "league": "Finland: Korisliiga Women",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: Přebor (Praha) žen",
       "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
@@ -4819,8 +4846,26 @@
       "selected_picks": 0
     },
     {
+      "league": "Czech Republic: 2.třída A (Praha)",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Czech Republic: Středomoravská liga mužů",
       "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 1.třída (Praha) žen",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4846,8 +4891,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Cyprus: Division A",
-      "matches_loaded": 7,
+      "league": "Bulgaria: Nbl",
+      "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4873,7 +4918,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Turkey: Tkbl Women",
+      "league": "Czech Republic: Nbl",
       "matches_loaded": 3,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
@@ -4893,15 +4938,6 @@
     {
       "league": "Israel: Liga Bet - Sharon",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Malaysia: MBL",
-      "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -4938,267 +4974,6 @@
     {
       "league": "Japan: B.League One",
       "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "South Korea: Wkbl Women",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "El Salvador: Segunda Categoría - Clausura",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone I",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone B",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Trentino Alto Adige",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Emilia Romagna - Girone B",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Sicilia - Girone B",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: RBK Kreisliga Herren - Nordrhein-Westfalen, Rhein. Berg. Kreis",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 3 Damen - Nordrhein-Westfalen",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga B Herren Ost - Hessen, Frankfurt",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Slovenia: 4. SKL - Skupina 1",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga Braunschweig Herren Nord - Niedersachsen, Region Braunschweig",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 1. Brněnská liga",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Hungary: Férfi NB II. - Közép B",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga Leipzig Herren - Sachsen, Leipzig",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga 4 Damen - Nordrhein-Westfalen",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 2.třída C (Praha)",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Liguria",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Waba League Women",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Latvia: LSBL-2 Women",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Kreisliga Hagen Gruppe A - Nordrhein-Westfalen, Kreis Hagen",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Liguria",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: Brněnská liga žen",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: 1.třída (Praha)",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Wbl Women",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Vtb United League",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Greece: Elite League",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Taiwan: Tpbl",
-      "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -5323,7 +5098,205 @@
       "selected_picks": 0
     },
     {
+      "league": "Germany: Bezirksliga 1 Damen - Vorrundengruppe B - Nordrhein-Westfalen",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: 1.KLH Köln - Nordrhein-Westfalen, Kreis Köln",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "El Salvador: Segunda Categoría - Clausura",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Germany: Oberliga Herren - Sachsen-Anhalt",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone I",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 4 Lombardia - Girone N",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Trentino Alto Adige",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Emilia Romagna - Girone B",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Emilia Romagna - Girone A",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Sicilia - Girone B",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: RBK Kreisliga Herren - Nordrhein-Westfalen, Rhein. Berg. Kreis",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga 3 Damen - Nordrhein-Westfalen",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga B Herren Ost - Hessen, Frankfurt",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Slovenia: 4. SKL - Skupina 1",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga Braunschweig Herren Nord - Niedersachsen, Region Braunschweig",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 1. Brněnská liga",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: Přebor B (Praha)",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef Women - Sharon",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef Women - North",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef Women - South",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Hungary: Férfi NB II. - Közép B",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga Leipzig Herren - Sachsen, Leipzig",
       "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
@@ -5341,8 +5314,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Usa: Nba G League - Preliminary",
-      "matches_loaded": 22,
+      "league": "Germany: Bezirksliga 4 Damen - Nordrhein-Westfalen",
+      "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -5350,8 +5323,116 @@
       "selected_picks": 0
     },
     {
-      "league": "Argentina: Liga Argentina",
-      "matches_loaded": 12,
+      "league": "Czech Republic: 2.třída C (Praha)",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 2.třída B (Praha)",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit Women - Haifa",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Liguria",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Latvia: LSBL-2 Women",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Kreisliga Hagen Gruppe A - Nordrhein-Westfalen, Kreis Hagen",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: Brněnská liga žen",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: 1.třída (Praha)",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: Nkl",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Vtb United League",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Greece: Elite League",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Taiwan: Tpbl",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Nba G League - Preliminary",
+      "matches_loaded": 22,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -5485,24 +5566,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Bet - Jerusalem",
-      "matches_loaded": 10,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Iceland: Premier League Women",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Sweden: Herrar Division 2 Stockholm - Mellersta Svealand",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -5595,15 +5658,6 @@
     {
       "league": "Israel: Liga Bet - Center",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Bet - Haifa",
-      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -5728,15 +5782,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Czech Republic: 2. Brněnská liga",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Sweden: Herrar Division 5 Westra",
       "matches_loaded": 1,
       "completed_matches": 0,
@@ -5793,15 +5838,6 @@
     {
       "league": "Taiwan: P. League+",
       "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Super League Women",
-      "matches_loaded": 5,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -6118,9 +6154,9 @@
   "league_performance": [
     {
       "league": "Usa: Nba",
-      "total": 33,
+      "total": 35,
       "settled": 0,
-      "pending": 33,
+      "pending": 35,
       "won": 0,
       "lost": 0,
       "hit_rate": null
@@ -6569,6 +6605,34 @@
     }
   ],
   "prediction_history": [
+    {
+      "game_id": "moanp",
+      "date": "2026-12-21T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
+      "winner_pick": "Home",
+      "winner": "Milwaukee Bucks",
+      "confidence": 80.1,
+      "status": "pending",
+      "predicted_home_points": 114.2,
+      "predicted_away_points": 107.0,
+      "predicted_total_points": 221.2
+    },
+    {
+      "game_id": "moanm",
+      "date": "2026-12-21T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "Atlanta Hawks",
+      "confidence": 90.3,
+      "status": "pending",
+      "predicted_home_points": 116.4,
+      "predicted_away_points": 104.8,
+      "predicted_total_points": 221.2
+    },
     {
       "game_id": "moanl",
       "date": "2026-12-20T23:00:00Z",
