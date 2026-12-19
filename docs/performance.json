@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T12:02:12.391533-06:00",
+  "updated_at": "2026-12-19T11:30:15.872556-06:00",
   "summary": {
-    "total": 35,
+    "total": 38,
     "settled": 0,
-    "pending": 35,
+    "pending": 38,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -459,6 +459,48 @@
       "predicted_home_points": 114.2,
       "predicted_away_points": 107.0,
       "predicted_total_points": 221.2
+    },
+    {
+      "game_id": "moany",
+      "date": "2026-12-22T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "San Antonio Spurs",
+      "away": "Milwaukee Bucks",
+      "winner_pick": "Home",
+      "winner": "San Antonio Spurs",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 119.9,
+      "predicted_away_points": 106.4,
+      "predicted_total_points": 226.4
+    },
+    {
+      "game_id": "moanw",
+      "date": "2026-12-22T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Minnesota Timberwolves",
+      "away": "Phoenix Suns",
+      "winner_pick": "Home",
+      "winner": "Minnesota Timberwolves",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 118.6,
+      "predicted_away_points": 103.8,
+      "predicted_total_points": 222.5
+    },
+    {
+      "game_id": "moant",
+      "date": "2026-12-22T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Sacramento Kings",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 113.3,
+      "predicted_away_points": 99.0,
+      "predicted_total_points": 212.3
     }
   ]
 }
