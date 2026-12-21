@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T11:39:45.976430-06:00",
+  "updated_at": "2026-12-21T15:36:53.646465-06:00",
   "summary": {
-    "total": 38,
+    "total": 40,
     "settled": 0,
-    "pending": 38,
+    "pending": 40,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -501,6 +501,34 @@
       "predicted_home_points": 113.3,
       "predicted_away_points": 99.0,
       "predicted_total_points": 212.3
+    },
+    {
+      "game_id": "moanv",
+      "date": "2026-12-22T00:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "winner_pick": "Home",
+      "winner": "Miami Heat",
+      "confidence": 85.0,
+      "status": "pending",
+      "predicted_home_points": 117.1,
+      "predicted_away_points": 108.0,
+      "predicted_total_points": 225.1
+    },
+    {
+      "game_id": "moao0",
+      "date": "2026-12-22T03:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Los Angeles Clippers",
+      "away": "Denver Nuggets",
+      "winner_pick": "Home",
+      "winner": "Los Angeles Clippers",
+      "confidence": 83.3,
+      "status": "pending",
+      "predicted_home_points": 112.6,
+      "predicted_away_points": 104.3,
+      "predicted_total_points": 216.9
     }
   ]
 }
