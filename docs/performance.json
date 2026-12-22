@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T15:36:53.646465-06:00",
+  "updated_at": "2026-12-22T13:51:48.612976-06:00",
   "summary": {
-    "total": 40,
+    "total": 45,
     "settled": 0,
-    "pending": 40,
+    "pending": 45,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -529,6 +529,76 @@
       "predicted_home_points": 112.6,
       "predicted_away_points": 104.3,
       "predicted_total_points": 216.9
+    },
+    {
+      "game_id": "moao3",
+      "date": "2026-12-23T03:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "winner_pick": "Home",
+      "winner": "Golden State Warriors",
+      "confidence": 79.2,
+      "status": "pending",
+      "predicted_home_points": 112.0,
+      "predicted_away_points": 105.0,
+      "predicted_total_points": 217.0
+    },
+    {
+      "game_id": "moao2",
+      "date": "2026-12-23T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Detroit Pistons",
+      "winner_pick": "Home",
+      "winner": "Oklahoma City Thunder",
+      "confidence": 65.6,
+      "status": "pending",
+      "predicted_home_points": 109.2,
+      "predicted_away_points": 105.9,
+      "predicted_total_points": 215.1
+    },
+    {
+      "game_id": "moao1",
+      "date": "2026-12-23T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Washington Wizards",
+      "away": "Toronto Raptors",
+      "winner_pick": "Home",
+      "winner": "Washington Wizards",
+      "confidence": 65.3,
+      "status": "pending",
+      "predicted_home_points": 114.9,
+      "predicted_away_points": 111.6,
+      "predicted_total_points": 226.5
+    },
+    {
+      "game_id": "moaog",
+      "date": "2026-12-24T03:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Los Angeles Lakers",
+      "away": "Denver Nuggets",
+      "winner_pick": "Home",
+      "winner": "Los Angeles Lakers",
+      "confidence": 91.5,
+      "status": "pending",
+      "predicted_home_points": 115.2,
+      "predicted_away_points": 102.8,
+      "predicted_total_points": 217.9
+    },
+    {
+      "game_id": "moafk",
+      "date": "2026-12-25T22:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "winner_pick": "Home",
+      "winner": "Los Angeles Lakers",
+      "confidence": 86.7,
+      "status": "pending",
+      "predicted_home_points": 113.0,
+      "predicted_away_points": 103.2,
+      "predicted_total_points": 216.2
     }
   ]
 }
