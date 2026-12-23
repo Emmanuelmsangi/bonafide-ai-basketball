@@ -1,322 +1,13 @@
 {
-  "generated_at": "2026-12-22T13:51:48.612976-06:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T13:31:28.189737-06:00",
+  "date": "2026-12-23",
   "forecast_window_days": 3,
-  "fixtures_found": 723,
+  "fixtures_found": 504,
   "fixtures_analyzed": 5,
-  "teams_with_form": 34,
+  "teams_with_form": 202,
   "api_requests_used": 5,
-  "recent_matches_loaded": 4128,
+  "recent_matches_loaded": 4256,
   "picks": [
-    {
-      "game_id": "moao3",
-      "date": "2026-12-23T03:30:00Z",
-      "local_date": "2026-12-22",
-      "league": "Usa: Nba",
-      "home": "Golden State Warriors",
-      "away": "Dallas Mavericks",
-      "winner_pick": "Home",
-      "winner": "Golden State Warriors",
-      "home_win_probability": 79.2,
-      "away_win_probability": 20.8,
-      "confidence": 79.2,
-      "projected_home_points": 112.0,
-      "projected_away_points": 105.0,
-      "projected_total_points": 217.0,
-      "over_under": {
-        "game_total": {
-          "projection": 217.0,
-          "over_if_line_at_or_below": 211.0,
-          "under_if_line_at_or_above": 223.0,
-          "no_bet_between": [
-            211.0,
-            223.0
-          ],
-          "buffer": 6.0,
-          "sample": 12
-        },
-        "home_team_total": {
-          "projection": 112.0,
-          "over_if_line_at_or_below": 107.1,
-          "under_if_line_at_or_above": 116.9,
-          "no_bet_between": [
-            107.1,
-            116.9
-          ],
-          "buffer": 4.9,
-          "sample": 6
-        },
-        "away_team_total": {
-          "projection": 105.0,
-          "over_if_line_at_or_below": 102.0,
-          "under_if_line_at_or_above": 108.0,
-          "no_bet_between": [
-            102.0,
-            108.0
-          ],
-          "buffer": 3.0,
-          "sample": 6
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Match winner",
-        "pick": "Home",
-        "confidence": 79.2,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 59.3,
-          "away_probability": 40.7,
-          "confidence": 59.3,
-          "projected_home_points": 26.5,
-          "projected_away_points": 25.7,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q2": {
-          "pick": "Away",
-          "home_probability": 25.4,
-          "away_probability": 74.6,
-          "confidence": 74.6,
-          "projected_home_points": 26.8,
-          "projected_away_points": 28.9,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 75.0,
-          "away_probability": 25.0,
-          "confidence": 75.0,
-          "projected_home_points": 28.9,
-          "projected_away_points": 26.7,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 32.9,
-          "away_probability": 67.1,
-          "confidence": 67.1,
-          "projected_home_points": 26.1,
-          "projected_away_points": 27.5,
-          "home_sample": 6,
-          "away_sample": 6
-        }
-      },
-      "home_last7": 6,
-      "away_last7": 6,
-      "status": "pending"
-    },
-    {
-      "game_id": "moao2",
-      "date": "2026-12-23T01:00:00Z",
-      "local_date": "2026-12-22",
-      "league": "Usa: Nba",
-      "home": "Oklahoma City Thunder",
-      "away": "Detroit Pistons",
-      "winner_pick": "Home",
-      "winner": "Oklahoma City Thunder",
-      "home_win_probability": 65.6,
-      "away_win_probability": 34.4,
-      "confidence": 65.6,
-      "projected_home_points": 109.2,
-      "projected_away_points": 105.9,
-      "projected_total_points": 215.1,
-      "over_under": {
-        "game_total": {
-          "projection": 215.1,
-          "over_if_line_at_or_below": 209.2,
-          "under_if_line_at_or_above": 221.0,
-          "no_bet_between": [
-            209.2,
-            221.0
-          ],
-          "buffer": 5.9,
-          "sample": 13
-        },
-        "home_team_total": {
-          "projection": 109.2,
-          "over_if_line_at_or_below": 106.2,
-          "under_if_line_at_or_above": 112.2,
-          "no_bet_between": [
-            106.2,
-            112.2
-          ],
-          "buffer": 3.0,
-          "sample": 7
-        },
-        "away_team_total": {
-          "projection": 105.9,
-          "over_if_line_at_or_below": 102.9,
-          "under_if_line_at_or_above": 108.9,
-          "no_bet_between": [
-            102.9,
-            108.9
-          ],
-          "buffer": 3.0,
-          "sample": 6
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Q2 winner",
-        "pick": "Away",
-        "confidence": 79.5,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Home",
-          "home_probability": 52.8,
-          "away_probability": 47.2,
-          "confidence": 52.8,
-          "projected_home_points": 26.4,
-          "projected_away_points": 26.2,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q2": {
-          "pick": "Away",
-          "home_probability": 20.5,
-          "away_probability": 79.5,
-          "confidence": 79.5,
-          "projected_home_points": 24.8,
-          "projected_away_points": 27.4,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q3": {
-          "pick": "Away",
-          "home_probability": 27.6,
-          "away_probability": 72.4,
-          "confidence": 72.4,
-          "projected_home_points": 27.7,
-          "projected_away_points": 29.6,
-          "home_sample": 7,
-          "away_sample": 6
-        },
-        "Q4": {
-          "pick": "Home",
-          "home_probability": 51.7,
-          "away_probability": 48.3,
-          "confidence": 51.7,
-          "projected_home_points": 26.7,
-          "projected_away_points": 26.6,
-          "home_sample": 7,
-          "away_sample": 6
-        }
-      },
-      "home_last7": 7,
-      "away_last7": 6,
-      "status": "pending"
-    },
-    {
-      "game_id": "moao1",
-      "date": "2026-12-23T00:00:00Z",
-      "local_date": "2026-12-22",
-      "league": "Usa: Nba",
-      "home": "Washington Wizards",
-      "away": "Toronto Raptors",
-      "winner_pick": "Home",
-      "winner": "Washington Wizards",
-      "home_win_probability": 65.3,
-      "away_win_probability": 34.7,
-      "confidence": 65.3,
-      "projected_home_points": 114.9,
-      "projected_away_points": 111.6,
-      "projected_total_points": 226.5,
-      "over_under": {
-        "game_total": {
-          "projection": 226.5,
-          "over_if_line_at_or_below": 221.5,
-          "under_if_line_at_or_above": 231.5,
-          "no_bet_between": [
-            221.5,
-            231.5
-          ],
-          "buffer": 5.0,
-          "sample": 12
-        },
-        "home_team_total": {
-          "projection": 114.9,
-          "over_if_line_at_or_below": 111.3,
-          "under_if_line_at_or_above": 118.5,
-          "no_bet_between": [
-            111.3,
-            118.5
-          ],
-          "buffer": 3.6,
-          "sample": 6
-        },
-        "away_team_total": {
-          "projection": 111.6,
-          "over_if_line_at_or_below": 108.6,
-          "under_if_line_at_or_above": 114.6,
-          "no_bet_between": [
-            108.6,
-            114.6
-          ],
-          "buffer": 3.0,
-          "sample": 6
-        }
-      },
-      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
-      "best_market": {
-        "type": "Q2 winner",
-        "pick": "Away",
-        "confidence": 92.0,
-        "label": "STRONG MODEL LEAN"
-      },
-      "quarter_outlook": {
-        "Q1": {
-          "pick": "Away",
-          "home_probability": 38.8,
-          "away_probability": 61.2,
-          "confidence": 61.2,
-          "projected_home_points": 27.8,
-          "projected_away_points": 28.6,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q2": {
-          "pick": "Away",
-          "home_probability": 8.0,
-          "away_probability": 92.0,
-          "confidence": 92.0,
-          "projected_home_points": 25.1,
-          "projected_away_points": 30.1,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q3": {
-          "pick": "Home",
-          "home_probability": 78.9,
-          "away_probability": 21.1,
-          "confidence": 78.9,
-          "projected_home_points": 31.2,
-          "projected_away_points": 28.6,
-          "home_sample": 6,
-          "away_sample": 6
-        },
-        "Q4": {
-          "pick": "Away",
-          "home_probability": 33.3,
-          "away_probability": 66.7,
-          "confidence": 66.7,
-          "projected_home_points": 26.9,
-          "projected_away_points": 28.3,
-          "home_sample": 6,
-          "away_sample": 6
-        }
-      },
-      "home_last7": 6,
-      "away_last7": 6,
-      "status": "pending"
-    },
     {
       "game_id": "moaog",
       "date": "2026-12-24T03:00:00Z",
@@ -421,50 +112,50 @@
       "status": "pending"
     },
     {
-      "game_id": "moafk",
-      "date": "2026-12-25T22:00:00Z",
-      "local_date": "2026-12-25",
+      "game_id": "moao6",
+      "date": "2026-12-24T00:00:00Z",
+      "local_date": "2026-12-23",
       "league": "Usa: Nba",
-      "home": "Los Angeles Lakers",
-      "away": "Philadelphia 76ers",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
       "winner_pick": "Home",
-      "winner": "Los Angeles Lakers",
-      "home_win_probability": 86.7,
-      "away_win_probability": 13.3,
-      "confidence": 86.7,
-      "projected_home_points": 113.0,
-      "projected_away_points": 103.2,
-      "projected_total_points": 216.2,
+      "winner": "Washington Wizards",
+      "home_win_probability": 86.6,
+      "away_win_probability": 13.4,
+      "confidence": 86.6,
+      "projected_home_points": 118.2,
+      "projected_away_points": 108.4,
+      "projected_total_points": 226.6,
       "over_under": {
         "game_total": {
-          "projection": 216.2,
-          "over_if_line_at_or_below": 210.1,
-          "under_if_line_at_or_above": 222.3,
+          "projection": 226.6,
+          "over_if_line_at_or_below": 221.6,
+          "under_if_line_at_or_above": 231.6,
           "no_bet_between": [
-            210.1,
-            222.3
+            221.6,
+            231.6
           ],
-          "buffer": 6.1,
+          "buffer": 5.0,
           "sample": 12
         },
         "home_team_total": {
-          "projection": 113.0,
-          "over_if_line_at_or_below": 109.3,
-          "under_if_line_at_or_above": 116.7,
+          "projection": 118.2,
+          "over_if_line_at_or_below": 114.6,
+          "under_if_line_at_or_above": 121.8,
           "no_bet_between": [
-            109.3,
-            116.7
+            114.6,
+            121.8
           ],
-          "buffer": 3.7,
+          "buffer": 3.6,
           "sample": 6
         },
         "away_team_total": {
-          "projection": 103.2,
-          "over_if_line_at_or_below": 100.2,
-          "under_if_line_at_or_above": 106.2,
+          "projection": 108.4,
+          "over_if_line_at_or_below": 105.4,
+          "under_if_line_at_or_above": 111.4,
           "no_bet_between": [
-            100.2,
-            106.2
+            105.4,
+            111.4
           ],
           "buffer": 3.0,
           "sample": 6
@@ -472,49 +163,49 @@
       },
       "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
       "best_market": {
-        "type": "Q4 winner",
+        "type": "Match winner",
         "pick": "Home",
-        "confidence": 92.0,
+        "confidence": 86.6,
         "label": "STRONG MODEL LEAN"
       },
       "quarter_outlook": {
         "Q1": {
-          "pick": "Home",
-          "home_probability": 70.7,
-          "away_probability": 29.3,
-          "confidence": 70.7,
-          "projected_home_points": 29.4,
-          "projected_away_points": 27.7,
+          "pick": "Away",
+          "home_probability": 25.1,
+          "away_probability": 74.9,
+          "confidence": 74.9,
+          "projected_home_points": 26.3,
+          "projected_away_points": 28.5,
           "home_sample": 6,
           "away_sample": 6
         },
         "Q2": {
           "pick": "Away",
-          "home_probability": 44.9,
-          "away_probability": 55.1,
-          "confidence": 55.1,
-          "projected_home_points": 27.1,
-          "projected_away_points": 27.5,
+          "home_probability": 28.8,
+          "away_probability": 71.2,
+          "confidence": 71.2,
+          "projected_home_points": 28.0,
+          "projected_away_points": 29.8,
           "home_sample": 6,
           "away_sample": 6
         },
         "Q3": {
-          "pick": "Away",
-          "home_probability": 11.5,
-          "away_probability": 88.5,
-          "confidence": 88.5,
-          "projected_home_points": 24.1,
-          "projected_away_points": 28.1,
+          "pick": "Home",
+          "home_probability": 76.7,
+          "away_probability": 23.3,
+          "confidence": 76.7,
+          "projected_home_points": 29.9,
+          "projected_away_points": 27.5,
           "home_sample": 6,
           "away_sample": 6
         },
         "Q4": {
           "pick": "Home",
-          "home_probability": 92.0,
-          "away_probability": 8.0,
-          "confidence": 92.0,
-          "projected_home_points": 28.6,
-          "projected_away_points": 23.7,
+          "home_probability": 85.0,
+          "away_probability": 15.0,
+          "confidence": 85.0,
+          "projected_home_points": 29.9,
+          "projected_away_points": 26.5,
           "home_sample": 6,
           "away_sample": 6
         }
@@ -522,105 +213,378 @@
       "home_last7": 6,
       "away_last7": 6,
       "status": "pending"
+    },
+    {
+      "game_id": "moao9",
+      "date": "2026-12-24T00:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Nba",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "winner_pick": "Home",
+      "winner": "Miami Heat",
+      "home_win_probability": 85.0,
+      "away_win_probability": 15.0,
+      "confidence": 85.0,
+      "projected_home_points": 117.1,
+      "projected_away_points": 108.0,
+      "projected_total_points": 225.1,
+      "over_under": {
+        "game_total": {
+          "projection": 225.1,
+          "over_if_line_at_or_below": 219.9,
+          "under_if_line_at_or_above": 230.3,
+          "no_bet_between": [
+            219.9,
+            230.3
+          ],
+          "buffer": 5.2,
+          "sample": 13
+        },
+        "home_team_total": {
+          "projection": 117.1,
+          "over_if_line_at_or_below": 114.0,
+          "under_if_line_at_or_above": 120.2,
+          "no_bet_between": [
+            114.0,
+            120.2
+          ],
+          "buffer": 3.1,
+          "sample": 7
+        },
+        "away_team_total": {
+          "projection": 108.0,
+          "over_if_line_at_or_below": 104.2,
+          "under_if_line_at_or_above": 111.8,
+          "no_bet_between": [
+            104.2,
+            111.8
+          ],
+          "buffer": 3.8,
+          "sample": 6
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Q1 winner",
+        "pick": "Home",
+        "confidence": 92.0,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 92.0,
+          "away_probability": 8.0,
+          "confidence": 92.0,
+          "projected_home_points": 31.3,
+          "projected_away_points": 25.9,
+          "home_sample": 7,
+          "away_sample": 6
+        },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 10.0,
+          "away_probability": 90.0,
+          "confidence": 90.0,
+          "projected_home_points": 27.0,
+          "projected_away_points": 31.3,
+          "home_sample": 7,
+          "away_sample": 6
+        },
+        "Q3": {
+          "pick": "Home",
+          "home_probability": 82.5,
+          "away_probability": 17.5,
+          "confidence": 82.5,
+          "projected_home_points": 28.2,
+          "projected_away_points": 25.2,
+          "home_sample": 7,
+          "away_sample": 6
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 18.4,
+          "away_probability": 81.6,
+          "confidence": 81.6,
+          "projected_home_points": 26.6,
+          "projected_away_points": 29.6,
+          "home_sample": 7,
+          "away_sample": 6
+        }
+      },
+      "home_last7": 7,
+      "away_last7": 6,
+      "status": "pending"
+    },
+    {
+      "game_id": "moao5",
+      "date": "2026-12-24T00:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "home_win_probability": 84.6,
+      "away_win_probability": 15.4,
+      "confidence": 84.6,
+      "projected_home_points": 111.4,
+      "projected_away_points": 102.5,
+      "projected_total_points": 213.8,
+      "over_under": {
+        "game_total": {
+          "projection": 213.8,
+          "over_if_line_at_or_below": 208.8,
+          "under_if_line_at_or_above": 218.8,
+          "no_bet_between": [
+            208.8,
+            218.8
+          ],
+          "buffer": 5.0,
+          "sample": 12
+        },
+        "home_team_total": {
+          "projection": 111.4,
+          "over_if_line_at_or_below": 107.5,
+          "under_if_line_at_or_above": 115.3,
+          "no_bet_between": [
+            107.5,
+            115.3
+          ],
+          "buffer": 3.9,
+          "sample": 6
+        },
+        "away_team_total": {
+          "projection": 102.5,
+          "over_if_line_at_or_below": 99.5,
+          "under_if_line_at_or_above": 105.5,
+          "no_bet_between": [
+            99.5,
+            105.5
+          ],
+          "buffer": 3.0,
+          "sample": 6
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 84.6,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Away",
+          "home_probability": 48.5,
+          "away_probability": 51.5,
+          "confidence": 51.5,
+          "projected_home_points": 25.3,
+          "projected_away_points": 25.5,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q2": {
+          "pick": "Home",
+          "home_probability": 68.8,
+          "away_probability": 31.2,
+          "confidence": 68.8,
+          "projected_home_points": 28.0,
+          "projected_away_points": 26.5,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 39.8,
+          "away_probability": 60.2,
+          "confidence": 60.2,
+          "projected_home_points": 26.4,
+          "projected_away_points": 27.2,
+          "home_sample": 6,
+          "away_sample": 6
+        },
+        "Q4": {
+          "pick": "Home",
+          "home_probability": 59.8,
+          "away_probability": 40.2,
+          "confidence": 59.8,
+          "projected_home_points": 27.9,
+          "projected_away_points": 27.1,
+          "home_sample": 6,
+          "away_sample": 6
+        }
+      },
+      "home_last7": 6,
+      "away_last7": 6,
+      "status": "pending"
+    },
+    {
+      "game_id": "moaoe",
+      "date": "2026-12-24T01:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Nba",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "New Orleans Pelicans",
+      "home_win_probability": 82.6,
+      "away_win_probability": 17.4,
+      "confidence": 82.6,
+      "projected_home_points": 117.0,
+      "projected_away_points": 108.9,
+      "projected_total_points": 225.8,
+      "over_under": {
+        "game_total": {
+          "projection": 225.8,
+          "over_if_line_at_or_below": 220.8,
+          "under_if_line_at_or_above": 230.8,
+          "no_bet_between": [
+            220.8,
+            230.8
+          ],
+          "buffer": 5.0,
+          "sample": 13
+        },
+        "home_team_total": {
+          "projection": 117.0,
+          "over_if_line_at_or_below": 113.4,
+          "under_if_line_at_or_above": 120.6,
+          "no_bet_between": [
+            113.4,
+            120.6
+          ],
+          "buffer": 3.6,
+          "sample": 6
+        },
+        "away_team_total": {
+          "projection": 108.9,
+          "over_if_line_at_or_below": 105.9,
+          "under_if_line_at_or_above": 111.9,
+          "no_bet_between": [
+            105.9,
+            111.9
+          ],
+          "buffer": 3.0,
+          "sample": 7
+        }
+      },
+      "projected_total_note": "Enter the sportsbook line to get an Over, Under, or Pass suggestion. The model does not invent bookmaker lines.",
+      "best_market": {
+        "type": "Match winner",
+        "pick": "Home",
+        "confidence": 82.6,
+        "label": "STRONG MODEL LEAN"
+      },
+      "quarter_outlook": {
+        "Q1": {
+          "pick": "Home",
+          "home_probability": 77.8,
+          "away_probability": 22.2,
+          "confidence": 77.8,
+          "projected_home_points": 28.9,
+          "projected_away_points": 26.5,
+          "home_sample": 6,
+          "away_sample": 7
+        },
+        "Q2": {
+          "pick": "Away",
+          "home_probability": 47.0,
+          "away_probability": 53.0,
+          "confidence": 53.0,
+          "projected_home_points": 27.7,
+          "projected_away_points": 27.9,
+          "home_sample": 6,
+          "away_sample": 7
+        },
+        "Q3": {
+          "pick": "Away",
+          "home_probability": 36.9,
+          "away_probability": 63.1,
+          "confidence": 63.1,
+          "projected_home_points": 28.3,
+          "projected_away_points": 29.3,
+          "home_sample": 6,
+          "away_sample": 7
+        },
+        "Q4": {
+          "pick": "Away",
+          "home_probability": 37.8,
+          "away_probability": 62.2,
+          "confidence": 62.2,
+          "projected_home_points": 28.1,
+          "projected_away_points": 29.1,
+          "home_sample": 6,
+          "away_sample": 7
+        }
+      },
+      "home_last7": 6,
+      "away_last7": 7,
+      "status": "pending"
     }
   ],
   "league_coverage": [
     {
       "league": "Usa: Nba",
-      "matches_loaded": 189,
+      "matches_loaded": 195,
       "completed_matches": 98,
-      "upcoming_fixtures": 21,
+      "upcoming_fixtures": 24,
       "teams_with_form": 30,
-      "eligible_fixtures": 21,
+      "eligible_fixtures": 24,
       "selected_picks": 5
     },
     {
-      "league": "Usa: Ncaa",
-      "matches_loaded": 481,
+      "league": "Japan: B.League Premier",
+      "matches_loaded": 30,
       "completed_matches": 0,
-      "upcoming_fixtures": 102,
+      "upcoming_fixtures": 13,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Usa: Ncaa Women",
-      "matches_loaded": 425,
+      "league": "Saudi Arabia: Premier League",
+      "matches_loaded": 17,
       "completed_matches": 0,
-      "upcoming_fixtures": 43,
+      "upcoming_fixtures": 12,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Europe: Fiba Europe Cup",
-      "matches_loaded": 48,
+      "league": "Japan: B.League One",
+      "matches_loaded": 17,
       "completed_matches": 0,
-      "upcoming_fixtures": 24,
+      "upcoming_fixtures": 12,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "China: Cba",
-      "matches_loaded": 45,
+      "matches_loaded": 48,
+      "completed_matches": 7,
+      "upcoming_fixtures": 11,
+      "teams_with_form": 14,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Ncaa",
+      "matches_loaded": 481,
       "completed_matches": 0,
-      "upcoming_fixtures": 17,
+      "upcoming_fixtures": 11,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "China: Wcba Women",
-      "matches_loaded": 32,
-      "completed_matches": 0,
-      "upcoming_fixtures": 17,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Eurocup",
-      "matches_loaded": 32,
-      "completed_matches": 0,
-      "upcoming_fixtures": 16,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Champions League",
-      "matches_loaded": 24,
-      "completed_matches": 0,
-      "upcoming_fixtures": 16,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie A2",
-      "matches_loaded": 30,
-      "completed_matches": 0,
+      "matches_loaded": 33,
+      "completed_matches": 2,
       "upcoming_fixtures": 10,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Euroleague",
-      "matches_loaded": 30,
-      "completed_matches": 0,
-      "upcoming_fixtures": 10,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "France: Elite 2",
-      "matches_loaded": 21,
-      "completed_matches": 0,
-      "upcoming_fixtures": 10,
-      "teams_with_form": 0,
+      "teams_with_form": 4,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
@@ -634,8 +598,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: Pro A",
-      "matches_loaded": 16,
+      "league": "Italy: Serie A2",
+      "matches_loaded": 30,
       "completed_matches": 0,
       "upcoming_fixtures": 9,
       "teams_with_form": 0,
@@ -647,94 +611,40 @@
       "matches_loaded": 13,
       "completed_matches": 0,
       "upcoming_fixtures": 8,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Spain: Liga Femenina Women",
-      "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 8,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Greece: Elite League",
-      "matches_loaded": 10,
-      "completed_matches": 0,
-      "upcoming_fixtures": 8,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Super League Women",
-      "matches_loaded": 15,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Leumit",
-      "matches_loaded": 21,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
+      "teams_with_form": 4,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "South Korea: Kbl",
-      "matches_loaded": 13,
-      "completed_matches": 0,
+      "matches_loaded": 15,
+      "completed_matches": 1,
       "upcoming_fixtures": 7,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bbl",
+      "matches_loaded": 10,
+      "completed_matches": 0,
+      "upcoming_fixtures": 6,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Brazil: Nbb",
-      "matches_loaded": 28,
+      "league": "Turkey: Tb2l",
+      "matches_loaded": 7,
       "completed_matches": 0,
-      "upcoming_fixtures": 7,
+      "upcoming_fixtures": 6,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Poland: 1. Liga",
-      "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Usa: Nba G League - Additional Match",
-      "matches_loaded": 19,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Leumit Women",
-      "matches_loaded": 14,
-      "completed_matches": 0,
-      "upcoming_fixtures": 7,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Saudi Arabia: Premier League",
-      "matches_loaded": 11,
+      "league": "Turkey: Tbl",
+      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -760,8 +670,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Poland: Basket Liga Women",
-      "matches_loaded": 13,
+      "league": "Brazil: Nbb",
+      "matches_loaded": 28,
       "completed_matches": 0,
       "upcoming_fixtures": 6,
       "teams_with_form": 0,
@@ -769,28 +679,55 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef - Sharon",
+      "league": "Israel: Liga Bet - Center",
+      "matches_loaded": 11,
+      "completed_matches": 1,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Bahrain: Premier League",
       "matches_loaded": 9,
+      "completed_matches": 1,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Bnxt League",
+      "matches_loaded": 12,
       "completed_matches": 0,
-      "upcoming_fixtures": 6,
+      "upcoming_fixtures": 5,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Alef - North",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 6,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Alef - Dan",
+      "league": "Turkey: Super Lig",
       "matches_loaded": 7,
       "completed_matches": 0,
-      "upcoming_fixtures": 6,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Kazakhstan: National League",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Super League Women",
+      "matches_loaded": 15,
+      "completed_matches": 0,
+      "upcoming_fixtures": 5,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
@@ -823,15 +760,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Serbia: 1. Zls Women",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Israel: Liga Bet - Tel Aviv",
       "matches_loaded": 11,
       "completed_matches": 0,
@@ -841,26 +769,35 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Bet - Center",
-      "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
-      "teams_with_form": 0,
+      "league": "Poland: Basket Liga",
+      "matches_loaded": 10,
+      "completed_matches": 2,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 4,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Serbia: First League",
+      "matches_loaded": 17,
+      "completed_matches": 1,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Israel: Liga Bet - Dan",
       "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 5,
+      "completed_matches": 1,
+      "upcoming_fixtures": 4,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Bahrain: Premier League",
-      "matches_loaded": 7,
+      "league": "France: Lnb",
+      "matches_loaded": 11,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -868,8 +805,26 @@
       "selected_picks": 0
     },
     {
-      "league": "Serbia: First League",
-      "matches_loaded": 15,
+      "league": "Austria: Superliga",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Qatar: Qbl",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 4,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Japan: W League Women",
+      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -886,15 +841,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Australia: Nbl",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Israel: Liga Artzit Women - Center",
       "matches_loaded": 10,
       "completed_matches": 0,
@@ -904,44 +850,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Europe: Aba League 2",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Artzit Women - North",
-      "matches_loaded": 10,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Artzit Women - South",
-      "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 2 Toscana - Girone B",
       "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Toscana - Girone G",
-      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 4,
       "teams_with_form": 0,
@@ -985,161 +895,44 @@
       "selected_picks": 0
     },
     {
-      "league": "Romania: Romanian Cup",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Russian Cup Women - Play Offs",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Lithuania: Moteru Lyga Women",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Romania: Romanian Cup Women",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Greece: Greek Cup Women",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "North Macedonia: Prva Liga Women",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Argentina: Liga A",
-      "matches_loaded": 17,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Czech Republic: Nbl",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: High League",
-      "matches_loaded": 16,
-      "completed_matches": 0,
-      "upcoming_fixtures": 4,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Vtb United League",
-      "matches_loaded": 7,
-      "completed_matches": 0,
+      "league": "Usa: Ncaa Women",
+      "matches_loaded": 425,
+      "completed_matches": 3,
       "upcoming_fixtures": 3,
-      "teams_with_form": 0,
+      "teams_with_form": 6,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Kazakhstan: National League",
-      "matches_loaded": 3,
-      "completed_matches": 0,
+      "league": "Taiwan: Tpbl",
+      "matches_loaded": 5,
+      "completed_matches": 1,
       "upcoming_fixtures": 3,
-      "teams_with_form": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone I",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone C",
-      "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone E",
+      "league": "Australia: Nbl",
       "matches_loaded": 9,
-      "completed_matches": 0,
+      "completed_matches": 1,
       "upcoming_fixtures": 3,
-      "teams_with_form": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone B",
-      "matches_loaded": 10,
-      "completed_matches": 0,
+      "league": "South Korea: Wkbl Women",
+      "matches_loaded": 8,
+      "completed_matches": 1,
       "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone H",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Toscana - Girone D",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Lebanon: Division 1",
-      "matches_loaded": 10,
+      "matches_loaded": 11,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -1147,71 +940,8 @@
       "selected_picks": 0
     },
     {
-      "league": "France: Lnb",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Europe: Bnxt League",
+      "league": "Europe: Admiralbet Aba League",
       "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Poland: Basket Liga",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Latvia: NBL - Austrumi",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Asia: Easl",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Alef - Center",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Alef - South",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 3,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Lithuania: Nkl",
-      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 3,
       "teams_with_form": 0,
@@ -1220,7 +950,151 @@
     },
     {
       "league": "Montenegro: Prva A Liga",
+      "matches_loaded": 11,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Georgia: Superleague",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Malaysia: MBL",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit Women - North",
       "matches_loaded": 10,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit Women - South",
+      "matches_loaded": 11,
+      "completed_matches": 0,
+      "upcoming_fixtures": 3,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Serbia: 1. Zls Women",
+      "matches_loaded": 8,
+      "completed_matches": 3,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Eurocup",
+      "matches_loaded": 32,
+      "completed_matches": 3,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Slovenia: Slovenian Cup",
+      "matches_loaded": 3,
+      "completed_matches": 1,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Aba League 2",
+      "matches_loaded": 4,
+      "completed_matches": 1,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Lega A",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Kosovo: Superliga",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Bet - South",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: Lkl",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Bosnia And Herzegovina: Prvenstvo Bih",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Super League",
+      "matches_loaded": 10,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Turkey: Tkbl Women",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Vtb United League",
+      "matches_loaded": 8,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -1237,8 +1111,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Philippines: Pba Governors&Apos; Cup - Play Offs",
-      "matches_loaded": 4,
+      "league": "Israel: Liga Leumit",
+      "matches_loaded": 21,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -1248,33 +1122,6 @@
     {
       "league": "Israel: Wbl Women",
       "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Taiwan: Tpbl",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Japan: B.League Premier",
-      "matches_loaded": 19,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "South Korea: Wkbl Women",
-      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -1309,8 +1156,17 @@
       "selected_picks": 0
     },
     {
-      "league": "Qatar: Qbl",
-      "matches_loaded": 3,
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone I",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 2,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone B",
+      "matches_loaded": 10,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -1336,88 +1192,7 @@
       "selected_picks": 0
     },
     {
-      "league": "Israel: Liga Bet - South",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Slovenia: Slovenian Cup",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "North Macedonia: Macedonian Cup",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Ukraine: Superleague Women",
-      "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Australia: Wnbl Women",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Uruguay: Liga Uruguaya",
-      "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone D",
-      "matches_loaded": 11,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone A",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Lazio - Girone D",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Campania - Girone A",
+      "league": "Italy: Divisione Regionale 3 Toscana - Girone G",
       "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
@@ -1426,8 +1201,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone A",
-      "matches_loaded": 8,
+      "league": "Italy: Divisione Regionale 3 Toscana - Girone D",
+      "matches_loaded": 7,
       "completed_matches": 0,
       "upcoming_fixtures": 2,
       "teams_with_form": 0,
@@ -1435,62 +1210,116 @@
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 2 Calabria - Girone B",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
+      "league": "Europe: Fiba Europe Cup",
+      "matches_loaded": 48,
+      "completed_matches": 9,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 18,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Iceland: Premier League Women",
-      "matches_loaded": 10,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Artzit - South",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Slovakia: Extraliga",
+      "league": "Asia: Easl",
       "matches_loaded": 5,
+      "completed_matches": 3,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Champions League",
+      "matches_loaded": 24,
+      "completed_matches": 3,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Romania: Romanian Cup Women",
+      "matches_loaded": 4,
+      "completed_matches": 3,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Philippines: Pba Governors&Apos; Cup - Play Offs",
+      "matches_loaded": 4,
+      "completed_matches": 1,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Europe: Euroleague",
+      "matches_loaded": 30,
+      "completed_matches": 1,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Pro A",
+      "matches_loaded": 17,
       "completed_matches": 0,
-      "upcoming_fixtures": 2,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "France: Elite 2",
+      "matches_loaded": 22,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Spain: Primera Feb",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef - South",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Europe: Latvian-Estonian League",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Finland: Korisliiga",
       "matches_loaded": 5,
       "completed_matches": 0,
-      "upcoming_fixtures": 2,
+      "upcoming_fixtures": 1,
       "teams_with_form": 0,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Russia: High League Women",
-      "matches_loaded": 12,
-      "completed_matches": 0,
-      "upcoming_fixtures": 2,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Turkey: Super Lig",
-      "matches_loaded": 3,
+      "league": "Russia: Winline Basket Cup",
+      "matches_loaded": 2,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -1498,44 +1327,8 @@
       "selected_picks": 0
     },
     {
-      "league": "Europe: Admiralbet Aba League",
+      "league": "Russia: Premier League Women",
       "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Georgia: Superleague",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Malaysia: MBL",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Super League",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Japan: B.League One",
-      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -1554,6 +1347,24 @@
     {
       "league": "Portugal: Lfb Women",
       "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone C",
+      "matches_loaded": 12,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone E",
+      "matches_loaded": 9,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -1615,8 +1426,26 @@
       "selected_picks": 0
     },
     {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone H",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Italy: Divisione Regionale 1 Umbria - Qualificazione - Girone A",
       "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 1,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Spain: Liga Femenina Women",
+      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 1,
       "teams_with_form": 0,
@@ -1669,15 +1498,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Croatia: Croatian Cup",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Lithuania: RKL B divizionas - C grupė",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -1696,371 +1516,137 @@
       "selected_picks": 0
     },
     {
+      "league": "Greece: Elite League",
+      "matches_loaded": 10,
+      "completed_matches": 8,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 16,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Romania: Romanian Cup",
+      "matches_loaded": 4,
+      "completed_matches": 4,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 8,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Greece: Greek Cup Women",
+      "matches_loaded": 4,
+      "completed_matches": 4,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 8,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Poland: 1. Liga",
+      "matches_loaded": 12,
+      "completed_matches": 3,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Latvia: NBL - Austrumi",
+      "matches_loaded": 5,
+      "completed_matches": 3,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: Russian Cup Women - Play Offs",
+      "matches_loaded": 4,
+      "completed_matches": 3,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 6,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "North Macedonia: Macedonian Cup",
+      "matches_loaded": 2,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Europe: Waba League Women",
       "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Lithuania: King Mindaugas Cup",
       "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Bosnia And Herzegovina: Prvenstvo Bih Women",
       "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Hungary: Nb I. A",
       "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: Moteru Lyga Women",
+      "matches_loaded": 7,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
       "league": "Spain: Liga Femenina Challenge",
       "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Usa: Nba G League - Preliminary - Play Offs",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone G",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 4 Lombardia - Girone P",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 4 Lombardia - Girone M",
-      "matches_loaded": 7,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Piemonte - Girone A",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Campania - Girone C",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Lazio - Girone B",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Puglia - Girone A",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Umbria - Girone A",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Lazio - Girone B",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Campania - Girone A",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Lazio - Girone B",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud A",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Liguria",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Puglia - Girone B",
+      "league": "Ukraine: Superleague Women",
       "matches_loaded": 2,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
     {
-      "league": "Italy: Divisione Regionale 3 Sicilia - Girone B",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Campania - Girone B",
+      "league": "Australia: Wnbl Women",
       "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 1 Abruzzo - Girone A",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Femminile Sardegna - Girone A",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bezirksliga Koblenz Herren - Rheinland-Pfalz, Rheinland, Koblenz",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Landesliga 08 Herren - Nordrhein-Westfalen",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: 1. Regionalliga Herren - Nord",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie C Friuli Venezia Giulia - GIRONE D",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Divisione Regionale 3 Campania - Girone B",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Serie B Interregionale - Girone A",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Lithuania: RKL A divizionas",
-      "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Bosnia And Herzegovina: Prvenstvo Bih",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Latvia: NBL - Rietumi",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Israel: Liga Artzit - North",
-      "matches_loaded": 9,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Lithuania: RKL B divizionas - D grupė",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Belarus: Premier League Women - Winners Stage",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Belarus: Premier League Women - Losers Stage",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Hungary: Női Amatőr NB I. - Piros",
-      "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 1,
-      "teams_with_form": 0,
+      "completed_matches": 1,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 2,
       "eligible_fixtures": 0,
       "selected_picks": 0
     },
@@ -2083,8 +1669,548 @@
       "selected_picks": 0
     },
     {
+      "league": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Croatia: Croatian Cup",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "North Macedonia: Prva Liga Women",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Argentina: Liga A",
+      "matches_loaded": 17,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Nba G League - Additional Match",
+      "matches_loaded": 19,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Uruguay: Liga Uruguaya",
+      "matches_loaded": 11,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Usa: Nba G League - Preliminary - Play Offs",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone D",
+      "matches_loaded": 11,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone M",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone G",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Emilia Romagna - Girone A",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 4 Lombardia - Girone P",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 4 Lombardia - Girone M",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Lazio - Girone D",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Piemonte - Girone A",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Campania - Girone C",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Campania - Girone A",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Lazio - Girone B",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Puglia - Girone A",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Umbria - Girone A",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 1 Lazio - Girone B",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Emilia Romagna - Girone A",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 1 Campania - Girone A",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Calabria - Girone B",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Lazio - Girone B",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 2 Sardegna - Girone Sud A",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 1 Liguria",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Friuli Venezia Giulia - GIRONE UD",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Puglia - Girone B",
+      "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Sicilia - Girone B",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Trentino Alto Adige - Girone SUD",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 1 Campania - Girone B",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 1 Abruzzo - Girone A",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Iceland: Premier League Women",
+      "matches_loaded": 10,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit - South",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Poland: Basket Liga Women",
+      "matches_loaded": 13,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Femminile Sardegna - Girone A",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef - Sharon",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef - North",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef - Center",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Alef - Dan",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Bezirksliga Koblenz Herren - Rheinland-Pfalz, Rheinland, Koblenz",
+      "matches_loaded": 1,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: Landesliga 08 Herren - Nordrhein-Westfalen",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Germany: 1. Regionalliga Herren - Nord",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie C Friuli Venezia Giulia - GIRONE D",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Divisione Regionale 3 Campania - Girone B",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Leumit Women",
+      "matches_loaded": 14,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Italy: Serie B Interregionale - Girone A",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: RKL A divizionas",
+      "matches_loaded": 8,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Latvia: NBL - Rietumi",
+      "matches_loaded": 6,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
       "league": "Czech Republic: Severomoravská liga mužů - 2.třída - Skupina A",
       "matches_loaded": 2,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Slovakia: Extraliga",
+      "matches_loaded": 5,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Israel: Liga Artzit - North",
+      "matches_loaded": 9,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: RKL B divizionas - D grupė",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Czech Republic: Nbl",
+      "matches_loaded": 7,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Lithuania: Nkl",
+      "matches_loaded": 12,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Belarus: Premier League Women - Winners Stage",
+      "matches_loaded": 4,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: High League",
+      "matches_loaded": 16,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Belarus: Premier League Women - Losers Stage",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Hungary: Női Amatőr NB I. - Piros",
+      "matches_loaded": 3,
+      "completed_matches": 0,
+      "upcoming_fixtures": 0,
+      "teams_with_form": 0,
+      "eligible_fixtures": 0,
+      "selected_picks": 0
+    },
+    {
+      "league": "Russia: High League Women",
+      "matches_loaded": 12,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -2319,15 +2445,6 @@
     {
       "league": "Czech Republic: Zbl Women",
       "matches_loaded": 3,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Turkey: Tkbl Women",
-      "matches_loaded": 4,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -2641,15 +2758,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Germany: 2. Kreisliga Herren Grp. B - Nordrhein-Westfalen, Kreis Bonn",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Germany: Kreisliga Herren Gruppe B - Nordrhein-Westfalen, Kreis Emscher-Lippe",
       "matches_loaded": 4,
       "completed_matches": 0,
@@ -2715,24 +2823,6 @@
     {
       "league": "Spain: Tercera FEB - A-B",
       "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Italy: Lega A",
-      "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Kosovo: Superliga",
-      "matches_loaded": 2,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -3244,15 +3334,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Lithuania: Lkl",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Italy: Divisione Regionale 2 Abruzzo - Girone A",
       "matches_loaded": 3,
       "completed_matches": 0,
@@ -3300,24 +3381,6 @@
     {
       "league": "Spain: Tercera FEB - A-A",
       "matches_loaded": 5,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Germany: Bbl",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Spain: Primera Feb",
-      "matches_loaded": 6,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -5440,15 +5503,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Finland: Korisliiga",
-      "matches_loaded": 4,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "Finland: I Divisioona Women",
       "matches_loaded": 2,
       "completed_matches": 0,
@@ -5487,15 +5541,6 @@
     {
       "league": "Kazakhstan: Higher League",
       "matches_loaded": 8,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Turkey: Tb2l",
-      "matches_loaded": 1,
       "completed_matches": 0,
       "upcoming_fixtures": 0,
       "teams_with_form": 0,
@@ -6133,24 +6178,6 @@
       "selected_picks": 0
     },
     {
-      "league": "Russia: Premier League Women",
-      "matches_loaded": 6,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
-      "league": "Russia: Winline Basket Cup",
-      "matches_loaded": 1,
-      "completed_matches": 0,
-      "upcoming_fixtures": 0,
-      "teams_with_form": 0,
-      "eligible_fixtures": 0,
-      "selected_picks": 0
-    },
-    {
       "league": "World: Champions League Americas",
       "matches_loaded": 2,
       "completed_matches": 0,
@@ -6289,9 +6316,9 @@
   "league_performance": [
     {
       "league": "Usa: Nba",
-      "total": 45,
+      "total": 49,
       "settled": 0,
-      "pending": 45,
+      "pending": 49,
       "won": 0,
       "lost": 0,
       "hit_rate": null
@@ -6299,444 +6326,444 @@
   ],
   "recent_results": [
     {
-      "game_id": "mbe8c",
-      "date": "2026-12-19T18:30:00Z",
-      "local_date": "2026-12-19",
-      "league": "Belgium: 2e Prov. Dames Vlaams-Brabant",
-      "home": "Hageland United R",
-      "away": "Londerzeelse Dunkers R",
+      "game_id": "mbity",
+      "date": "2026-12-23T17:45:00Z",
+      "local_date": "2026-12-23",
+      "league": "Israel: Liga Bet - Dan",
+      "home": "הפועל גנים ראשון לציון",
+      "away": "הפועל מ.בתיה רפנאל",
+      "home_points": 58.0,
+      "away_points": 63.0,
+      "total_points": 121.0
+    },
+    {
+      "game_id": "mogbd",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "Split",
+      "away": "Batumi",
+      "home_points": 105.0,
+      "away_points": 88.0,
+      "total_points": 193.0
+    },
+    {
+      "game_id": "mogab",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "BC Kalev",
+      "away": "Chalon/Saone",
+      "home_points": 72.0,
+      "away_points": 94.0,
+      "total_points": 166.0
+    },
+    {
+      "game_id": "mogbc",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "Bakken Bears",
+      "away": "Denizli Basket",
+      "home_points": 101.0,
+      "away_points": 80.0,
+      "total_points": 181.0
+    },
+    {
+      "game_id": "mogbf",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "Opava",
+      "away": "Promitheas",
+      "home_points": 55.0,
+      "away_points": 64.0,
+      "total_points": 119.0
+    },
+    {
+      "game_id": "mnzk6",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Serbia: 1. Zls Women",
+      "home": "Student Nis W",
+      "away": "Partizan W",
+      "home_points": 57.0,
+      "away_points": 67.0,
+      "total_points": 124.0
+    },
+    {
+      "game_id": "mbktg",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Latvia: NBL - Austrumi",
+      "home": "Rīgas Basketbola skola",
+      "away": "Jēkabpils BA",
+      "home_points": 70.0,
+      "away_points": 100.0,
+      "total_points": 170.0
+    },
+    {
+      "game_id": "mbkw8",
+      "date": "2026-12-23T17:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Latvia: NBL - Austrumi",
+      "home": "Rīgas Kadeti",
+      "away": "Mārupe/LU",
+      "home_points": 80.0,
+      "away_points": 89.0,
+      "total_points": 169.0
+    },
+    {
+      "game_id": "m2pcel",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Ncaa Women",
+      "home": "Seton Hall W",
+      "away": "Xavier W",
+      "home_points": 71.0,
+      "away_points": 75.0,
+      "total_points": 146.0
+    },
+    {
+      "game_id": "m2pcek",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Ncaa Women",
+      "home": "Georgetown W",
+      "away": "Providence Friars W",
+      "home_points": 70.0,
+      "away_points": 58.0,
+      "total_points": 128.0
+    },
+    {
+      "game_id": "m2pcef",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Aba League 2",
+      "home": "Šenčur",
+      "away": "Borac Banja Luka",
       "home_points": 20.0,
       "away_points": 0.0,
       "total_points": 20.0
     },
     {
-      "game_id": "mbcvu",
-      "date": "2026-12-18T20:00:00Z",
-      "local_date": "2026-12-18",
-      "league": "Belgium: 4e Prov. Heren Limburg",
-      "home": "KBBC Zolder vzw D",
-      "away": "BasKet Tongeren R",
-      "home_points": 0.0,
-      "away_points": 20.0,
-      "total_points": 20.0
+      "game_id": "m2lqd5",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Slovenia: Slovenian Cup",
+      "home": "Rogaška",
+      "away": "KK Krka Novo mesto",
+      "home_points": 74.0,
+      "away_points": 82.0,
+      "total_points": 156.0
     },
     {
-      "game_id": "m28fzj",
-      "date": "2026-12-08T01:00:00Z",
-      "local_date": "2026-12-07",
-      "league": "Usa: Nba",
-      "home": "New Orleans Pelicans",
-      "away": "Golden State Warriors",
-      "home_points": 119.0,
-      "away_points": 120.0,
-      "total_points": 239.0
+      "game_id": "m2jd6r",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Waba League Women",
+      "home": "Cinkarna Celje W",
+      "away": "Brod na Savi W",
+      "home_points": 109.0,
+      "away_points": 83.0,
+      "total_points": 192.0
     },
     {
-      "game_id": "m28fzi",
-      "date": "2026-12-08T01:00:00Z",
-      "local_date": "2026-12-07",
-      "league": "Usa: Nba",
-      "home": "Chicago Bulls",
-      "away": "Brooklyn Nets",
-      "home_points": 91.0,
-      "away_points": 118.0,
-      "total_points": 209.0
+      "game_id": "moi7d",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Usa: Ncaa Women",
+      "home": "High Point W",
+      "away": "Norfolk State W",
+      "home_points": 55.0,
+      "away_points": 57.0,
+      "total_points": 112.0
     },
     {
-      "game_id": "m2658l",
-      "date": "2026-12-08T00:30:00Z",
-      "local_date": "2026-12-07",
-      "league": "Usa: Nba",
-      "home": "Toronto Raptors",
-      "away": "Charlotte Hornets",
-      "home_points": 117.0,
-      "away_points": 111.0,
-      "total_points": 228.0
+      "game_id": "mogbu",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Champions League",
+      "home": "Legia",
+      "away": "Strasbourg",
+      "home_points": 71.0,
+      "away_points": 65.0,
+      "total_points": 136.0
     },
     {
-      "game_id": "m2658k",
-      "date": "2026-12-08T00:00:00Z",
-      "local_date": "2026-12-07",
-      "league": "Usa: Nba",
-      "home": "Indiana Pacers",
-      "away": "Miami Heat",
-      "home_points": 138.0,
-      "away_points": 110.0,
-      "total_points": 248.0
+      "game_id": "mogbt",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Champions League",
+      "home": "Galatasaray",
+      "away": "Cibona",
+      "home_points": 85.0,
+      "away_points": 56.0,
+      "total_points": 141.0
     },
     {
-      "game_id": "m2658j",
-      "date": "2026-12-07T02:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Denver Nuggets",
-      "away": "Sacramento Kings",
-      "home_points": 115.0,
-      "away_points": 102.0,
-      "total_points": 217.0
+      "game_id": "mogb2",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "VEF Riga",
+      "away": "Fribourg Olympic",
+      "home_points": 79.0,
+      "away_points": 77.0,
+      "total_points": 156.0
     },
     {
-      "game_id": "m22uc9",
-      "date": "2026-12-07T00:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Oklahoma City Thunder",
-      "away": "Los Angeles Lakers",
-      "home_points": 113.0,
-      "away_points": 117.0,
-      "total_points": 230.0
+      "game_id": "mogbe",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "CSM Oradea",
+      "away": "Mykonos",
+      "home_points": 64.0,
+      "away_points": 72.0,
+      "total_points": 136.0
     },
     {
-      "game_id": "m22uc8",
-      "date": "2026-12-07T00:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Clippers",
-      "home_points": 105.0,
-      "away_points": 104.0,
-      "total_points": 209.0
+      "game_id": "mogaz",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "AEK Larnaca",
+      "away": "Iraklis",
+      "home_points": 74.0,
+      "away_points": 71.0,
+      "total_points": 145.0
     },
     {
-      "game_id": "m22uc7",
-      "date": "2026-12-06T23:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "New York Knicks",
-      "away": "Washington Wizards",
-      "home_points": 112.0,
-      "away_points": 115.0,
-      "total_points": 227.0
+      "game_id": "mofta",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Eurocup",
+      "home": "Tofas",
+      "away": "Basket Napoli",
+      "home_points": 92.0,
+      "away_points": 87.0,
+      "total_points": 179.0
     },
     {
-      "game_id": "m22uc6",
-      "date": "2026-12-06T23:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Cleveland Cavaliers",
-      "away": "Orlando Magic",
-      "home_points": 105.0,
-      "away_points": 118.0,
-      "total_points": 223.0
+      "game_id": "moft5",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Eurocup",
+      "home": "Rigas Zelli",
+      "away": "Hapoel Jerusalem",
+      "home_points": 58.0,
+      "away_points": 75.0,
+      "total_points": 133.0
     },
     {
-      "game_id": "m22uc5",
-      "date": "2026-12-06T22:00:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
-      "home_points": 136.0,
-      "away_points": 109.0,
-      "total_points": 245.0
+      "game_id": "moem1",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Lithuania: King Mindaugas Cup",
+      "home": "Nevėžis",
+      "away": "Jurbarkas",
+      "home_points": 79.0,
+      "away_points": 76.0,
+      "total_points": 155.0
     },
     {
-      "game_id": "m22uc4",
-      "date": "2026-12-06T20:30:00Z",
-      "local_date": "2026-12-06",
-      "league": "Usa: Nba",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "home_points": 121.0,
-      "away_points": 110.0,
-      "total_points": 231.0
+      "game_id": "mo5rw",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Poland: Basket Liga",
+      "home": "Ostrów Wielkopolski",
+      "away": "Toruń",
+      "home_points": 74.0,
+      "away_points": 70.0,
+      "total_points": 144.0
     },
     {
-      "game_id": "moalt",
-      "date": "2026-12-04T03:00:00Z",
-      "local_date": "2026-12-03",
-      "league": "Usa: Nba",
-      "home": "Portland Trail Blazers",
-      "away": "Utah Jazz",
-      "home_points": 118.0,
-      "away_points": 109.0,
-      "total_points": 227.0
+      "game_id": "mnzk7",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Serbia: 1. Zls Women",
+      "home": "Vojvodina 021 W",
+      "away": "Duga W",
+      "home_points": 73.0,
+      "away_points": 76.0,
+      "total_points": 149.0
     },
     {
-      "game_id": "moalr",
-      "date": "2026-12-04T01:00:00Z",
-      "local_date": "2026-12-03",
-      "league": "Usa: Nba",
-      "home": "Chicago Bulls",
-      "away": "Cleveland Cavaliers",
-      "home_points": 104.0,
-      "away_points": 116.0,
-      "total_points": 220.0
+      "game_id": "mnobk",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Bosnia And Herzegovina: Prvenstvo Bih Women",
+      "home": "Banovici W",
+      "away": "Lavovi W",
+      "home_points": 88.0,
+      "away_points": 76.0,
+      "total_points": 164.0
     },
     {
-      "game_id": "moalq",
-      "date": "2026-12-04T00:30:00Z",
-      "local_date": "2026-12-03",
-      "league": "Usa: Nba",
-      "home": "Miami Heat",
-      "away": "Washington Wizards",
-      "home_points": 125.0,
-      "away_points": 121.0,
-      "total_points": 246.0
+      "game_id": "mn7u7",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Poland: 1. Liga",
+      "home": "Poli. Opolska",
+      "away": "Bytom",
+      "home_points": 100.0,
+      "away_points": 85.0,
+      "total_points": 185.0
     },
     {
-      "game_id": "moalo",
-      "date": "2026-12-03T03:30:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Los Angeles Clippers",
-      "away": "Minnesota Timberwolves",
-      "home_points": 122.0,
-      "away_points": 124.0,
-      "total_points": 246.0
+      "game_id": "mn7u5",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Poland: 1. Liga",
+      "home": "R. Rzeszow",
+      "away": "Lancut",
+      "home_points": 84.0,
+      "away_points": 95.0,
+      "total_points": 179.0
     },
     {
-      "game_id": "moaln",
-      "date": "2026-12-03T02:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Phoenix Suns",
-      "away": "Sacramento Kings",
-      "home_points": 116.0,
-      "away_points": 101.0,
-      "total_points": 217.0
+      "game_id": "mn6e8",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Hungary: Nb I. A",
+      "home": "Kormend",
+      "away": "Alba Fehervar",
+      "home_points": 92.0,
+      "away_points": 87.0,
+      "total_points": 179.0
     },
     {
-      "game_id": "moals",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors",
-      "home_points": 120.0,
-      "away_points": 109.0,
-      "total_points": 229.0
+      "game_id": "mbkuk",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Latvia: NBL - Austrumi",
+      "home": "Bertānu Valmieras BS",
+      "away": "BK Salaspils/API Mobile",
+      "home_points": 76.0,
+      "away_points": 97.0,
+      "total_points": 173.0
     },
     {
-      "game_id": "moalp",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Atlanta Hawks",
-      "away": "Indiana Pacers",
-      "home_points": 119.0,
-      "away_points": 127.0,
-      "total_points": 246.0
+      "game_id": "mbiu2",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Israel: Liga Bet - Center",
+      "home": "מכבי גדרה",
+      "away": "מכבי גדרות/אשדוד",
+      "home_points": 65.0,
+      "away_points": 77.0,
+      "total_points": 142.0
     },
     {
-      "game_id": "moalm",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Oklahoma City Thunder",
-      "away": "Brooklyn Nets",
-      "home_points": 111.0,
-      "away_points": 119.0,
-      "total_points": 230.0
+      "game_id": "maf1e",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Bahrain: Premier League",
+      "home": "ISSA Town",
+      "away": "Al Manama",
+      "home_points": 53.0,
+      "away_points": 92.0,
+      "total_points": 145.0
     },
     {
-      "game_id": "moall",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "home_points": 123.0,
-      "away_points": 129.0,
-      "total_points": 252.0
-    },
-    {
-      "game_id": "moalk",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Milwaukee Bucks",
-      "away": "New York Knicks",
-      "home_points": 114.0,
-      "away_points": 103.0,
-      "total_points": 217.0
-    },
-    {
-      "game_id": "moalj",
-      "date": "2026-12-03T01:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Dallas Mavericks",
-      "away": "Orlando Magic",
-      "home_points": 96.0,
-      "away_points": 104.0,
-      "total_points": 200.0
-    },
-    {
-      "game_id": "moali",
-      "date": "2026-12-03T00:30:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Boston Celtics",
-      "away": "Charlotte Hornets",
-      "home_points": 105.0,
-      "away_points": 99.0,
-      "total_points": 204.0
-    },
-    {
-      "game_id": "moalh",
-      "date": "2026-12-03T00:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Philadelphia 76ers",
-      "away": "Denver Nuggets",
-      "home_points": 119.0,
-      "away_points": 103.0,
-      "total_points": 222.0
-    },
-    {
-      "game_id": "moalg",
-      "date": "2026-12-03T00:00:00Z",
-      "local_date": "2026-12-02",
-      "league": "Usa: Nba",
-      "home": "Detroit Pistons",
-      "away": "Memphis Grizzlies",
-      "home_points": 97.0,
-      "away_points": 89.0,
-      "total_points": 186.0
-    },
-    {
-      "game_id": "moale",
-      "date": "2026-12-02T04:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Portland Trail Blazers",
-      "away": "Minnesota Timberwolves",
-      "home_points": 104.0,
-      "away_points": 113.0,
-      "total_points": 217.0
-    },
-    {
-      "game_id": "moalf",
-      "date": "2026-12-02T03:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Golden State Warriors",
-      "away": "Utah Jazz",
-      "home_points": 110.0,
-      "away_points": 114.0,
-      "total_points": 224.0
-    },
-    {
-      "game_id": "moald",
-      "date": "2026-12-02T02:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Phoenix Suns",
-      "away": "Los Angeles Clippers",
-      "home_points": 94.0,
-      "away_points": 104.0,
+      "game_id": "m2pcej",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Romania: Romanian Cup",
+      "home": "Valcea",
+      "away": "Rapid Bucuresti",
+      "home_points": 108.0,
+      "away_points": 90.0,
       "total_points": 198.0
     },
     {
-      "game_id": "moalc",
-      "date": "2026-12-02T01:30:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Houston Rockets",
-      "away": "Toronto Raptors",
-      "home_points": 119.0,
-      "away_points": 114.0,
-      "total_points": 233.0
+      "game_id": "m2pceh",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Romania: Romanian Cup",
+      "home": "CSM Targu Mures",
+      "away": "Voluntari",
+      "home_points": 89.0,
+      "away_points": 80.0,
+      "total_points": 169.0
     },
     {
-      "game_id": "moalb",
-      "date": "2026-12-02T01:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Chicago Bulls",
-      "away": "New York Knicks",
-      "home_points": 123.0,
-      "away_points": 117.0,
-      "total_points": 240.0
+      "game_id": "m2pcer",
+      "date": "2026-12-23T17:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "North Macedonia: Macedonian Cup",
+      "home": "KK Stip",
+      "away": "Strumica",
+      "home_points": 126.0,
+      "away_points": 73.0,
+      "total_points": 199.0
     },
     {
-      "game_id": "moala",
-      "date": "2026-12-02T00:30:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Miami Heat",
-      "away": "Atlanta Hawks",
+      "game_id": "mogc9",
+      "date": "2026-12-23T16:45:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Champions League",
+      "home": "Bnei Herzliya",
+      "away": "Joventut Badalona",
+      "home_points": 106.0,
+      "away_points": 98.0,
+      "total_points": 204.0
+    },
+    {
+      "game_id": "m2jcos",
+      "date": "2026-12-23T16:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Russia: Russian Cup Women - Play Offs",
+      "home": "MBA Moscow W",
+      "away": "Novosibirsk W",
       "home_points": 105.0,
-      "away_points": 100.0,
-      "total_points": 205.0
+      "away_points": 63.0,
+      "total_points": 168.0
     },
     {
-      "game_id": "moal9",
-      "date": "2026-12-02T00:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Philadelphia 76ers",
-      "away": "Memphis Grizzlies",
-      "home_points": 103.0,
-      "away_points": 97.0,
-      "total_points": 200.0
+      "game_id": "mogbp",
+      "date": "2026-12-23T16:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Fiba Europe Cup",
+      "home": "Neftchi IK",
+      "away": "Lok. Plovdiv",
+      "home_points": 117.0,
+      "away_points": 87.0,
+      "total_points": 204.0
     },
     {
-      "game_id": "moal8",
-      "date": "2026-12-02T00:00:00Z",
-      "local_date": "2026-12-01",
-      "league": "Usa: Nba",
-      "home": "Cleveland Cavaliers",
-      "away": "Indiana Pacers",
-      "home_points": 107.0,
-      "away_points": 124.0,
-      "total_points": 231.0
+      "game_id": "moft7",
+      "date": "2026-12-23T16:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Europe: Eurocup",
+      "home": "Šiauliai",
+      "away": "Turk Telekom",
+      "home_points": 87.0,
+      "away_points": 84.0,
+      "total_points": 171.0
     },
     {
-      "game_id": "moal7",
-      "date": "2026-12-01T03:00:00Z",
-      "local_date": "2026-11-30",
-      "league": "Usa: Nba",
-      "home": "Sacramento Kings",
-      "away": "New Orleans Pelicans",
-      "home_points": 105.0,
-      "away_points": 113.0,
-      "total_points": 218.0
+      "game_id": "mo5ru",
+      "date": "2026-12-23T16:30:00Z",
+      "local_date": "2026-12-23",
+      "league": "Poland: Basket Liga",
+      "home": "Czarni Słupsk",
+      "away": "Lublin",
+      "home_points": 78.0,
+      "away_points": 89.0,
+      "total_points": 167.0
     },
     {
-      "game_id": "moal6",
-      "date": "2026-12-01T01:00:00Z",
-      "local_date": "2026-11-30",
-      "league": "Usa: Nba",
-      "home": "Milwaukee Bucks",
-      "away": "San Antonio Spurs",
-      "home_points": 132.0,
-      "away_points": 125.0,
-      "total_points": 257.0
-    },
-    {
-      "game_id": "moal5",
-      "date": "2026-12-01T01:00:00Z",
-      "local_date": "2026-11-30",
-      "league": "Usa: Nba",
-      "home": "Dallas Mavericks",
-      "away": "Boston Celtics",
-      "home_points": 101.0,
-      "away_points": 125.0,
-      "total_points": 226.0
-    },
-    {
-      "game_id": "moal4",
-      "date": "2026-12-01T00:30:00Z",
-      "local_date": "2026-11-30",
-      "league": "Usa: Nba",
-      "home": "Houston Rockets",
-      "away": "Los Angeles Lakers",
-      "home_points": 110.0,
-      "away_points": 105.0,
-      "total_points": 215.0
-    },
-    {
-      "game_id": "moal3",
-      "date": "2026-12-01T00:30:00Z",
-      "local_date": "2026-11-30",
-      "league": "Usa: Nba",
-      "home": "Brooklyn Nets",
-      "away": "Oklahoma City Thunder",
-      "home_points": 101.0,
-      "away_points": 109.0,
-      "total_points": 210.0
+      "game_id": "m2pcei",
+      "date": "2026-12-23T16:00:00Z",
+      "local_date": "2026-12-23",
+      "league": "Romania: Romanian Cup",
+      "home": "CSU Sibiu",
+      "away": "SCM Timisoara",
+      "home_points": 81.0,
+      "away_points": 85.0,
+      "total_points": 166.0
     }
   ],
   "prediction_history": [
@@ -6767,6 +6794,62 @@
       "predicted_home_points": 115.2,
       "predicted_away_points": 102.8,
       "predicted_total_points": 217.9
+    },
+    {
+      "game_id": "moaoe",
+      "date": "2026-12-24T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "New Orleans Pelicans",
+      "confidence": 82.6,
+      "status": "pending",
+      "predicted_home_points": 117.0,
+      "predicted_away_points": 108.9,
+      "predicted_total_points": 225.8
+    },
+    {
+      "game_id": "moao9",
+      "date": "2026-12-24T00:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "winner_pick": "Home",
+      "winner": "Miami Heat",
+      "confidence": 85.0,
+      "status": "pending",
+      "predicted_home_points": 117.1,
+      "predicted_away_points": 108.0,
+      "predicted_total_points": 225.1
+    },
+    {
+      "game_id": "moao6",
+      "date": "2026-12-24T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
+      "winner_pick": "Home",
+      "winner": "Washington Wizards",
+      "confidence": 86.6,
+      "status": "pending",
+      "predicted_home_points": 118.2,
+      "predicted_away_points": 108.4,
+      "predicted_total_points": 226.6
+    },
+    {
+      "game_id": "moao5",
+      "date": "2026-12-24T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "confidence": 84.6,
+      "status": "pending",
+      "predicted_home_points": 111.4,
+      "predicted_away_points": 102.5,
+      "predicted_total_points": 213.8
     },
     {
       "game_id": "moao3",
@@ -7227,50 +7310,6 @@
       "winner_pick": "Home",
       "winner": "Memphis Grizzlies",
       "confidence": 82.0,
-      "status": "pending"
-    },
-    {
-      "game_id": "m28fzr",
-      "date": "2026-12-11T03:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Golden State Warriors",
-      "away": "Denver Nuggets",
-      "winner_pick": "Home",
-      "winner": "Golden State Warriors",
-      "confidence": 85.3,
-      "status": "pending"
-    },
-    {
-      "game_id": "m28fzs",
-      "date": "2026-12-11T03:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Los Angeles Lakers",
-      "away": "Utah Jazz",
-      "winner_pick": "Home",
-      "winner": "Los Angeles Lakers",
-      "confidence": 78.4,
-      "status": "pending"
-    },
-    {
-      "game_id": "m28fzq",
-      "date": "2026-12-11T02:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Phoenix Suns",
-      "away": "Oklahoma City Thunder",
-      "winner_pick": "Home",
-      "winner": "Phoenix Suns",
-      "confidence": 81.0,
-      "status": "pending"
-    },
-    {
-      "game_id": "m2lfhu",
-      "date": "2026-12-11T01:00:00Z",
-      "league": "Usa: Nba",
-      "home": "Dallas Mavericks",
-      "away": "Portland Trail Blazers",
-      "winner_pick": "Home",
-      "winner": "Dallas Mavericks",
-      "confidence": 68.2,
       "status": "pending"
     }
   ],

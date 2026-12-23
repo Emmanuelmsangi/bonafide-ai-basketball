@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T13:51:48.612976-06:00",
+  "updated_at": "2026-12-23T13:31:28.189737-06:00",
   "summary": {
-    "total": 45,
+    "total": 49,
     "settled": 0,
-    "pending": 45,
+    "pending": 49,
     "won": 0,
     "lost": 0,
     "hit_rate": null,
@@ -599,6 +599,62 @@
       "predicted_home_points": 113.0,
       "predicted_away_points": 103.2,
       "predicted_total_points": 216.2
+    },
+    {
+      "game_id": "moao6",
+      "date": "2026-12-24T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Washington Wizards",
+      "away": "Cleveland Cavaliers",
+      "winner_pick": "Home",
+      "winner": "Washington Wizards",
+      "confidence": 86.6,
+      "status": "pending",
+      "predicted_home_points": 118.2,
+      "predicted_away_points": 108.4,
+      "predicted_total_points": 226.6
+    },
+    {
+      "game_id": "moao9",
+      "date": "2026-12-24T00:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "winner_pick": "Home",
+      "winner": "Miami Heat",
+      "confidence": 85.0,
+      "status": "pending",
+      "predicted_home_points": 117.1,
+      "predicted_away_points": 108.0,
+      "predicted_total_points": 225.1
+    },
+    {
+      "game_id": "moao5",
+      "date": "2026-12-24T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "confidence": 84.6,
+      "status": "pending",
+      "predicted_home_points": 111.4,
+      "predicted_away_points": 102.5,
+      "predicted_total_points": 213.8
+    },
+    {
+      "game_id": "moaoe",
+      "date": "2026-12-24T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "New Orleans Pelicans",
+      "confidence": 82.6,
+      "status": "pending",
+      "predicted_home_points": 117.0,
+      "predicted_away_points": 108.9,
+      "predicted_total_points": 225.8
     }
   ]
 }
