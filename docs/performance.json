@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T13:31:28.189737-06:00",
+  "updated_at": "2026-12-24T13:28:21.782620-06:00",
   "summary": {
-    "total": 49,
-    "settled": 0,
+    "total": 54,
+    "settled": 5,
     "pending": 49,
     "won": 0,
-    "lost": 0,
-    "hit_rate": null,
-    "team_points_mae": null,
-    "total_points_mae": null,
-    "points_games_measured": 0
+    "lost": 5,
+    "hit_rate": 0.0,
+    "team_points_mae": 14.8,
+    "total_points_mae": 22.3,
+    "points_games_measured": 5
   },
   "predictions": [
     {
@@ -581,10 +581,14 @@
       "winner_pick": "Home",
       "winner": "Los Angeles Lakers",
       "confidence": 91.5,
-      "status": "pending",
+      "status": "lost",
       "predicted_home_points": 115.2,
       "predicted_away_points": 102.8,
-      "predicted_total_points": 217.9
+      "predicted_total_points": 217.9,
+      "actual_home_points": 110.0,
+      "actual_away_points": 132.0,
+      "actual_total_points": 242.0,
+      "result_date": "2026-12-24T03:00:00Z"
     },
     {
       "game_id": "moafk",
@@ -609,10 +613,14 @@
       "winner_pick": "Home",
       "winner": "Washington Wizards",
       "confidence": 86.6,
-      "status": "pending",
+      "status": "lost",
       "predicted_home_points": 118.2,
       "predicted_away_points": 108.4,
-      "predicted_total_points": 226.6
+      "predicted_total_points": 226.6,
+      "actual_home_points": 112.0,
+      "actual_away_points": 125.0,
+      "actual_total_points": 237.0,
+      "result_date": "2026-12-24T00:00:00Z"
     },
     {
       "game_id": "moao9",
@@ -623,10 +631,14 @@
       "winner_pick": "Home",
       "winner": "Miami Heat",
       "confidence": 85.0,
-      "status": "pending",
+      "status": "lost",
       "predicted_home_points": 117.1,
       "predicted_away_points": 108.0,
-      "predicted_total_points": 225.1
+      "predicted_total_points": 225.1,
+      "actual_home_points": 110.0,
+      "actual_away_points": 143.0,
+      "actual_total_points": 253.0,
+      "result_date": "2026-12-24T00:30:00Z"
     },
     {
       "game_id": "moao5",
@@ -637,10 +649,14 @@
       "winner_pick": "Home",
       "winner": "Orlando Magic",
       "confidence": 84.6,
-      "status": "pending",
+      "status": "lost",
       "predicted_home_points": 111.4,
       "predicted_away_points": 102.5,
-      "predicted_total_points": 213.8
+      "predicted_total_points": 213.8,
+      "actual_home_points": 114.0,
+      "actual_away_points": 129.0,
+      "actual_total_points": 243.0,
+      "result_date": "2026-12-24T00:00:00Z"
     },
     {
       "game_id": "moaoe",
@@ -651,10 +667,84 @@
       "winner_pick": "Home",
       "winner": "New Orleans Pelicans",
       "confidence": 82.6,
-      "status": "pending",
+      "status": "lost",
       "predicted_home_points": 117.0,
       "predicted_away_points": 108.9,
-      "predicted_total_points": 225.8
+      "predicted_total_points": 225.8,
+      "actual_home_points": 98.0,
+      "actual_away_points": 108.0,
+      "actual_total_points": 206.0,
+      "result_date": "2026-12-24T01:00:00Z"
+    },
+    {
+      "game_id": "moaor",
+      "date": "2026-12-27T20:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "Houston Rockets",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 120.8,
+      "predicted_away_points": 104.1,
+      "predicted_total_points": 224.9
+    },
+    {
+      "game_id": "moaop",
+      "date": "2026-12-27T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Dallas Mavericks",
+      "away": "Phoenix Suns",
+      "winner_pick": "Home",
+      "winner": "Dallas Mavericks",
+      "confidence": 91.9,
+      "status": "pending",
+      "predicted_home_points": 114.6,
+      "predicted_away_points": 102.0,
+      "predicted_total_points": 216.6
+    },
+    {
+      "game_id": "moafj",
+      "date": "2026-12-25T19:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "winner_pick": "Home",
+      "winner": "Boston Celtics",
+      "confidence": 90.2,
+      "status": "pending",
+      "predicted_home_points": 115.5,
+      "predicted_away_points": 103.9,
+      "predicted_total_points": 219.4
+    },
+    {
+      "game_id": "moafl",
+      "date": "2026-12-26T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "winner_pick": "Home",
+      "winner": "Minnesota Timberwolves",
+      "confidence": 89.8,
+      "status": "pending",
+      "predicted_home_points": 116.5,
+      "predicted_away_points": 105.1,
+      "predicted_total_points": 221.6
+    },
+    {
+      "game_id": "moaom",
+      "date": "2026-12-26T23:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "winner_pick": "Home",
+      "winner": "Brooklyn Nets",
+      "confidence": 87.6,
+      "status": "pending",
+      "predicted_home_points": 113.7,
+      "predicted_away_points": 103.5,
+      "predicted_total_points": 217.2
     }
   ]
 }
