@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T13:28:21.782620-06:00",
+  "updated_at": "2026-12-25T13:15:13.185391-06:00",
   "summary": {
-    "total": 54,
+    "total": 55,
     "settled": 5,
-    "pending": 49,
+    "pending": 50,
     "won": 0,
     "lost": 5,
     "hit_rate": 0.0,
@@ -745,6 +745,20 @@
       "predicted_home_points": 113.7,
       "predicted_away_points": 103.5,
       "predicted_total_points": 217.2
+    },
+    {
+      "game_id": "moafm",
+      "date": "2026-12-26T03:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "winner_pick": "Home",
+      "winner": "Golden State Warriors",
+      "confidence": 81.5,
+      "status": "pending",
+      "predicted_home_points": 113.8,
+      "predicted_away_points": 106.1,
+      "predicted_total_points": 219.9
     }
   ]
 }
