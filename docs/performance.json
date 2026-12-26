@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T13:15:13.185391-06:00",
+  "updated_at": "2026-12-26T11:58:26.711593-06:00",
   "summary": {
-    "total": 55,
+    "total": 58,
     "settled": 5,
-    "pending": 50,
+    "pending": 53,
     "won": 0,
     "lost": 5,
     "hit_rate": 0.0,
@@ -759,6 +759,48 @@
       "predicted_home_points": 113.8,
       "predicted_away_points": 106.1,
       "predicted_total_points": 219.9
+    },
+    {
+      "game_id": "moaok",
+      "date": "2026-12-26T20:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "winner_pick": "Home",
+      "winner": "Atlanta Hawks",
+      "confidence": 84.9,
+      "status": "pending",
+      "predicted_home_points": 114.0,
+      "predicted_away_points": 105.0,
+      "predicted_total_points": 219.0
+    },
+    {
+      "game_id": "moaon",
+      "date": "2026-12-27T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "winner_pick": "Home",
+      "winner": "Orlando Magic",
+      "confidence": 82.0,
+      "status": "pending",
+      "predicted_home_points": 114.4,
+      "predicted_away_points": 106.5,
+      "predicted_total_points": 220.8
+    },
+    {
+      "game_id": "moaoo",
+      "date": "2026-12-27T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Chicago Bulls",
+      "away": "Detroit Pistons",
+      "winner_pick": "Home",
+      "winner": "Chicago Bulls",
+      "confidence": 78.7,
+      "status": "pending",
+      "predicted_home_points": 110.5,
+      "predicted_away_points": 103.6,
+      "predicted_total_points": 214.1
     }
   ]
 }
