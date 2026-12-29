@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T17:17:11.247587-06:00",
+  "updated_at": "2026-12-29T14:42:09.005601-06:00",
   "summary": {
-    "total": 67,
+    "total": 72,
     "settled": 5,
-    "pending": 62,
+    "pending": 67,
     "won": 0,
     "lost": 5,
     "hit_rate": 0.0,
@@ -927,6 +927,76 @@
       "predicted_home_points": 116.0,
       "predicted_away_points": 103.2,
       "predicted_total_points": 219.2
+    },
+    {
+      "game_id": "moap9",
+      "date": "2026-12-30T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Indiana Pacers",
+      "away": "Los Angeles Clippers",
+      "winner_pick": "Home",
+      "winner": "Indiana Pacers",
+      "confidence": 92.0,
+      "status": "pending",
+      "predicted_home_points": 117.0,
+      "predicted_away_points": 103.7,
+      "predicted_total_points": 220.6
+    },
+    {
+      "game_id": "moapa",
+      "date": "2026-12-30T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Dallas Mavericks",
+      "away": "Miami Heat",
+      "winner_pick": "Home",
+      "winner": "Dallas Mavericks",
+      "confidence": 90.2,
+      "status": "pending",
+      "predicted_home_points": 118.6,
+      "predicted_away_points": 107.0,
+      "predicted_total_points": 225.5
+    },
+    {
+      "game_id": "moapd",
+      "date": "2026-12-30T03:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets",
+      "winner_pick": "Home",
+      "winner": "Portland Trail Blazers",
+      "confidence": 88.4,
+      "status": "pending",
+      "predicted_home_points": 113.6,
+      "predicted_away_points": 103.0,
+      "predicted_total_points": 216.6
+    },
+    {
+      "game_id": "moapc",
+      "date": "2026-12-30T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Milwaukee Bucks",
+      "winner_pick": "Home",
+      "winner": "Oklahoma City Thunder",
+      "confidence": 85.1,
+      "status": "pending",
+      "predicted_home_points": 116.2,
+      "predicted_away_points": 107.1,
+      "predicted_total_points": 223.4
+    },
+    {
+      "game_id": "moap8",
+      "date": "2026-12-30T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Charlotte Hornets",
+      "away": "Orlando Magic",
+      "winner_pick": "Home",
+      "winner": "Charlotte Hornets",
+      "confidence": 83.8,
+      "status": "pending",
+      "predicted_home_points": 113.3,
+      "predicted_away_points": 104.7,
+      "predicted_total_points": 218.0
     }
   ]
 }
