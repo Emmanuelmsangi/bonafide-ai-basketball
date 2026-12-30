@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T14:42:09.005601-06:00",
+  "updated_at": "2026-12-30T14:09:17.690422-06:00",
   "summary": {
-    "total": 72,
+    "total": 77,
     "settled": 5,
-    "pending": 67,
+    "pending": 72,
     "won": 0,
     "lost": 5,
     "hit_rate": 0.0,
@@ -997,6 +997,76 @@
       "predicted_home_points": 113.3,
       "predicted_away_points": 104.7,
       "predicted_total_points": 218.0
+    },
+    {
+      "game_id": "moapg",
+      "date": "2026-12-31T00:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans",
+      "winner_pick": "Home",
+      "winner": "Detroit Pistons",
+      "confidence": 90.8,
+      "status": "pending",
+      "predicted_home_points": 111.9,
+      "predicted_away_points": 100.0,
+      "predicted_total_points": 211.9
+    },
+    {
+      "game_id": "moapk",
+      "date": "2026-12-31T02:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Utah Jazz",
+      "away": "New York Knicks",
+      "winner_pick": "Home",
+      "winner": "Utah Jazz",
+      "confidence": 90.5,
+      "status": "pending",
+      "predicted_home_points": 119.6,
+      "predicted_away_points": 107.8,
+      "predicted_total_points": 227.4
+    },
+    {
+      "game_id": "moaph",
+      "date": "2026-12-31T00:30:00Z",
+      "league": "Usa: Nba",
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards",
+      "winner_pick": "Home",
+      "winner": "Toronto Raptors",
+      "confidence": 87.9,
+      "status": "pending",
+      "predicted_home_points": 119.4,
+      "predicted_away_points": 109.1,
+      "predicted_total_points": 228.4
+    },
+    {
+      "game_id": "moapi",
+      "date": "2026-12-31T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Chicago Bulls",
+      "away": "Boston Celtics",
+      "winner_pick": "Home",
+      "winner": "Chicago Bulls",
+      "confidence": 82.9,
+      "status": "pending",
+      "predicted_home_points": 112.4,
+      "predicted_away_points": 104.2,
+      "predicted_total_points": 216.6
+    },
+    {
+      "game_id": "moapj",
+      "date": "2026-12-31T02:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Phoenix Suns",
+      "away": "Philadelphia 76ers",
+      "winner_pick": "Home",
+      "winner": "Phoenix Suns",
+      "confidence": 73.4,
+      "status": "pending",
+      "predicted_home_points": 110.1,
+      "predicted_away_points": 104.8,
+      "predicted_total_points": 214.8
     }
   ]
 }
