@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T14:09:17.690422-06:00",
+  "updated_at": "2026-12-31T14:28:21.342992-06:00",
   "summary": {
-    "total": 77,
+    "total": 81,
     "settled": 5,
-    "pending": 72,
+    "pending": 76,
     "won": 0,
     "lost": 5,
     "hit_rate": 0.0,
@@ -1067,6 +1067,62 @@
       "predicted_home_points": 110.1,
       "predicted_away_points": 104.8,
       "predicted_total_points": 214.8
+    },
+    {
+      "game_id": "moapn",
+      "date": "2026-12-31T20:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Atlanta Hawks",
+      "away": "Milwaukee Bucks",
+      "winner_pick": "Home",
+      "winner": "Atlanta Hawks",
+      "confidence": 90.2,
+      "status": "pending",
+      "predicted_home_points": 115.0,
+      "predicted_away_points": 103.4,
+      "predicted_total_points": 218.4
+    },
+    {
+      "game_id": "moapq",
+      "date": "2026-12-31T21:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "winner_pick": "Home",
+      "winner": "Minnesota Timberwolves",
+      "confidence": 89.7,
+      "status": "pending",
+      "predicted_home_points": 116.2,
+      "predicted_away_points": 104.9,
+      "predicted_total_points": 221.1
+    },
+    {
+      "game_id": "moapt",
+      "date": "2027-01-01T01:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Oklahoma City Thunder",
+      "away": "Miami Heat",
+      "winner_pick": "Home",
+      "winner": "Oklahoma City Thunder",
+      "confidence": 87.7,
+      "status": "pending",
+      "predicted_home_points": 119.0,
+      "predicted_away_points": 108.7,
+      "predicted_total_points": 227.7
+    },
+    {
+      "game_id": "moapo",
+      "date": "2026-12-31T20:00:00Z",
+      "league": "Usa: Nba",
+      "home": "Cleveland Cavaliers",
+      "away": "Los Angeles Clippers",
+      "winner_pick": "Home",
+      "winner": "Cleveland Cavaliers",
+      "confidence": 76.2,
+      "status": "pending",
+      "predicted_home_points": 114.0,
+      "predicted_away_points": 107.9,
+      "predicted_total_points": 221.9
     }
   ]
 }
